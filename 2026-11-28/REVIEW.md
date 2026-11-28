@@ -21,3 +21,11 @@
 ## 02 — Levels · all 320 stocks · 1h · reset view (re-tested after the fix)
 
 Same steps for every stock, after the levels fix (reported on 3MINDIA 1h: the 27 Nov 09:15 peak at 28,350 had no line). All earlier pictures were replaced. The review page marks the **167 stocks that changed** and their new lines: [levels-1h/REVIEW.md](levels-1h/REVIEW.md).
+
+## 03 — Strong levels · all 320 stocks · 1D chart · reset view
+
+Strong is built from daily candles over the last 2 years, so it is shown on the 1D chart. Review page: [strong-1D/REVIEW.md](strong-1D/REVIEW.md).
+
+## 04 — Technical Signals · all 320 stocks · 1h · reset view
+
+Review page (states counted, Ready-to-trade stocks listed): [signals-1h/REVIEW.md](signals-1h/REVIEW.md).

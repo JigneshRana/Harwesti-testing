@@ -11,3 +11,5 @@ numbered screenshots and a `REVIEW.md` saying what was tested and what to look f
 |---|---|
 | [2026-11-28](2026-11-28/REVIEW.md) | Levels — 360ONE, 1h, reset view |
 | [2026-11-28 · all stocks](2026-11-28/levels-1h/REVIEW.md) | Levels — all 320 stocks, 1h, reset view (re-tested after the fix; changes marked) |
+| [2026-11-28 · Strong](2026-11-28/strong-1D/REVIEW.md) | Strong levels — all 320 stocks, 1D chart, reset view (last 2 years) |
+| [2026-11-28 · Technical Signals](2026-11-28/signals-1h/REVIEW.md) | Technical Signals — all 320 stocks, 1h, reset view |

@@ -1,0 +1,9534 @@
+[
+ {
+  "n": 1,
+  "symbol": "360ONE",
+  "tf": "1D",
+  "price": 1230,
+  "levels": [
+   {
+    "price": 1312.1,
+    "label": "R1 \u00b7 3 touches"
+   },
+   {
+    "price": 1236.2,
+    "label": "R2 \u00b7 3 touches"
+   },
+   {
+    "price": 1188.5,
+    "label": "S2 \u00b7 20 touches"
+   },
+   {
+    "price": 1093.3,
+    "label": "S1 \u00b7 29 touches"
+   },
+   {
+    "price": 1025.1,
+    "label": "S3 \u00b7 16 touches"
+   }
+  ],
+  "msg": "",
+  "file": "001-strong-360ONE-1D-reset-view.jpg"
+ },
+ {
+  "n": 2,
+  "symbol": "3MINDIA",
+  "tf": "1D",
+  "price": 28105,
+  "levels": [
+   {
+    "price": 34840,
+    "label": "R3 \u00b7 18 touches"
+   },
+   {
+    "price": 30910,
+    "label": "R1 \u00b7 27 touches"
+   },
+   {
+    "price": 28925,
+    "label": "R2 \u00b7 24 touches"
+   },
+   {
+    "price": 27560,
+    "label": "S1 \u00b7 6 touches"
+   },
+   {
+    "price": 26410,
+    "label": "S2 \u00b7 3 touches"
+   }
+  ],
+  "msg": "",
+  "file": "002-strong-3MINDIA-1D-reset-view.jpg"
+ },
+ {
+  "n": 3,
+  "symbol": "AADHARHFC",
+  "tf": "1D",
+  "price": 422.65,
+  "levels": [
+   {
+    "price": 531.35,
+    "label": "R3 \u00b7 16 touches"
+   },
+   {
+    "price": 489.85,
+    "label": "R1 \u00b7 32 touches"
+   },
+   {
+    "price": 440.15,
+    "label": "R2 \u00b7 25 touches"
+   },
+   {
+    "price": 416.05,
+    "label": "S1 \u00b7 12 touches"
+   },
+   {
+    "price": 399.35,
+    "label": "S3 \u00b7 2 touches"
+   },
+   {
+    "price": 367.1,
+    "label": "S2 \u00b7 3 touches"
+   }
+  ],
+  "msg": "",
+  "file": "003-strong-AADHARHFC-1D-reset-view.jpg"
+ },
+ {
+  "n": 4,
+  "symbol": "AARTIIND",
+  "tf": "1D",
+  "price": 438.15,
+  "levels": [
+   {
+    "price": 516.95,
+    "label": "R3 \u00b7 2 touches"
+   },
+   {
+    "price": 501.4,
+    "label": "R2 \u00b7 15 touches"
+   },
+   {
+    "price": 464.5,
+    "label": "R1 \u00b7 19 touches"
+   },
+   {
+    "price": 437,
+    "label": "S3 \u00b7 10 touches"
+   },
+   {
+    "price": 412.2,
+    "label": "S1 \u00b7 17 touches"
+   },
+   {
+    "price": 375.05,
+    "label": "S2 \u00b7 16 touches"
+   }
+  ],
+  "msg": "",
+  "file": "004-strong-AARTIIND-1D-reset-view.jpg"
+ },
+ {
+  "n": 5,
+  "symbol": "AAVAS",
+  "tf": "1D",
+  "price": 1116.2,
+  "levels": [
+   {
+    "price": 1689.9,
+    "label": "R1 \u00b7 28 touches"
+   },
+   {
+    "price": 1580.4,
+    "label": "R3 \u00b7 11 touches"
+   },
+   {
+    "price": 1479.6,
+    "label": "R2 \u00b7 14 touches"
+   },
+   {
+    "price": 1065,
+    "label": "S1 \u00b7 4 touches"
+   }
+  ],
+  "msg": "",
+  "file": "005-strong-AAVAS-1D-reset-view.jpg"
+ },
+ {
+  "n": 6,
+  "symbol": "ABB",
+  "tf": "1D",
+  "price": 7060,
+  "levels": [
+   {
+    "price": 7699,
+    "label": "R2 \u00b7 9 touches"
+   },
+   {
+    "price": 7304,
+    "label": "R1 \u00b7 13 touches"
+   },
+   {
+    "price": 5940,
+    "label": "S2 \u00b7 17 touches"
+   },
+   {
+    "price": 5368,
+    "label": "S3 \u00b7 10 touches"
+   },
+   {
+    "price": 5121,
+    "label": "S1 \u00b7 22 touches"
+   }
+  ],
+  "msg": "",
+  "file": "006-strong-ABB-1D-reset-view.jpg"
+ },
+ {
+  "n": 7,
+  "symbol": "ABBOTINDIA",
+  "tf": "1D",
+  "price": 27100,
+  "levels": [
+   {
+    "price": 31910,
+    "label": "R3 \u00b7 13 touches"
+   },
+   {
+    "price": 29900,
+    "label": "R2 \u00b7 22 touches"
+   },
+   {
+    "price": 27893.75,
+    "label": "R1 \u00b7 25 touches"
+   },
+   {
+    "price": 26745,
+    "label": "S2 \u00b7 5 touches"
+   },
+   {
+    "price": 25905,
+    "label": "S1 \u00b7 23 touches"
+   }
+  ],
+  "msg": "",
+  "file": "007-strong-ABBOTINDIA-1D-reset-view.jpg"
+ },
+ {
+  "n": 8,
+  "symbol": "ABCAPITAL",
+  "tf": "1D",
+  "price": 410.3,
+  "levels": [
+   {
+    "price": 411.4,
+    "label": "R1 \u00b7 7 touches"
+   },
+   {
+    "price": 360,
+    "label": "S2 \u00b7 14 touches"
+   },
+   {
+    "price": 339.45,
+    "label": "S1 \u00b7 15 touches"
+   },
+   {
+    "price": 284,
+    "label": "S3 \u00b7 9 touches"
+   }
+  ],
+  "msg": "",
+  "file": "008-strong-ABCAPITAL-1D-reset-view.jpg"
+ },
+ {
+  "n": 9,
+  "symbol": "ABFRL",
+  "tf": "1D",
+  "price": 38.36,
+  "levels": [
+   {
+    "price": 79.45,
+    "label": "R2 \u00b7 13 touches"
+   },
+   {
+    "price": 74.85,
+    "label": "R1 \u00b7 15 touches"
+   },
+   {
+    "price": 62.25,
+    "label": "R3 \u00b7 10 touches"
+   },
+   {
+    "price": 38.3,
+    "label": "S1 \u00b7 3 touches"
+   }
+  ],
+  "msg": "",
+  "file": "009-strong-ABFRL-1D-reset-view.jpg"
+ },
+ {
+  "n": 10,
+  "symbol": "ABLBL",
+  "tf": "1D",
+  "price": 78.8,
+  "levels": [
+   {
+    "price": 147,
+    "label": "R3 \u00b7 6 touches"
+   },
+   {
+    "price": 128.5,
+    "label": "R2 \u00b7 7 touches"
+   },
+   {
+    "price": 100.05,
+    "label": "R1 \u00b7 13 touches"
+   },
+   {
+    "price": 75.75,
+    "label": "S1 \u00b7 4 touches"
+   },
+   {
+    "price": 69.2,
+    "label": "S2 \u00b7 2 touches"
+   }
+  ],
+  "msg": "",
+  "file": "010-strong-ABLBL-1D-reset-view.jpg"
+ },
+ {
+  "n": 11,
+  "symbol": "ABREL",
+  "tf": "1D",
+  "price": 1272.9,
+  "levels": [
+   {
+    "price": 1914,
+    "label": "R2 \u00b7 10 touches"
+   },
+   {
+    "price": 1769,
+    "label": "R1 \u00b7 13 touches"
+   },
+   {
+    "price": 1359.1,
+    "label": "R3 \u00b7 10 touches"
+   },
+   {
+    "price": 1217.9,
+    "label": "S1 \u00b7 8 touches"
+   },
+   {
+    "price": 1093.5,
+    "label": "S2 \u00b7 5 touches"
+   },
+   {
+    "price": 1002.3,
+    "label": "S3 \u00b7 3 touches"
+   }
+  ],
+  "msg": "",
+  "file": "011-strong-ABREL-1D-reset-view.jpg"
+ },
+ {
+  "n": 12,
+  "symbol": "ABSLAMC",
+  "tf": "1D",
+  "price": 985,
+  "levels": [
+   {
+    "price": 1107.9,
+    "label": "R2 \u00b7 8 touches"
+   },
+   {
+    "price": 1043.6,
+    "label": "R3 \u00b7 5 touches"
+   },
+   {
+    "price": 990.3,
+    "label": "R1 \u00b7 11 touches"
+   },
+   {
+    "price": 863,
+    "label": "S1 \u00b7 14 touches"
+   },
+   {
+    "price": 782,
+    "label": "S2 \u00b7 11 touches"
+   },
+   {
+    "price": 731.1,
+    "label": "S3 \u00b7 9 touches"
+   }
+  ],
+  "msg": "",
+  "file": "012-strong-ABSLAMC-1D-reset-view.jpg"
+ },
+ {
+  "n": 13,
+  "symbol": "ACC",
+  "tf": "1D",
+  "price": 1250.6,
+  "levels": [
+   {
+    "price": 1972.9,
+    "label": "R3 \u00b7 12 touches"
+   },
+   {
+    "price": 1829,
+    "label": "R1 \u00b7 23 touches"
+   },
+   {
+    "price": 1374.3,
+    "label": "R2 \u00b7 13 touches"
+   },
+   {
+    "price": 1219.1,
+    "label": "S1 \u00b7 5 touches"
+   },
+   {
+    "price": 1115,
+    "label": "S2 \u00b7 2 touches"
+   }
+  ],
+  "msg": "",
+  "file": "013-strong-ACC-1D-reset-view.jpg"
+ },
+ {
+  "n": 14,
+  "symbol": "ACE",
+  "tf": "1D",
+  "price": 1325.7,
+  "levels": [
+   {
+    "price": 1428.1,
+    "label": "R2 \u00b7 3 touches"
+   },
+   {
+    "price": 1332,
+    "label": "R1 \u00b7 6 touches"
+   },
+   {
+    "price": 1156.2,
+    "label": "S2 \u00b7 16 touches"
+   },
+   {
+    "price": 1073.8,
+    "label": "S3 \u00b7 15 touches"
+   },
+   {
+    "price": 954.8,
+    "label": "S1 \u00b7 16 touches"
+   }
+  ],
+  "msg": "",
+  "file": "014-strong-ACE-1D-reset-view.jpg"
+ },
+ {
+  "n": 15,
+  "symbol": "ACMESOLAR",
+  "tf": "1D",
+  "price": 426.35,
+  "levels": [
+   {
+    "price": 427.8,
+    "label": "R1 \u00b7 5 touches"
+   },
+   {
+    "price": 295.9,
+    "label": "S3 \u00b7 9 touches"
+   },
+   {
+    "price": 266.7,
+    "label": "S2 \u00b7 13 touches"
+   },
+   {
+    "price": 235.5,
+    "label": "S1 \u00b7 19 touches"
+   }
+  ],
+  "msg": "",
+  "file": "015-strong-ACMESOLAR-1D-reset-view.jpg"
+ },
+ {
+  "n": 16,
+  "symbol": "ADANIENSOL",
+  "tf": "1D",
+  "price": 1337,
+  "levels": [
+   {
+    "price": 1570.2,
+    "label": "R2 \u00b7 7 touches"
+   },
+   {
+    "price": 1446,
+    "label": "R1 \u00b7 9 touches"
+   },
+   {
+    "price": 1365,
+    "label": "R3 \u00b7 5 touches"
+   },
+   {
+    "price": 956,
+    "label": "S1 \u00b7 16 touches"
+   },
+   {
+    "price": 846.95,
+    "label": "S2 \u00b7 12 touches"
+   },
+   {
+    "price": 796.05,
+    "label": "S3 \u00b7 10 touches"
+   }
+  ],
+  "msg": "",
+  "file": "016-strong-ADANIENSOL-1D-reset-view.jpg"
+ },
+ {
+  "n": 17,
+  "symbol": "ADANIENT",
+  "tf": "1D",
+  "price": 2640.4,
+  "levels": [
+   {
+    "price": 2972.7,
+    "label": "R2 \u00b7 10 touches"
+   },
+   {
+    "price": 2785.8,
+    "label": "R3 \u00b7 7 touches"
+   },
+   {
+    "price": 2641,
+    "label": "R1 \u00b7 10 touches"
+   },
+   {
+    "price": 2500,
+    "label": "S2 \u00b7 20 touches"
+   },
+   {
+    "price": 2400.1,
+    "label": "S3 \u00b7 8 touches"
+   },
+   {
+    "price": 2237.3,
+    "label": "S1 \u00b7 21 touches"
+   }
+  ],
+  "msg": "",
+  "file": "017-strong-ADANIENT-1D-reset-view.jpg"
+ },
+ {
+  "n": 18,
+  "symbol": "ADANIGREEN",
+  "tf": "1D",
+  "price": 1327.6,
+  "levels": [
+   {
+    "price": 1589.1,
+    "label": "R3 \u00b7 4 touches"
+   },
+   {
+    "price": 1455.3,
+    "label": "R2 \u00b7 8 touches"
+   },
+   {
+    "price": 1377.8,
+    "label": "R1 \u00b7 9 touches"
+   },
+   {
+    "price": 1058.7,
+    "label": "S2 \u00b7 10 touches"
+   },
+   {
+    "price": 1003.5,
+    "label": "S1 \u00b7 24 touches"
+   },
+   {
+    "price": 904,
+    "label": "S3 \u00b7 10 touches"
+   }
+  ],
+  "msg": "",
+  "file": "018-strong-ADANIGREEN-1D-reset-view.jpg"
+ },
+ {
+  "n": 19,
+  "symbol": "ADANIPORTS",
+  "tf": "1D",
+  "price": 1880,
+  "levels": [
+   {
+    "price": 1952.9,
+    "label": "R1 \u00b7 2 touches"
+   },
+   {
+    "price": 1822,
+    "label": "S3 \u00b7 14 touches"
+   },
+   {
+    "price": 1464.8,
+    "label": "S1 \u00b7 24 touches"
+   },
+   {
+    "price": 1312.8,
+    "label": "S2 \u00b7 14 touches"
+   }
+  ],
+  "msg": "",
+  "file": "019-strong-ADANIPORTS-1D-reset-view.jpg"
+ },
+ {
+  "n": 20,
+  "symbol": "ADANIPOWER",
+  "tf": "1D",
+  "price": 205.25,
+  "levels": [
+   {
+    "price": 228.95,
+    "label": "R2 \u00b7 6 touches"
+   },
+   {
+    "price": 210.55,
+    "label": "R1 \u00b7 13 touches"
+   },
+   {
+    "price": 142.6,
+    "label": "S1 \u00b7 14 touches"
+   },
+   {
+    "price": 120.45,
+    "label": "S2 \u00b7 12 touches"
+   },
+   {
+    "price": 110.45,
+    "label": "S3 \u00b7 12 touches"
+   }
+  ],
+  "msg": "",
+  "file": "020-strong-ADANIPOWER-1D-reset-view.jpg"
+ },
+ {
+  "n": 21,
+  "symbol": "AEGISLOG",
+  "tf": "1D",
+  "price": 1297.9,
+  "levels": [
+   {
+    "price": 1508.9,
+    "label": "R1 \u00b7 4 touches"
+   },
+   {
+    "price": 1449,
+    "label": "R2 \u00b7 3 touches"
+   },
+   {
+    "price": 798,
+    "label": "S2 \u00b7 15 touches"
+   },
+   {
+    "price": 747.55,
+    "label": "S1 \u00b7 24 touches"
+   },
+   {
+    "price": 704.1,
+    "label": "S3 \u00b7 12 touches"
+   }
+  ],
+  "msg": "",
+  "file": "021-strong-AEGISLOG-1D-reset-view.jpg"
+ },
+ {
+  "n": 22,
+  "symbol": "AEGISVOPAK",
+  "tf": "1D",
+  "price": 285,
+  "levels": [
+   {
+    "price": 304.3,
+    "label": "R2 \u00b7 7 touches"
+   },
+   {
+    "price": 288,
+    "label": "R1 \u00b7 10 touches"
+   },
+   {
+    "price": 258.3,
+    "label": "S2 \u00b7 12 touches"
+   },
+   {
+    "price": 233.45,
+    "label": "S1 \u00b7 13 touches"
+   },
+   {
+    "price": 186.9,
+    "label": "S3 \u00b7 5 touches"
+   }
+  ],
+  "msg": "",
+  "file": "022-strong-AEGISVOPAK-1D-reset-view.jpg"
+ },
+ {
+  "n": 23,
+  "symbol": "AFCONS",
+  "tf": "1D",
+  "price": 218.56,
+  "levels": [
+   {
+    "price": 466.15,
+    "label": "R2 \u00b7 13 touches"
+   },
+   {
+    "price": 430.8,
+    "label": "R1 \u00b7 15 touches"
+   },
+   {
+    "price": 408.75,
+    "label": "R3 \u00b7 10 touches"
+   }
+  ],
+  "msg": "",
+  "file": "023-strong-AFCONS-1D-reset-view.jpg"
+ },
+ {
+  "n": 24,
+  "symbol": "AFFLE",
+  "tf": "1D",
+  "price": 1648,
+  "levels": [
+   {
+    "price": 1978.6,
+    "label": "R3 \u00b7 10 touches"
+   },
+   {
+    "price": 1863,
+    "label": "R2 \u00b7 12 touches"
+   },
+   {
+    "price": 1700.05,
+    "label": "R1 \u00b7 18 touches"
+   },
+   {
+    "price": 1623.5,
+    "label": "S3 \u00b7 8 touches"
+   },
+   {
+    "price": 1500.3,
+    "label": "S1 \u00b7 17 touches"
+   },
+   {
+    "price": 1401.3,
+    "label": "S2 \u00b7 14 touches"
+   }
+  ],
+  "msg": "",
+  "file": "024-strong-AFFLE-1D-reset-view.jpg"
+ },
+ {
+  "n": 25,
+  "symbol": "AGARWALEYE",
+  "tf": "1D",
+  "price": 581.35,
+  "levels": [
+   {
+    "price": 484.15,
+    "label": "S1 \u00b7 23 touches"
+   },
+   {
+    "price": 449.9,
+    "label": "S2 \u00b7 15 touches"
+   },
+   {
+    "price": 425.45,
+    "label": "S3 \u00b7 11 touches"
+   }
+  ],
+  "msg": "",
+  "file": "025-strong-AGARWALEYE-1D-reset-view.jpg"
+ },
+ {
+  "n": 26,
+  "symbol": "AIAENG",
+  "tf": "1D",
+  "price": 3386.5,
+  "levels": [
+   {
+    "price": 4049.9,
+    "label": "R3 \u00b7 10 touches"
+   },
+   {
+    "price": 3747,
+    "label": "R1 \u00b7 17 touches"
+   },
+   {
+    "price": 3516.5,
+    "label": "R2 \u00b7 16 touches"
+   },
+   {
+    "price": 3295,
+    "label": "S1 \u00b7 23 touches"
+   },
+   {
+    "price": 3093.3,
+    "label": "S2 \u00b7 16 touches"
+   }
+  ],
+  "msg": "",
+  "file": "026-strong-AIAENG-1D-reset-view.jpg"
+ },
+ {
+  "n": 27,
+  "symbol": "AIIL",
+  "tf": "1D",
+  "price": 552,
+  "levels": [
+   {
+    "price": 663.7,
+    "label": "R3 \u00b7 4 touches"
+   },
+   {
+    "price": 604,
+    "label": "R2 \u00b7 6 touches"
+   },
+   {
+    "price": 575.25,
+    "label": "R1 \u00b7 17 touches"
+   },
+   {
+    "price": 544.4,
+    "label": "S2 \u00b7 11 touches"
+   },
+   {
+    "price": 514.4,
+    "label": "S1 \u00b7 18 touches"
+   },
+   {
+    "price": 486.4,
+    "label": "S3 \u00b7 6 touches"
+   }
+  ],
+  "msg": "",
+  "file": "027-strong-AIIL-1D-reset-view.jpg"
+ },
+ {
+  "n": 28,
+  "symbol": "AJANTPHARM",
+  "tf": "1D",
+  "price": 3360.6,
+  "levels": [
+   {
+    "price": 3666,
+    "label": "R2 \u00b7 4 touches"
+   },
+   {
+    "price": 3506.9,
+    "label": "R1 \u00b7 12 touches"
+   },
+   {
+    "price": 2825,
+    "label": "S1 \u00b7 20 touches"
+   },
+   {
+    "price": 2696.6,
+    "label": "S3 \u00b7 14 touches"
+   },
+   {
+    "price": 2520.1,
+    "label": "S2 \u00b7 20 touches"
+   }
+  ],
+  "msg": "",
+  "file": "028-strong-AJANTPHARM-1D-reset-view.jpg"
+ },
+ {
+  "n": 29,
+  "symbol": "AKUMS",
+  "tf": "1D",
+  "price": 756.75,
+  "levels": [
+   {
+    "price": 833,
+    "label": "R2 \u00b7 2 touches"
+   },
+   {
+    "price": 784.9,
+    "label": "R1 \u00b7 7 touches"
+   },
+   {
+    "price": 557,
+    "label": "S2 \u00b7 12 touches"
+   },
+   {
+    "price": 492.95,
+    "label": "S3 \u00b7 11 touches"
+   },
+   {
+    "price": 445,
+    "label": "S1 \u00b7 18 touches"
+   }
+  ],
+  "msg": "",
+  "file": "029-strong-AKUMS-1D-reset-view.jpg"
+ },
+ {
+  "n": 30,
+  "symbol": "ALKEM",
+  "tf": "1D",
+  "price": 5130,
+  "levels": [
+   {
+    "price": 5789,
+    "label": "R2 \u00b7 23 touches"
+   },
+   {
+    "price": 5447,
+    "label": "R1 \u00b7 38 touches"
+   },
+   {
+    "price": 5096,
+    "label": "S1 \u00b7 21 touches"
+   },
+   {
+    "price": 4738.5,
+    "label": "S2 \u00b7 11 touches"
+   },
+   {
+    "price": 4491.65,
+    "label": "S3 \u00b7 2 touches"
+   }
+  ],
+  "msg": "",
+  "file": "030-strong-ALKEM-1D-reset-view.jpg"
+ },
+ {
+  "n": 31,
+  "symbol": "ALKYLAMINE",
+  "tf": "1D",
+  "price": 1504.5,
+  "levels": [
+   {
+    "price": 1867.2,
+    "label": "R1 \u00b7 19 touches"
+   },
+   {
+    "price": 1668.7,
+    "label": "R3 \u00b7 16 touches"
+   },
+   {
+    "price": 1551,
+    "label": "R2 \u00b7 18 touches"
+   },
+   {
+    "price": 1343.6,
+    "label": "S2 \u00b7 2 touches"
+   },
+   {
+    "price": 1220.8,
+    "label": "S1 \u00b7 3 touches"
+   }
+  ],
+  "msg": "",
+  "file": "031-strong-ALKYLAMINE-1D-reset-view.jpg"
+ },
+ {
+  "n": 32,
+  "symbol": "ALOKINDS",
+  "tf": "1D",
+  "price": 7.89,
+  "levels": [
+   {
+    "price": 19.5,
+    "label": "R2 \u00b7 10 touches"
+   },
+   {
+    "price": 17.3,
+    "label": "R1 \u00b7 17 touches"
+   },
+   {
+    "price": 15.75,
+    "label": "R3 \u00b7 10 touches"
+   },
+   {
+    "price": 7.8,
+    "label": "S2 \u00b7 3 touches"
+   },
+   {
+    "price": 6.9,
+    "label": "S1 \u00b7 3 touches"
+   }
+  ],
+  "msg": "",
+  "file": "032-strong-ALOKINDS-1D-reset-view.jpg"
+ },
+ {
+  "n": 33,
+  "symbol": "AMBER",
+  "tf": "1D",
+  "price": 6769,
+  "levels": [
+   {
+    "price": 7991,
+    "label": "R2 \u00b7 19 touches"
+   },
+   {
+    "price": 7380,
+    "label": "R3 \u00b7 19 touches"
+   },
+   {
+    "price": 6801,
+    "label": "R1 \u00b7 21 touches"
+   },
+   {
+    "price": 6242,
+    "label": "S1 \u00b7 15 touches"
+   },
+   {
+    "price": 5773,
+    "label": "S2 \u00b7 5 touches"
+   },
+   {
+    "price": 5400.5,
+    "label": "S3 \u00b7 2 touches"
+   }
+  ],
+  "msg": "",
+  "file": "033-strong-AMBER-1D-reset-view.jpg"
+ },
+ {
+  "n": 34,
+  "symbol": "AMBUJACEM",
+  "tf": "1D",
+  "price": 385.3,
+  "levels": [
+   {
+    "price": 563.5,
+    "label": "R1 \u00b7 29 touches"
+   },
+   {
+    "price": 450.5,
+    "label": "R3 \u00b7 11 touches"
+   },
+   {
+    "price": 415.45,
+    "label": "R2 \u00b7 15 touches"
+   },
+   {
+    "price": 379.2,
+    "label": "S2 \u00b7 3 touches"
+   },
+   {
+    "price": 348.05,
+    "label": "S1 \u00b7 3 touches"
+   }
+  ],
+  "msg": "",
+  "file": "034-strong-AMBUJACEM-1D-reset-view.jpg"
+ },
+ {
+  "n": 35,
+  "symbol": "ANANDRATHI",
+  "tf": "1D",
+  "price": 2412.2,
+  "levels": [
+   {
+    "price": 2209.2,
+    "label": "S1 \u00b7 10 touches"
+   },
+   {
+    "price": 1496,
+    "label": "S3 \u00b7 9 touches"
+   },
+   {
+    "price": 1385.8,
+    "label": "S2 \u00b7 9 touches"
+   }
+  ],
+  "msg": "",
+  "file": "035-strong-ANANDRATHI-1D-reset-view.jpg"
+ },
+ {
+  "n": 36,
+  "symbol": "ANANTRAJ",
+  "tf": "1D",
+  "price": 447.25,
+  "levels": [
+   {
+    "price": 611.25,
+    "label": "R3 \u00b7 13 touches"
+   },
+   {
+    "price": 571.35,
+    "label": "R2 \u00b7 16 touches"
+   },
+   {
+    "price": 526.05,
+    "label": "R1 \u00b7 20 touches"
+   },
+   {
+    "price": 439.05,
+    "label": "S1 \u00b7 5 touches"
+   },
+   {
+    "price": 414.05,
+    "label": "S2 \u00b7 3 touches"
+   }
+  ],
+  "msg": "",
+  "file": "036-strong-ANANTRAJ-1D-reset-view.jpg"
+ },
+ {
+  "n": 37,
+  "symbol": "ANGELONE",
+  "tf": "1D",
+  "price": 376,
+  "levels": [
+   {
+    "price": 281.6,
+    "label": "S1 \u00b7 15 touches"
+   },
+   {
+    "price": 260.8,
+    "label": "S2 \u00b7 14 touches"
+   },
+   {
+    "price": 244.6,
+    "label": "S3 \u00b7 13 touches"
+   }
+  ],
+  "msg": "",
+  "file": "037-strong-ANGELONE-1D-reset-view.jpg"
+ },
+ {
+  "n": 38,
+  "symbol": "APARINDS",
+  "tf": "1D",
+  "price": 14160,
+  "levels": [
+   {
+    "price": 18132,
+    "label": "R2 \u00b7 5 touches"
+   },
+   {
+    "price": 16500,
+    "label": "R1 \u00b7 6 touches"
+   },
+   {
+    "price": 14265,
+    "label": "R3 \u00b7 4 touches"
+   },
+   {
+    "price": 9648,
+    "label": "S2 \u00b7 11 touches"
+   },
+   {
+    "price": 9095,
+    "label": "S3 \u00b7 11 touches"
+   },
+   {
+    "price": 8261.5,
+    "label": "S1 \u00b7 12 touches"
+   }
+  ],
+  "msg": "",
+  "file": "038-strong-APARINDS-1D-reset-view.jpg"
+ },
+ {
+  "n": 39,
+  "symbol": "APLAPOLLO",
+  "tf": "1D",
+  "price": 1509.5,
+  "levels": [
+   {
+    "price": 2224.4,
+    "label": "R3 \u00b7 11 touches"
+   },
+   {
+    "price": 1789.2,
+    "label": "R1 \u00b7 21 touches"
+   },
+   {
+    "price": 1671.9,
+    "label": "R2 \u00b7 13 touches"
+   },
+   {
+    "price": 1497,
+    "label": "S1 \u00b7 5 touches"
+   },
+   {
+    "price": 1399.95,
+    "label": "S2 \u00b7 4 touches"
+   }
+  ],
+  "msg": "",
+  "file": "039-strong-APLAPOLLO-1D-reset-view.jpg"
+ },
+ {
+  "n": 40,
+  "symbol": "APLLTD",
+  "tf": "1D",
+  "price": 1012,
+  "levels": [
+   {
+    "price": 1107.9,
+    "label": "R2 \u00b7 5 touches"
+   },
+   {
+    "price": 1044.8,
+    "label": "R1 \u00b7 10 touches"
+   },
+   {
+    "price": 978.95,
+    "label": "S3 \u00b7 14 touches"
+   },
+   {
+    "price": 899,
+    "label": "S2 \u00b7 15 touches"
+   },
+   {
+    "price": 792.6,
+    "label": "S1 \u00b7 20 touches"
+   }
+  ],
+  "msg": "",
+  "file": "040-strong-APLLTD-1D-reset-view.jpg"
+ },
+ {
+  "n": 41,
+  "symbol": "APOLLOHOSP",
+  "tf": "1D",
+  "price": 9128,
+  "levels": [
+   {
+    "price": 8905,
+    "label": "S3 \u00b7 15 touches"
+   },
+   {
+    "price": 7762,
+    "label": "S2 \u00b7 24 touches"
+   },
+   {
+    "price": 7209.5,
+    "label": "S1 \u00b7 25 touches"
+   }
+  ],
+  "msg": "",
+  "file": "041-strong-APOLLOHOSP-1D-reset-view.jpg"
+ },
+ {
+  "n": 42,
+  "symbol": "APOLLOTYRE",
+  "tf": "1D",
+  "price": 426.05,
+  "levels": [
+   {
+    "price": 532,
+    "label": "R3 \u00b7 14 touches"
+   },
+   {
+    "price": 467.4,
+    "label": "R2 \u00b7 18 touches"
+   },
+   {
+    "price": 439.4,
+    "label": "R1 \u00b7 28 touches"
+   },
+   {
+    "price": 411.35,
+    "label": "S1 \u00b7 17 touches"
+   },
+   {
+    "price": 386.3,
+    "label": "S2 \u00b7 9 touches"
+   },
+   {
+    "price": 365.3,
+    "label": "S3 \u00b7 2 touches"
+   }
+  ],
+  "msg": "",
+  "file": "042-strong-APOLLOTYRE-1D-reset-view.jpg"
+ },
+ {
+  "n": 43,
+  "symbol": "APTUS",
+  "tf": "1D",
+  "price": 187.78,
+  "levels": [
+   {
+    "price": 322.75,
+    "label": "R2 \u00b7 16 touches"
+   },
+   {
+    "price": 296.45,
+    "label": "R1 \u00b7 20 touches"
+   },
+   {
+    "price": 274.85,
+    "label": "R3 \u00b7 15 touches"
+   },
+   {
+    "price": 171.3,
+    "label": "S1 \u00b7 2 touches"
+   }
+  ],
+  "msg": "",
+  "file": "043-strong-APTUS-1D-reset-view.jpg"
+ },
+ {
+  "n": 44,
+  "symbol": "ARE&M",
+  "tf": "1D",
+  "price": 728.8,
+  "levels": [
+   {
+    "price": 1010,
+    "label": "R2 \u00b7 16 touches"
+   },
+   {
+    "price": 936.5,
+    "label": "R1 \u00b7 22 touches"
+   },
+   {
+    "price": 815,
+    "label": "R3 \u00b7 9 touches"
+   },
+   {
+    "price": 719.5,
+    "label": "S1 \u00b7 4 touches"
+   },
+   {
+    "price": 681,
+    "label": "S2 \u00b7 3 touches"
+   }
+  ],
+  "msg": "",
+  "file": "044-strong-AREandM-1D-reset-view.jpg"
+ },
+ {
+  "n": 45,
+  "symbol": "ASAHIINDIA",
+  "tf": "1D",
+  "price": 1158,
+  "levels": [
+   {
+    "price": 932.8,
+    "label": "S2 \u00b7 22 touches"
+   },
+   {
+    "price": 854.8,
+    "label": "S1 \u00b7 25 touches"
+   },
+   {
+    "price": 793.95,
+    "label": "S3 \u00b7 14 touches"
+   }
+  ],
+  "msg": "",
+  "file": "045-strong-ASAHIINDIA-1D-reset-view.jpg"
+ },
+ {
+  "n": 46,
+  "symbol": "ASHOKLEY",
+  "tf": "1D",
+  "price": 151.42,
+  "levels": [
+   {
+    "price": 176.85,
+    "label": "R1 \u00b7 10 touches"
+   },
+   {
+    "price": 165,
+    "label": "R3 \u00b7 8 touches"
+   },
+   {
+    "price": 152.95,
+    "label": "R2 \u00b7 9 touches"
+   },
+   {
+    "price": 140,
+    "label": "S2 \u00b7 9 touches"
+   },
+   {
+    "price": 124.75,
+    "label": "S3 \u00b7 8 touches"
+   },
+   {
+    "price": 115.65,
+    "label": "S1 \u00b7 13 touches"
+   }
+  ],
+  "msg": "",
+  "file": "046-strong-ASHOKLEY-1D-reset-view.jpg"
+ },
+ {
+  "n": 47,
+  "symbol": "ASIANPAINT",
+  "tf": "1D",
+  "price": 2532.6,
+  "levels": [
+   {
+    "price": 2782.9,
+    "label": "R2 \u00b7 12 touches"
+   },
+   {
+    "price": 2665.5,
+    "label": "R3 \u00b7 4 touches"
+   },
+   {
+    "price": 2550.8,
+    "label": "R1 \u00b7 23 touches"
+   },
+   {
+    "price": 2398.4,
+    "label": "S3 \u00b7 6 touches"
+   },
+   {
+    "price": 2311.6,
+    "label": "S1 \u00b7 28 touches"
+   },
+   {
+    "price": 2175.1,
+    "label": "S2 \u00b7 13 touches"
+   }
+  ],
+  "msg": "",
+  "file": "047-strong-ASIANPAINT-1D-reset-view.jpg"
+ },
+ {
+  "n": 48,
+  "symbol": "ASTERDM",
+  "tf": "1D",
+  "price": 756.85,
+  "levels": [
+   {
+    "price": 823.95,
+    "label": "R1 \u00b7 5 touches"
+   },
+   {
+    "price": 780,
+    "label": "R2 \u00b7 2 touches"
+   },
+   {
+    "price": 754.2,
+    "label": "S2 \u00b7 13 touches"
+   },
+   {
+    "price": 692.75,
+    "label": "S3 \u00b7 12 touches"
+   },
+   {
+    "price": 603.8,
+    "label": "S1 \u00b7 16 touches"
+   }
+  ],
+  "msg": "",
+  "file": "048-strong-ASTERDM-1D-reset-view.jpg"
+ },
+ {
+  "n": 49,
+  "symbol": "ASTRAL",
+  "tf": "1D",
+  "price": 1262.5,
+  "levels": [
+   {
+    "price": 1550.2,
+    "label": "R2 \u00b7 24 touches"
+   },
+   {
+    "price": 1452,
+    "label": "R1 \u00b7 36 touches"
+   },
+   {
+    "price": 1333,
+    "label": "R3 \u00b7 16 touches"
+   },
+   {
+    "price": 1250,
+    "label": "S1 \u00b7 9 touches"
+   }
+  ],
+  "msg": "",
+  "file": "049-strong-ASTRAL-1D-reset-view.jpg"
+ },
+ {
+  "n": 50,
+  "symbol": "ASTRAZEN",
+  "tf": "1D",
+  "price": 6155,
+  "levels": [
+   {
+    "price": 9010.5,
+    "label": "R1 \u00b7 28 touches"
+   },
+   {
+    "price": 8510,
+    "label": "R3 \u00b7 14 touches"
+   },
+   {
+    "price": 8020,
+    "label": "R2 \u00b7 19 touches"
+   },
+   {
+    "price": 6143.5,
+    "label": "S1 \u00b7 3 touches"
+   }
+  ],
+  "msg": "",
+  "file": "050-strong-ASTRAZEN-1D-reset-view.jpg"
+ },
+ {
+  "n": 51,
+  "symbol": "ATGL",
+  "tf": "1D",
+  "price": 547.9,
+  "levels": [
+   {
+    "price": 673.8,
+    "label": "R3 \u00b7 16 touches"
+   },
+   {
+    "price": 625.8,
+    "label": "R1 \u00b7 23 touches"
+   },
+   {
+    "price": 587.1,
+    "label": "R2 \u00b7 20 touches"
+   },
+   {
+    "price": 545.5,
+    "label": "S1 \u00b7 10 touches"
+   },
+   {
+    "price": 515.1,
+    "label": "S2 \u00b7 5 touches"
+   }
+  ],
+  "msg": "",
+  "file": "051-strong-ATGL-1D-reset-view.jpg"
+ },
+ {
+  "n": 52,
+  "symbol": "ATHERENERG",
+  "tf": "1D",
+  "price": 1888.4,
+  "levels": [
+   {
+    "price": 971.15,
+    "label": "S3 \u00b7 5 touches"
+   },
+   {
+    "price": 742.85,
+    "label": "S1 \u00b7 6 touches"
+   },
+   {
+    "price": 594.6,
+    "label": "S2 \u00b7 5 touches"
+   }
+  ],
+  "msg": "",
+  "file": "052-strong-ATHERENERG-1D-reset-view.jpg"
+ },
+ {
+  "n": 53,
+  "symbol": "ATUL",
+  "tf": "1D",
+  "price": 5160,
+  "levels": [
+   {
+    "price": 7098,
+    "label": "R3 \u00b7 14 touches"
+   },
+   {
+    "price": 6659.5,
+    "label": "R1 \u00b7 29 touches"
+   },
+   {
+    "price": 6076.15,
+    "label": "R2 \u00b7 22 touches"
+   },
+   {
+    "price": 5149.55,
+    "label": "S1 \u00b7 2 touches"
+   },
+   {
+    "price": 4960,
+    "label": "S2 \u00b7 2 touches"
+   }
+  ],
+  "msg": "",
+  "file": "053-strong-ATUL-1D-reset-view.jpg"
+ },
+ {
+  "n": 54,
+  "symbol": "AUBANK",
+  "tf": "1D",
+  "price": 984.85,
+  "levels": [
+   {
+    "price": 1077.9,
+    "label": "R2 \u00b7 9 touches"
+   },
+   {
+    "price": 1026.8,
+    "label": "R1 \u00b7 18 touches"
+   },
+   {
+    "price": 947.65,
+    "label": "S1 \u00b7 19 touches"
+   },
+   {
+    "price": 855.3,
+    "label": "S3 \u00b7 9 touches"
+   },
+   {
+    "price": 711,
+    "label": "S2 \u00b7 10 touches"
+   }
+  ],
+  "msg": "",
+  "file": "054-strong-AUBANK-1D-reset-view.jpg"
+ },
+ {
+  "n": 55,
+  "symbol": "AUROPHARMA",
+  "tf": "1D",
+  "price": 1791.8,
+  "levels": [
+   {
+    "price": 1242.3,
+    "label": "S2 \u00b7 20 touches"
+   },
+   {
+    "price": 1133.05,
+    "label": "S1 \u00b7 21 touches"
+   },
+   {
+    "price": 1055,
+    "label": "S3 \u00b7 10 touches"
+   }
+  ],
+  "msg": "",
+  "file": "055-strong-AUROPHARMA-1D-reset-view.jpg"
+ },
+ {
+  "n": 56,
+  "symbol": "AWL",
+  "tf": "1D",
+  "price": 169.27,
+  "levels": [
+   {
+    "price": 282.9,
+    "label": "R3 \u00b7 13 touches"
+   },
+   {
+    "price": 263.4,
+    "label": "R1 \u00b7 19 touches"
+   },
+   {
+    "price": 247.8,
+    "label": "R2 \u00b7 14 touches"
+   },
+   {
+    "price": 162.8,
+    "label": "S1 \u00b7 2 touches"
+   }
+  ],
+  "msg": "",
+  "file": "056-strong-AWL-1D-reset-view.jpg"
+ },
+ {
+  "n": 57,
+  "symbol": "AXISBANK",
+  "tf": "1D",
+  "price": 1380.1,
+  "levels": [
+   {
+    "price": 1384.5,
+    "label": "R1 \u00b7 9 touches"
+   },
+   {
+    "price": 1308.1,
+    "label": "S3 \u00b7 16 touches"
+   },
+   {
+    "price": 1229.2,
+    "label": "S1 \u00b7 28 touches"
+   },
+   {
+    "price": 1146,
+    "label": "S2 \u00b7 17 touches"
+   }
+  ],
+  "msg": "",
+  "file": "057-strong-AXISBANK-1D-reset-view.jpg"
+ },
+ {
+  "n": 58,
+  "symbol": "BAJAJ-AUTO",
+  "tf": "1D",
+  "price": 10485,
+  "levels": [
+   {
+    "price": 11618,
+    "label": "R2 \u00b7 5 touches"
+   },
+   {
+    "price": 10931,
+    "label": "R3 \u00b7 3 touches"
+   },
+   {
+    "price": 10499,
+    "label": "R1 \u00b7 8 touches"
+   },
+   {
+    "price": 9637,
+    "label": "S3 \u00b7 13 touches"
+   },
+   {
+    "price": 9007,
+    "label": "S1 \u00b7 27 touches"
+   },
+   {
+    "price": 8491.5,
+    "label": "S2 \u00b7 21 touches"
+   }
+  ],
+  "msg": "",
+  "file": "058-strong-BAJAJ-AUTO-1D-reset-view.jpg"
+ },
+ {
+  "n": 59,
+  "symbol": "BAJAJFINSV",
+  "tf": "1D",
+  "price": 1849,
+  "levels": [
+   {
+    "price": 2135,
+    "label": "R3 \u00b7 9 touches"
+   },
+   {
+    "price": 2022,
+    "label": "R1 \u00b7 33 touches"
+   },
+   {
+    "price": 1876.6,
+    "label": "R2 \u00b7 24 touches"
+   },
+   {
+    "price": 1798.9,
+    "label": "S3 \u00b7 4 touches"
+   },
+   {
+    "price": 1741.5,
+    "label": "S1 \u00b7 16 touches"
+   },
+   {
+    "price": 1597,
+    "label": "S2 \u00b7 6 touches"
+   }
+  ],
+  "msg": "",
+  "file": "059-strong-BAJAJFINSV-1D-reset-view.jpg"
+ },
+ {
+  "n": 60,
+  "symbol": "BAJAJHFL",
+  "tf": "1D",
+  "price": 80.05,
+  "levels": [
+   {
+    "price": 120.65,
+    "label": "R3 \u00b7 15 touches"
+   },
+   {
+    "price": 112.6,
+    "label": "R2 \u00b7 19 touches"
+   },
+   {
+    "price": 84.3,
+    "label": "R1 \u00b7 25 touches"
+   },
+   {
+    "price": 79.85,
+    "label": "S1 \u00b7 5 touches"
+   },
+   {
+    "price": 76.8,
+    "label": "S2 \u00b7 2 touches"
+   }
+  ],
+  "msg": "",
+  "file": "060-strong-BAJAJHFL-1D-reset-view.jpg"
+ },
+ {
+  "n": 61,
+  "symbol": "BAJAJHLDNG",
+  "tf": "1D",
+  "price": 11703,
+  "levels": [
+   {
+    "price": 14445,
+    "label": "R3 \u00b7 8 touches"
+   },
+   {
+    "price": 13297,
+    "label": "R2 \u00b7 12 touches"
+   },
+   {
+    "price": 11780,
+    "label": "R1 \u00b7 14 touches"
+   },
+   {
+    "price": 11099.95,
+    "label": "S1 \u00b7 33 touches"
+   },
+   {
+    "price": 10415,
+    "label": "S2 \u00b7 17 touches"
+   },
+   {
+    "price": 10031,
+    "label": "S3 \u00b7 4 touches"
+   }
+  ],
+  "msg": "",
+  "file": "061-strong-BAJAJHLDNG-1D-reset-view.jpg"
+ },
+ {
+  "n": 62,
+  "symbol": "BAJFINANCE",
+  "tf": "1D",
+  "price": 1080,
+  "levels": [
+   {
+    "price": 1126.9,
+    "label": "R1 \u00b7 4 touches"
+   },
+   {
+    "price": 1061,
+    "label": "S3 \u00b7 18 touches"
+   },
+   {
+    "price": 972,
+    "label": "S1 \u00b7 22 touches"
+   },
+   {
+    "price": 887,
+    "label": "S2 \u00b7 22 touches"
+   }
+  ],
+  "msg": "",
+  "file": "062-strong-BAJFINANCE-1D-reset-view.jpg"
+ },
+ {
+  "n": 63,
+  "symbol": "BALKRISIND",
+  "tf": "1D",
+  "price": 2360,
+  "levels": [
+   {
+    "price": 2762,
+    "label": "R2 \u00b7 12 touches"
+   },
+   {
+    "price": 2630,
+    "label": "R3 \u00b7 6 touches"
+   },
+   {
+    "price": 2493.5,
+    "label": "R1 \u00b7 18 touches"
+   },
+   {
+    "price": 2340,
+    "label": "S1 \u00b7 25 touches"
+   },
+   {
+    "price": 2200,
+    "label": "S2 \u00b7 15 touches"
+   },
+   {
+    "price": 2010.1,
+    "label": "S3 \u00b7 8 touches"
+   }
+  ],
+  "msg": "",
+  "file": "063-strong-BALKRISIND-1D-reset-view.jpg"
+ },
+ {
+  "n": 64,
+  "symbol": "BALRAMCHIN",
+  "tf": "1D",
+  "price": 675.45,
+  "levels": [
+   {
+    "price": 736,
+    "label": "R2 \u00b7 3 touches"
+   },
+   {
+    "price": 675.5,
+    "label": "R1 \u00b7 6 touches"
+   },
+   {
+    "price": 568.75,
+    "label": "S3 \u00b7 17 touches"
+   },
+   {
+    "price": 523,
+    "label": "S2 \u00b7 18 touches"
+   },
+   {
+    "price": 453.05,
+    "label": "S1 \u00b7 18 touches"
+   }
+  ],
+  "msg": "",
+  "file": "064-strong-BALRAMCHIN-1D-reset-view.jpg"
+ },
+ {
+  "n": 65,
+  "symbol": "BANDHANBNK",
+  "tf": "1D",
+  "price": 166.66,
+  "levels": [
+   {
+    "price": 193,
+    "label": "R3 \u00b7 8 touches"
+   },
+   {
+    "price": 181.65,
+    "label": "R2 \u00b7 12 touches"
+   },
+   {
+    "price": 171,
+    "label": "R1 \u00b7 26 touches"
+   },
+   {
+    "price": 164,
+    "label": "S3 \u00b7 8 touches"
+   },
+   {
+    "price": 156.3,
+    "label": "S1 \u00b7 22 touches"
+   },
+   {
+    "price": 144.95,
+    "label": "S2 \u00b7 13 touches"
+   }
+  ],
+  "msg": "",
+  "file": "065-strong-BANDHANBNK-1D-reset-view.jpg"
+ },
+ {
+  "n": 66,
+  "symbol": "BANKBARODA",
+  "tf": "1D",
+  "price": 274.9,
+  "levels": [
+   {
+    "price": 309.25,
+    "label": "R2 \u00b7 4 touches"
+   },
+   {
+    "price": 287.2,
+    "label": "R1 \u00b7 16 touches"
+   },
+   {
+    "price": 276.85,
+    "label": "R3 \u00b7 4 touches"
+   },
+   {
+    "price": 264.3,
+    "label": "S2 \u00b7 16 touches"
+   },
+   {
+    "price": 244.15,
+    "label": "S1 \u00b7 26 touches"
+   },
+   {
+    "price": 230.5,
+    "label": "S3 \u00b7 13 touches"
+   }
+  ],
+  "msg": "",
+  "file": "066-strong-BANKBARODA-1D-reset-view.jpg"
+ },
+ {
+  "n": 67,
+  "symbol": "BANKEX",
+  "tf": "1D",
+  "price": 71023.49,
+  "levels": [
+   {
+    "price": 67523.8,
+    "label": "S3 \u00b7 14 touches"
+   },
+   {
+    "price": 64351.35,
+    "label": "S1 \u00b7 48 touches"
+   },
+   {
+    "price": 60286.75,
+    "label": "S2 \u00b7 22 touches"
+   }
+  ],
+  "msg": "",
+  "file": "067-strong-BANKEX-1D-reset-view.jpg"
+ },
+ {
+  "n": 68,
+  "symbol": "BANKINDIA",
+  "tf": "1D",
+  "price": 162.5,
+  "levels": [
+   {
+    "price": 170.5,
+    "label": "R1 \u00b7 3 touches"
+   },
+   {
+    "price": 147.1,
+    "label": "S2 \u00b7 18 touches"
+   },
+   {
+    "price": 137,
+    "label": "S1 \u00b7 21 touches"
+   },
+   {
+    "price": 120.5,
+    "label": "S3 \u00b7 13 touches"
+   }
+  ],
+  "msg": "",
+  "file": "068-strong-BANKINDIA-1D-reset-view.jpg"
+ },
+ {
+  "n": 69,
+  "symbol": "BANKNIFTY",
+  "tf": "1D",
+  "price": 63040.9,
+  "levels": [
+   {
+    "price": 60876.2,
+    "label": "S3 \u00b7 13 touches"
+   },
+   {
+    "price": 57231.25,
+    "label": "S1 \u00b7 48 touches"
+   },
+   {
+    "price": 53561.75,
+    "label": "S2 \u00b7 18 touches"
+   }
+  ],
+  "msg": "",
+  "file": "069-strong-BANKNIFTY-1D-reset-view.jpg"
+ },
+ {
+  "n": 70,
+  "symbol": "BASF",
+  "tf": "1D",
+  "price": 2961.5,
+  "levels": [
+   {
+    "price": 4776.8,
+    "label": "R3 \u00b7 14 touches"
+   },
+   {
+    "price": 4486.5,
+    "label": "R1 \u00b7 18 touches"
+   },
+   {
+    "price": 3714.5,
+    "label": "R2 \u00b7 16 touches"
+   }
+  ],
+  "msg": "",
+  "file": "070-strong-BASF-1D-reset-view.jpg"
+ },
+ {
+  "n": 71,
+  "symbol": "BATAINDIA",
+  "tf": "1D",
+  "price": 624.35,
+  "levels": [
+   {
+    "price": 1219.9,
+    "label": "R1 \u00b7 18 touches"
+   },
+   {
+    "price": 697,
+    "label": "R2 \u00b7 13 touches"
+   },
+   {
+    "price": 666.85,
+    "label": "R3 \u00b7 8 touches"
+   },
+   {
+    "price": 613.15,
+    "label": "S1 \u00b7 9 touches"
+   }
+  ],
+  "msg": "",
+  "file": "071-strong-BATAINDIA-1D-reset-view.jpg"
+ },
+ {
+  "n": 72,
+  "symbol": "BAYERCROP",
+  "tf": "1D",
+  "price": 3345,
+  "levels": [
+   {
+    "price": 5095,
+    "label": "R3 \u00b7 15 touches"
+   },
+   {
+    "price": 4661.05,
+    "label": "R2 \u00b7 16 touches"
+   },
+   {
+    "price": 4313.5,
+    "label": "R1 \u00b7 18 touches"
+   },
+   {
+    "price": 3226.1,
+    "label": "S1 \u00b7 2 touches"
+   }
+  ],
+  "msg": "",
+  "file": "072-strong-BAYERCROP-1D-reset-view.jpg"
+ },
+ {
+  "n": 73,
+  "symbol": "BBTC",
+  "tf": "1D",
+  "price": 1300.1,
+  "levels": [
+   {
+    "price": 1932,
+    "label": "R1 \u00b7 19 touches"
+   },
+   {
+    "price": 1807.9,
+    "label": "R2 \u00b7 16 touches"
+   },
+   {
+    "price": 1511.2,
+    "label": "R3 \u00b7 16 touches"
+   },
+   {
+    "price": 1241.1,
+    "label": "S1 \u00b7 4 touches"
+   }
+  ],
+  "msg": "",
+  "file": "073-strong-BBTC-1D-reset-view.jpg"
+ },
+ {
+  "n": 74,
+  "symbol": "BDL",
+  "tf": "1D",
+  "price": 1077.5,
+  "levels": [
+   {
+    "price": 1450.7,
+    "label": "R1 \u00b7 17 touches"
+   },
+   {
+    "price": 1308.2,
+    "label": "R2 \u00b7 13 touches"
+   },
+   {
+    "price": 1227.7,
+    "label": "R3 \u00b7 12 touches"
+   },
+   {
+    "price": 1071.2,
+    "label": "S1 \u00b7 8 touches"
+   }
+  ],
+  "msg": "",
+  "file": "074-strong-BDL-1D-reset-view.jpg"
+ },
+ {
+  "n": 75,
+  "symbol": "BEL",
+  "tf": "1D",
+  "price": 411.45,
+  "levels": [
+   {
+    "price": 464.4,
+    "label": "R2 \u00b7 4 touches"
+   },
+   {
+    "price": 431,
+    "label": "R1 \u00b7 16 touches"
+   },
+   {
+    "price": 405.55,
+    "label": "S1 \u00b7 32 touches"
+   },
+   {
+    "price": 382.1,
+    "label": "S2 \u00b7 16 touches"
+   },
+   {
+    "price": 299.6,
+    "label": "S3 \u00b7 5 touches"
+   }
+  ],
+  "msg": "",
+  "file": "075-strong-BEL-1D-reset-view.jpg"
+ },
+ {
+  "n": 76,
+  "symbol": "BEML",
+  "tf": "1D",
+  "price": 2346.1,
+  "levels": [
+   {
+    "price": 2437.4,
+    "label": "R1 \u00b7 2 touches"
+   },
+   {
+    "price": 2217.5,
+    "label": "S2 \u00b7 17 touches"
+   },
+   {
+    "price": 1954.8,
+    "label": "S1 \u00b7 20 touches"
+   },
+   {
+    "price": 1770.4,
+    "label": "S3 \u00b7 16 touches"
+   }
+  ],
+  "msg": "",
+  "file": "076-strong-BEML-1D-reset-view.jpg"
+ },
+ {
+  "n": 77,
+  "symbol": "BERGEPAINT",
+  "tf": "1D",
+  "price": 465.05,
+  "levels": [
+   {
+    "price": 582,
+    "label": "R3 \u00b7 10 touches"
+   },
+   {
+    "price": 544.4,
+    "label": "R1 \u00b7 25 touches"
+   },
+   {
+    "price": 492.8,
+    "label": "R2 \u00b7 22 touches"
+   },
+   {
+    "price": 455.75,
+    "label": "S1 \u00b7 15 touches"
+   },
+   {
+    "price": 437.75,
+    "label": "S2 \u00b7 4 touches"
+   },
+   {
+    "price": 404.45,
+    "label": "S3 \u00b7 2 touches"
+   }
+  ],
+  "msg": "",
+  "file": "077-strong-BERGEPAINT-1D-reset-view.jpg"
+ },
+ {
+  "n": 78,
+  "symbol": "BHARATFORG",
+  "tf": "1D",
+  "price": 1771,
+  "levels": [
+   {
+    "price": 2176.1,
+    "label": "R3 \u00b7 7 touches"
+   },
+   {
+    "price": 2044,
+    "label": "R2 \u00b7 9 touches"
+   },
+   {
+    "price": 1836,
+    "label": "R1 \u00b7 12 touches"
+   },
+   {
+    "price": 1362.1,
+    "label": "S2 \u00b7 13 touches"
+   },
+   {
+    "price": 1243.85,
+    "label": "S1 \u00b7 16 touches"
+   },
+   {
+    "price": 1100.5,
+    "label": "S3 \u00b7 8 touches"
+   }
+  ],
+  "msg": "",
+  "file": "078-strong-BHARATFORG-1D-reset-view.jpg"
+ },
+ {
+  "n": 79,
+  "symbol": "BHARTIARTL",
+  "tf": "1D",
+  "price": 2067.9,
+  "levels": [
+   {
+    "price": 2120,
+    "label": "R1 \u00b7 11 touches"
+   },
+   {
+    "price": 2005.8,
+    "label": "S3 \u00b7 15 touches"
+   },
+   {
+    "price": 1901.3,
+    "label": "S1 \u00b7 38 touches"
+   },
+   {
+    "price": 1768.6,
+    "label": "S2 \u00b7 19 touches"
+   }
+  ],
+  "msg": "",
+  "file": "079-strong-BHARTIARTL-1D-reset-view.jpg"
+ },
+ {
+  "n": 80,
+  "symbol": "BHARTIHEXA",
+  "tf": "1D",
+  "price": 1555.2,
+  "levels": [
+   {
+    "price": 1799,
+    "label": "R3 \u00b7 14 touches"
+   },
+   {
+    "price": 1697.9,
+    "label": "R1 \u00b7 25 touches"
+   },
+   {
+    "price": 1585.9,
+    "label": "R2 \u00b7 19 touches"
+   },
+   {
+    "price": 1473.45,
+    "label": "S1 \u00b7 20 touches"
+   },
+   {
+    "price": 1396.35,
+    "label": "S3 \u00b7 5 touches"
+   },
+   {
+    "price": 1260,
+    "label": "S2 \u00b7 5 touches"
+   }
+  ],
+  "msg": "",
+  "file": "080-strong-BHARTIHEXA-1D-reset-view.jpg"
+ },
+ {
+  "n": 81,
+  "symbol": "BHEL",
+  "tf": "1D",
+  "price": 421.95,
+  "levels": [
+   {
+    "price": 455.95,
+    "label": "R2 \u00b7 4 touches"
+   },
+   {
+    "price": 429.15,
+    "label": "R1 \u00b7 13 touches"
+   },
+   {
+    "price": 270.35,
+    "label": "S2 \u00b7 14 touches"
+   },
+   {
+    "price": 243.5,
+    "label": "S1 \u00b7 16 touches"
+   },
+   {
+    "price": 217.85,
+    "label": "S3 \u00b7 10 touches"
+   }
+  ],
+  "msg": "",
+  "file": "081-strong-BHEL-1D-reset-view.jpg"
+ },
+ {
+  "n": 82,
+  "symbol": "BIKAJI",
+  "tf": "1D",
+  "price": 527.4,
+  "levels": [
+   {
+    "price": 739.5,
+    "label": "R1 \u00b7 24 touches"
+   },
+   {
+    "price": 693.4,
+    "label": "R3 \u00b7 18 touches"
+   },
+   {
+    "price": 642.3,
+    "label": "R2 \u00b7 22 touches"
+   },
+   {
+    "price": 509.9,
+    "label": "S2 \u00b7 2 touches"
+   },
+   {
+    "price": 477,
+    "label": "S3 \u00b7 2 touches"
+   },
+   {
+    "price": 450,
+    "label": "S1 \u00b7 2 touches"
+   }
+  ],
+  "msg": "",
+  "file": "082-strong-BIKAJI-1D-reset-view.jpg"
+ },
+ {
+  "n": 83,
+  "symbol": "BIOCON",
+  "tf": "1D",
+  "price": 362,
+  "levels": [
+   {
+    "price": 431.75,
+    "label": "R3 \u00b7 12 touches"
+   },
+   {
+    "price": 399.6,
+    "label": "R1 \u00b7 20 touches"
+   },
+   {
+    "price": 364.8,
+    "label": "R2 \u00b7 18 touches"
+   },
+   {
+    "price": 347.1,
+    "label": "S1 \u00b7 24 touches"
+   },
+   {
+    "price": 327.6,
+    "label": "S2 \u00b7 7 touches"
+   },
+   {
+    "price": 299,
+    "label": "S3 \u00b7 2 touches"
+   }
+  ],
+  "msg": "",
+  "file": "083-strong-BIOCON-1D-reset-view.jpg"
+ },
+ {
+  "n": 84,
+  "symbol": "BLS",
+  "tf": "1D",
+  "price": 216.85,
+  "levels": [
+   {
+    "price": 312.3,
+    "label": "R2 \u00b7 13 touches"
+   },
+   {
+    "price": 273,
+    "label": "R3 \u00b7 12 touches"
+   },
+   {
+    "price": 238.5,
+    "label": "R1 \u00b7 14 touches"
+   },
+   {
+    "price": 213.35,
+    "label": "S1 \u00b7 3 touches"
+   }
+  ],
+  "msg": "",
+  "file": "084-strong-BLS-1D-reset-view.jpg"
+ },
+ {
+  "n": 85,
+  "symbol": "BLUEDART",
+  "tf": "1D",
+  "price": 4560,
+  "levels": [
+   {
+    "price": 6127.5,
+    "label": "R3 \u00b7 12 touches"
+   },
+   {
+    "price": 5646.5,
+    "label": "R1 \u00b7 17 touches"
+   },
+   {
+    "price": 5159.5,
+    "label": "R2 \u00b7 14 touches"
+   },
+   {
+    "price": 4545,
+    "label": "S1 \u00b7 6 touches"
+   }
+  ],
+  "msg": "",
+  "file": "085-strong-BLUEDART-1D-reset-view.jpg"
+ },
+ {
+  "n": 86,
+  "symbol": "BLUEJET",
+  "tf": "1D",
+  "price": 516.8,
+  "levels": [
+   {
+    "price": 615.6,
+    "label": "R1 \u00b7 12 touches"
+   },
+   {
+    "price": 563.7,
+    "label": "R3 \u00b7 10 touches"
+   },
+   {
+    "price": 528.3,
+    "label": "R2 \u00b7 12 touches"
+   },
+   {
+    "price": 506,
+    "label": "S1 \u00b7 6 touches"
+   },
+   {
+    "price": 430.1,
+    "label": "S2 \u00b7 5 touches"
+   },
+   {
+    "price": 400.1,
+    "label": "S3 \u00b7 4 touches"
+   }
+  ],
+  "msg": "",
+  "file": "086-strong-BLUEJET-1D-reset-view.jpg"
+ },
+ {
+  "n": 87,
+  "symbol": "BLUESTARCO",
+  "tf": "1D",
+  "price": 1735,
+  "levels": [
+   {
+    "price": 1984,
+    "label": "R2 \u00b7 15 touches"
+   },
+   {
+    "price": 1921,
+    "label": "R3 \u00b7 7 touches"
+   },
+   {
+    "price": 1809,
+    "label": "R1 \u00b7 22 touches"
+   },
+   {
+    "price": 1688,
+    "label": "S2 \u00b7 16 touches"
+   },
+   {
+    "price": 1554.3,
+    "label": "S1 \u00b7 17 touches"
+   },
+   {
+    "price": 1444,
+    "label": "S3 \u00b7 6 touches"
+   }
+  ],
+  "msg": "",
+  "file": "087-strong-BLUESTARCO-1D-reset-view.jpg"
+ },
+ {
+  "n": 88,
+  "symbol": "BOSCHLTD",
+  "tf": "1D",
+  "price": 49170,
+  "levels": [
+   {
+    "price": 49795,
+    "label": "R1 \u00b7 5 touches"
+   },
+   {
+    "price": 42565,
+    "label": "S3 \u00b7 10 touches"
+   },
+   {
+    "price": 38395,
+    "label": "S1 \u00b7 20 touches"
+   },
+   {
+    "price": 35680,
+    "label": "S2 \u00b7 19 touches"
+   }
+  ],
+  "msg": "",
+  "file": "088-strong-BOSCHLTD-1D-reset-view.jpg"
+ },
+ {
+  "n": 89,
+  "symbol": "BPCL",
+  "tf": "1D",
+  "price": 308.55,
+  "levels": [
+   {
+    "price": 381.4,
+    "label": "R3 \u00b7 9 touches"
+   },
+   {
+    "price": 352.4,
+    "label": "R2 \u00b7 13 touches"
+   },
+   {
+    "price": 326.35,
+    "label": "R1 \u00b7 24 touches"
+   },
+   {
+    "price": 304.7,
+    "label": "S1 \u00b7 29 touches"
+   },
+   {
+    "price": 283.4,
+    "label": "S2 \u00b7 10 touches"
+   },
+   {
+    "price": 266.6,
+    "label": "S3 \u00b7 7 touches"
+   }
+  ],
+  "msg": "",
+  "file": "089-strong-BPCL-1D-reset-view.jpg"
+ },
+ {
+  "n": 90,
+  "symbol": "BRIGADE",
+  "tf": "1D",
+  "price": 617.85,
+  "levels": [
+   {
+    "price": 735,
+    "label": "R2 \u00b7 11 touches"
+   },
+   {
+    "price": 678.75,
+    "label": "R1 \u00b7 14 touches"
+   },
+   {
+    "price": 622.6,
+    "label": "R3 \u00b7 10 touches"
+   },
+   {
+    "price": 564.1,
+    "label": "S1 \u00b7 11 touches"
+   },
+   {
+    "price": 532.75,
+    "label": "S2 \u00b7 8 touches"
+   },
+   {
+    "price": 480.1,
+    "label": "S3 \u00b7 5 touches"
+   }
+  ],
+  "msg": "",
+  "file": "090-strong-BRIGADE-1D-reset-view.jpg"
+ },
+ {
+  "n": 91,
+  "symbol": "BRITANNIA",
+  "tf": "1D",
+  "price": 5065,
+  "levels": [
+   {
+    "price": 6208.5,
+    "label": "R3 \u00b7 11 touches"
+   },
+   {
+    "price": 5841,
+    "label": "R1 \u00b7 33 touches"
+   },
+   {
+    "price": 5425,
+    "label": "R2 \u00b7 22 touches"
+   },
+   {
+    "price": 4964,
+    "label": "S1 \u00b7 15 touches"
+   },
+   {
+    "price": 4760.15,
+    "label": "S3 \u00b7 2 touches"
+   },
+   {
+    "price": 4605.05,
+    "label": "S2 \u00b7 9 touches"
+   }
+  ],
+  "msg": "",
+  "file": "091-strong-BRITANNIA-1D-reset-view.jpg"
+ },
+ {
+  "n": 92,
+  "symbol": "BSE",
+  "tf": "1D",
+  "price": 3945,
+  "levels": [
+   {
+    "price": 4121,
+    "label": "R1 \u00b7 3 touches"
+   },
+   {
+    "price": 3474.5,
+    "label": "S3 \u00b7 10 touches"
+   },
+   {
+    "price": 2865.6,
+    "label": "S2 \u00b7 11 touches"
+   },
+   {
+    "price": 2570.2,
+    "label": "S1 \u00b7 14 touches"
+   }
+  ],
+  "msg": "",
+  "file": "092-strong-BSE-1D-reset-view.jpg"
+ },
+ {
+  "n": 93,
+  "symbol": "BSOFT",
+  "tf": "1D",
+  "price": 299.15,
+  "levels": [
+   {
+    "price": 446.95,
+    "label": "R3 \u00b7 11 touches"
+   },
+   {
+    "price": 388.95,
+    "label": "R1 \u00b7 17 touches"
+   },
+   {
+    "price": 366.2,
+    "label": "R2 \u00b7 14 touches"
+   },
+   {
+    "price": 295.05,
+    "label": "S2 \u00b7 4 touches"
+   },
+   {
+    "price": 269.2,
+    "label": "S1 \u00b7 6 touches"
+   }
+  ],
+  "msg": "",
+  "file": "093-strong-BSOFT-1D-reset-view.jpg"
+ },
+ {
+  "n": 94,
+  "symbol": "CAMPUS",
+  "tf": "1D",
+  "price": 190.27,
+  "levels": [
+   {
+    "price": 281.75,
+    "label": "R3 \u00b7 13 touches"
+   },
+   {
+    "price": 259.7,
+    "label": "R1 \u00b7 26 touches"
+   },
+   {
+    "price": 243.05,
+    "label": "R2 \u00b7 16 touches"
+   }
+  ],
+  "msg": "",
+  "file": "094-strong-CAMPUS-1D-reset-view.jpg"
+ },
+ {
+  "n": 95,
+  "symbol": "CAMS",
+  "tf": "1D",
+  "price": 740,
+  "levels": [
+   {
+    "price": 857.8,
+    "label": "R3 \u00b7 5 touches"
+   },
+   {
+    "price": 812,
+    "label": "R2 \u00b7 15 touches"
+   },
+   {
+    "price": 765.9,
+    "label": "R1 \u00b7 33 touches"
+   },
+   {
+    "price": 720,
+    "label": "S1 \u00b7 23 touches"
+   },
+   {
+    "price": 665.05,
+    "label": "S2 \u00b7 10 touches"
+   },
+   {
+    "price": 623.25,
+    "label": "S3 \u00b7 7 touches"
+   }
+  ],
+  "msg": "",
+  "file": "095-strong-CAMS-1D-reset-view.jpg"
+ },
+ {
+  "n": 96,
+  "symbol": "CANBK",
+  "tf": "1D",
+  "price": 131.11,
+  "levels": [
+   {
+    "price": 160.8,
+    "label": "R3 \u00b7 5 touches"
+   },
+   {
+    "price": 150.35,
+    "label": "R2 \u00b7 7 touches"
+   },
+   {
+    "price": 136.35,
+    "label": "R1 \u00b7 12 touches"
+   },
+   {
+    "price": 127.75,
+    "label": "S1 \u00b7 21 touches"
+   },
+   {
+    "price": 117,
+    "label": "S2 \u00b7 10 touches"
+   },
+   {
+    "price": 103.55,
+    "label": "S3 \u00b7 9 touches"
+   }
+  ],
+  "msg": "",
+  "file": "096-strong-CANBK-1D-reset-view.jpg"
+ },
+ {
+  "n": 97,
+  "symbol": "CANFINHOME",
+  "tf": "1D",
+  "price": 795.3,
+  "levels": [
+   {
+    "price": 943.9,
+    "label": "R2 \u00b7 11 touches"
+   },
+   {
+    "price": 873.1,
+    "label": "R1 \u00b7 16 touches"
+   },
+   {
+    "price": 831.9,
+    "label": "R3 \u00b7 5 touches"
+   },
+   {
+    "price": 795,
+    "label": "S1 \u00b7 26 touches"
+   },
+   {
+    "price": 750,
+    "label": "S2 \u00b7 14 touches"
+   },
+   {
+    "price": 708.6,
+    "label": "S3 \u00b7 11 touches"
+   }
+  ],
+  "msg": "",
+  "file": "097-strong-CANFINHOME-1D-reset-view.jpg"
+ },
+ {
+  "n": 98,
+  "symbol": "CAPLIPOINT",
+  "tf": "1D",
+  "price": 2062.7,
+  "levels": [
+   {
+    "price": 2597.5,
+    "label": "R3 \u00b7 10 touches"
+   },
+   {
+    "price": 2435.4,
+    "label": "R2 \u00b7 10 touches"
+   },
+   {
+    "price": 2125,
+    "label": "R1 \u00b7 15 touches"
+   },
+   {
+    "price": 1939,
+    "label": "S1 \u00b7 21 touches"
+   },
+   {
+    "price": 1828.5,
+    "label": "S2 \u00b7 11 touches"
+   },
+   {
+    "price": 1710,
+    "label": "S3 \u00b7 7 touches"
+   }
+  ],
+  "msg": "",
+  "file": "098-strong-CAPLIPOINT-1D-reset-view.jpg"
+ },
+ {
+  "n": 99,
+  "symbol": "CARBORUNIV",
+  "tf": "1D",
+  "price": 1001.2,
+  "levels": [
+   {
+    "price": 1194,
+    "label": "R3 \u00b7 8 touches"
+   },
+   {
+    "price": 1105.3,
+    "label": "R2 \u00b7 11 touches"
+   },
+   {
+    "price": 1018.1,
+    "label": "R1 \u00b7 19 touches"
+   },
+   {
+    "price": 959,
+    "label": "S3 \u00b7 8 touches"
+   },
+   {
+    "price": 915.5,
+    "label": "S1 \u00b7 17 touches"
+   },
+   {
+    "price": 827,
+    "label": "S2 \u00b7 10 touches"
+   }
+  ],
+  "msg": "",
+  "file": "099-strong-CARBORUNIV-1D-reset-view.jpg"
+ },
+ {
+  "n": 100,
+  "symbol": "CASTROLIND",
+  "tf": "1D",
+  "price": 189.65,
+  "levels": [
+   {
+    "price": 218.9,
+    "label": "R3 \u00b7 9 touches"
+   },
+   {
+    "price": 205.5,
+    "label": "R2 \u00b7 15 touches"
+   },
+   {
+    "price": 189.65,
+    "label": "R1 \u00b7 42 touches"
+   },
+   {
+    "price": 181.2,
+    "label": "S1 \u00b7 12 touches"
+   },
+   {
+    "price": 170.1,
+    "label": "S2 \u00b7 2 touches"
+   }
+  ],
+  "msg": "",
+  "file": "100-strong-CASTROLIND-1D-reset-view.jpg"
+ },
+ {
+  "n": 101,
+  "symbol": "CCL",
+  "tf": "1D",
+  "price": 922,
+  "levels": [
+   {
+    "price": 1213.7,
+    "label": "R3 \u00b7 10 touches"
+   },
+   {
+    "price": 1126.9,
+    "label": "R2 \u00b7 11 touches"
+   },
+   {
+    "price": 1047.6,
+    "label": "R1 \u00b7 17 touches"
+   },
+   {
+    "price": 910,
+    "label": "S1 \u00b7 11 touches"
+   },
+   {
+    "price": 844.35,
+    "label": "S2 \u00b7 11 touches"
+   },
+   {
+    "price": 586,
+    "label": "S3 \u00b7 5 touches"
+   }
+  ],
+  "msg": "",
+  "file": "101-strong-CCL-1D-reset-view.jpg"
+ },
+ {
+  "n": 102,
+  "symbol": "CDSL",
+  "tf": "1D",
+  "price": 1453,
+  "levels": [
+   {
+    "price": 1814,
+    "label": "R3 \u00b7 3 touches"
+   },
+   {
+    "price": 1625,
+    "label": "R1 \u00b7 13 touches"
+   },
+   {
+    "price": 1508,
+    "label": "R2 \u00b7 9 touches"
+   },
+   {
+    "price": 1421,
+    "label": "S2 \u00b7 16 touches"
+   },
+   {
+    "price": 1269.3,
+    "label": "S1 \u00b7 21 touches"
+   },
+   {
+    "price": 1183,
+    "label": "S3 \u00b7 11 touches"
+   }
+  ],
+  "msg": "",
+  "file": "102-strong-CDSL-1D-reset-view.jpg"
+ },
+ {
+  "n": 103,
+  "symbol": "CEATLTD",
+  "tf": "1D",
+  "price": 3552.2,
+  "levels": [
+   {
+    "price": 4128.3,
+    "label": "R3 \u00b7 3 touches"
+   },
+   {
+    "price": 3940,
+    "label": "R1 \u00b7 19 touches"
+   },
+   {
+    "price": 3709.3,
+    "label": "R2 \u00b7 6 touches"
+   },
+   {
+    "price": 3529,
+    "label": "S1 \u00b7 22 touches"
+   },
+   {
+    "price": 3289.5,
+    "label": "S2 \u00b7 20 touches"
+   },
+   {
+    "price": 3051.05,
+    "label": "S3 \u00b7 13 touches"
+   }
+  ],
+  "msg": "",
+  "file": "103-strong-CEATLTD-1D-reset-view.jpg"
+ },
+ {
+  "n": 104,
+  "symbol": "CENTRALBK",
+  "tf": "1D",
+  "price": 32.99,
+  "levels": [
+   {
+    "price": 38.7,
+    "label": "R2 \u00b7 16 touches"
+   },
+   {
+    "price": 36.3,
+    "label": "R1 \u00b7 22 touches"
+   },
+   {
+    "price": 34.25,
+    "label": "R3 \u00b7 9 touches"
+   },
+   {
+    "price": 32.05,
+    "label": "S1 \u00b7 13 touches"
+   },
+   {
+    "price": 30.1,
+    "label": "S2 \u00b7 8 touches"
+   }
+  ],
+  "msg": "",
+  "file": "104-strong-CENTRALBK-1D-reset-view.jpg"
+ },
+ {
+  "n": 105,
+  "symbol": "CENTURYPLY",
+  "tf": "1D",
+  "price": 649.05,
+  "levels": [
+   {
+    "price": 813.7,
+    "label": "R3 \u00b7 18 touches"
+   },
+   {
+    "price": 754,
+    "label": "R1 \u00b7 31 touches"
+   },
+   {
+    "price": 710,
+    "label": "R2 \u00b7 20 touches"
+   },
+   {
+    "price": 642.25,
+    "label": "S1 \u00b7 7 touches"
+   },
+   {
+    "price": 617.5,
+    "label": "S2 \u00b7 2 touches"
+   }
+  ],
+  "msg": "",
+  "file": "105-strong-CENTURYPLY-1D-reset-view.jpg"
+ },
+ {
+  "n": 106,
+  "symbol": "CERA",
+  "tf": "1D",
+  "price": 5165,
+  "levels": [
+   {
+    "price": 6655.5,
+    "label": "R3 \u00b7 11 touches"
+   },
+   {
+    "price": 6267.5,
+    "label": "R1 \u00b7 20 touches"
+   },
+   {
+    "price": 5785,
+    "label": "R2 \u00b7 13 touches"
+   },
+   {
+    "price": 5131.5,
+    "label": "S1 \u00b7 17 touches"
+   },
+   {
+    "price": 4796.5,
+    "label": "S2 \u00b7 5 touches"
+   },
+   {
+    "price": 4518.2,
+    "label": "S3 \u00b7 4 touches"
+   }
+  ],
+  "msg": "",
+  "file": "106-strong-CERA-1D-reset-view.jpg"
+ },
+ {
+  "n": 107,
+  "symbol": "CESC",
+  "tf": "1D",
+  "price": 127.39,
+  "levels": [
+   {
+    "price": 177.7,
+    "label": "R1 \u00b7 21 touches"
+   },
+   {
+    "price": 162.8,
+    "label": "R2 \u00b7 19 touches"
+   },
+   {
+    "price": 147.65,
+    "label": "R3 \u00b7 14 touches"
+   },
+   {
+    "price": 126.8,
+    "label": "S1 \u00b7 7 touches"
+   },
+   {
+    "price": 122.15,
+    "label": "S2 \u00b7 2 touches"
+   }
+  ],
+  "msg": "",
+  "file": "107-strong-CESC-1D-reset-view.jpg"
+ },
+ {
+  "n": 108,
+  "symbol": "CGCL",
+  "tf": "1D",
+  "price": 227.59,
+  "levels": [
+   {
+    "price": 258.8,
+    "label": "R2 \u00b7 5 touches"
+   },
+   {
+    "price": 242.4,
+    "label": "R3 \u00b7 5 touches"
+   },
+   {
+    "price": 231.7,
+    "label": "R1 \u00b7 5 touches"
+   },
+   {
+    "price": 191.55,
+    "label": "S2 \u00b7 17 touches"
+   },
+   {
+    "price": 179,
+    "label": "S1 \u00b7 25 touches"
+   },
+   {
+    "price": 160.9,
+    "label": "S3 \u00b7 12 touches"
+   }
+  ],
+  "msg": "",
+  "file": "108-strong-CGCL-1D-reset-view.jpg"
+ },
+ {
+  "n": 109,
+  "symbol": "CGPOWER",
+  "tf": "1D",
+  "price": 793,
+  "levels": [
+   {
+    "price": 913.3,
+    "label": "R1 \u00b7 12 touches"
+   },
+   {
+    "price": 848.7,
+    "label": "R2 \u00b7 9 touches"
+   },
+   {
+    "price": 814.85,
+    "label": "R3 \u00b7 5 touches"
+   },
+   {
+    "price": 753.6,
+    "label": "S3 \u00b7 14 touches"
+   },
+   {
+    "price": 705.2,
+    "label": "S2 \u00b7 14 touches"
+   },
+   {
+    "price": 661,
+    "label": "S1 \u00b7 21 touches"
+   }
+  ],
+  "msg": "",
+  "file": "109-strong-CGPOWER-1D-reset-view.jpg"
+ },
+ {
+  "n": 110,
+  "symbol": "CHALET",
+  "tf": "1D",
+  "price": 859.55,
+  "levels": [
+   {
+    "price": 1070.1,
+    "label": "R2 \u00b7 5 touches"
+   },
+   {
+    "price": 977.7,
+    "label": "R3 \u00b7 4 touches"
+   },
+   {
+    "price": 929,
+    "label": "R1 \u00b7 22 touches"
+   },
+   {
+    "price": 858.85,
+    "label": "S1 \u00b7 29 touches"
+   },
+   {
+    "price": 798,
+    "label": "S2 \u00b7 16 touches"
+   },
+   {
+    "price": 736,
+    "label": "S3 \u00b7 8 touches"
+   }
+  ],
+  "msg": "",
+  "file": "110-strong-CHALET-1D-reset-view.jpg"
+ },
+ {
+  "n": 111,
+  "symbol": "CHAMBLFERT",
+  "tf": "1D",
+  "price": 374.25,
+  "levels": [
+   {
+    "price": 560,
+    "label": "R3 \u00b7 15 touches"
+   },
+   {
+    "price": 469,
+    "label": "R1 \u00b7 21 touches"
+   },
+   {
+    "price": 434.75,
+    "label": "R2 \u00b7 19 touches"
+   }
+  ],
+  "msg": "",
+  "file": "111-strong-CHAMBLFERT-1D-reset-view.jpg"
+ },
+ {
+  "n": 112,
+  "symbol": "CHENNPETRO",
+  "tf": "1D",
+  "price": 1352.5,
+  "levels": [
+   {
+    "price": 1628.7,
+    "label": "R3 \u00b7 4 touches"
+   },
+   {
+    "price": 1489.7,
+    "label": "R2 \u00b7 5 touches"
+   },
+   {
+    "price": 1360.8,
+    "label": "R1 \u00b7 8 touches"
+   },
+   {
+    "price": 869.35,
+    "label": "S2 \u00b7 9 touches"
+   },
+   {
+    "price": 789.1,
+    "label": "S3 \u00b7 8 touches"
+   },
+   {
+    "price": 664.1,
+    "label": "S1 \u00b7 9 touches"
+   }
+  ],
+  "msg": "",
+  "file": "112-strong-CHENNPETRO-1D-reset-view.jpg"
+ },
+ {
+  "n": 113,
+  "symbol": "CHOICEIN",
+  "tf": "1D",
+  "price": 770.45,
+  "levels": [
+   {
+    "price": 854.3,
+    "label": "R2 \u00b7 7 touches"
+   },
+   {
+    "price": 806,
+    "label": "R1 \u00b7 20 touches"
+   },
+   {
+    "price": 756,
+    "label": "S2 \u00b7 15 touches"
+   },
+   {
+    "price": 702,
+    "label": "S1 \u00b7 17 touches"
+   },
+   {
+    "price": 484.7,
+    "label": "S3 \u00b7 8 touches"
+   }
+  ],
+  "msg": "",
+  "file": "113-strong-CHOICEIN-1D-reset-view.jpg"
+ },
+ {
+  "n": 114,
+  "symbol": "CHOLAFIN",
+  "tf": "1D",
+  "price": 1802,
+  "levels": [
+   {
+    "price": 1907,
+    "label": "R1 \u00b7 9 touches"
+   },
+   {
+    "price": 1782,
+    "label": "S3 \u00b7 15 touches"
+   },
+   {
+    "price": 1665,
+    "label": "S2 \u00b7 18 touches"
+   },
+   {
+    "price": 1535.3,
+    "label": "S1 \u00b7 22 touches"
+   }
+  ],
+  "msg": "",
+  "file": "114-strong-CHOLAFIN-1D-reset-view.jpg"
+ },
+ {
+  "n": 115,
+  "symbol": "CHOLAHLDNG",
+  "tf": "1D",
+  "price": 1362.4,
+  "levels": [
+   {
+    "price": 1965,
+    "label": "R2 \u00b7 16 touches"
+   },
+   {
+    "price": 1760.1,
+    "label": "R1 \u00b7 17 touches"
+   },
+   {
+    "price": 1543.2,
+    "label": "R3 \u00b7 13 touches"
+   },
+   {
+    "price": 1360.3,
+    "label": "S1 \u00b7 10 touches"
+   }
+  ],
+  "msg": "",
+  "file": "115-strong-CHOLAHLDNG-1D-reset-view.jpg"
+ },
+ {
+  "n": 116,
+  "symbol": "CIPLA",
+  "tf": "1D",
+  "price": 1439.9,
+  "levels": [
+   {
+    "price": 1569,
+    "label": "R2 \u00b7 9 touches"
+   },
+   {
+    "price": 1502,
+    "label": "R1 \u00b7 46 touches"
+   },
+   {
+    "price": 1454.5,
+    "label": "R3 \u00b7 2 touches"
+   },
+   {
+    "price": 1406.1,
+    "label": "S1 \u00b7 25 touches"
+   },
+   {
+    "price": 1308.8,
+    "label": "S2 \u00b7 13 touches"
+   },
+   {
+    "price": 1222,
+    "label": "S3 \u00b7 4 touches"
+   }
+  ],
+  "msg": "",
+  "file": "116-strong-CIPLA-1D-reset-view.jpg"
+ },
+ {
+  "n": 117,
+  "symbol": "CLEAN",
+  "tf": "1D",
+  "price": 685.3,
+  "levels": [
+   {
+    "price": 899.5,
+    "label": "R2 \u00b7 10 touches"
+   },
+   {
+    "price": 830.8,
+    "label": "R1 \u00b7 14 touches"
+   },
+   {
+    "price": 716.1,
+    "label": "R3 \u00b7 10 touches"
+   },
+   {
+    "price": 674.95,
+    "label": "S2 \u00b7 2 touches"
+   },
+   {
+    "price": 645.05,
+    "label": "S1 \u00b7 2 touches"
+   }
+  ],
+  "msg": "",
+  "file": "117-strong-CLEAN-1D-reset-view.jpg"
+ },
+ {
+  "n": 118,
+  "symbol": "COALINDIA",
+  "tf": "1D",
+  "price": 388.85,
+  "levels": [
+   {
+    "price": 464,
+    "label": "R3 \u00b7 10 touches"
+   },
+   {
+    "price": 429.4,
+    "label": "R2 \u00b7 23 touches"
+   },
+   {
+    "price": 402.1,
+    "label": "R1 \u00b7 33 touches"
+   },
+   {
+    "price": 378.35,
+    "label": "S1 \u00b7 27 touches"
+   },
+   {
+    "price": 356,
+    "label": "S2 \u00b7 5 touches"
+   }
+  ],
+  "msg": "",
+  "file": "118-strong-COALINDIA-1D-reset-view.jpg"
+ },
+ {
+  "n": 119,
+  "symbol": "COCHINSHIP",
+  "tf": "1D",
+  "price": 1126,
+  "levels": [
+   {
+    "price": 1734.9,
+    "label": "R3 \u00b7 11 touches"
+   },
+   {
+    "price": 1557,
+    "label": "R2 \u00b7 17 touches"
+   },
+   {
+    "price": 1382.6,
+    "label": "R1 \u00b7 18 touches"
+   }
+  ],
+  "msg": "",
+  "file": "119-strong-COCHINSHIP-1D-reset-view.jpg"
+ },
+ {
+  "n": 120,
+  "symbol": "COFORGE",
+  "tf": "1D",
+  "price": 2071,
+  "levels": [
+   {
+    "price": 2073.8,
+    "label": "R1 \u00b7 3 touches"
+   },
+   {
+    "price": 1842,
+    "label": "S1 \u00b7 18 touches"
+   },
+   {
+    "price": 1741.9,
+    "label": "S2 \u00b7 17 touches"
+   },
+   {
+    "price": 1593,
+    "label": "S3 \u00b7 12 touches"
+   }
+  ],
+  "msg": "",
+  "file": "120-strong-COFORGE-1D-reset-view.jpg"
+ },
+ {
+  "n": 121,
+  "symbol": "COHANCE",
+  "tf": "1D",
+  "price": 497.55,
+  "levels": [
+   {
+    "price": 1102.25,
+    "label": "R2 \u00b7 8 touches"
+   },
+   {
+    "price": 1020.5,
+    "label": "R1 \u00b7 11 touches"
+   },
+   {
+    "price": 917.85,
+    "label": "R3 \u00b7 6 touches"
+   },
+   {
+    "price": 482.25,
+    "label": "S1 \u00b7 11 touches"
+   },
+   {
+    "price": 437.4,
+    "label": "S2 \u00b7 11 touches"
+   },
+   {
+    "price": 411,
+    "label": "S3 \u00b7 9 touches"
+   }
+  ],
+  "msg": "",
+  "file": "121-strong-COHANCE-1D-reset-view.jpg"
+ },
+ {
+  "n": 122,
+  "symbol": "COLPAL",
+  "tf": "1D",
+  "price": 1770,
+  "levels": [
+   {
+    "price": 2491.9,
+    "label": "R3 \u00b7 11 touches"
+   },
+   {
+    "price": 2311.5,
+    "label": "R2 \u00b7 16 touches"
+   },
+   {
+    "price": 2151,
+    "label": "R1 \u00b7 28 touches"
+   },
+   {
+    "price": 1758.6,
+    "label": "S1 \u00b7 6 touches"
+   },
+   {
+    "price": 1680.8,
+    "label": "S2 \u00b7 3 touches"
+   }
+  ],
+  "msg": "",
+  "file": "122-strong-COLPAL-1D-reset-view.jpg"
+ },
+ {
+  "n": 123,
+  "symbol": "CONCOR",
+  "tf": "1D",
+  "price": 420.7,
+  "levels": [
+   {
+    "price": 573.45,
+    "label": "R3 \u00b7 12 touches"
+   },
+   {
+    "price": 524.25,
+    "label": "R1 \u00b7 27 touches"
+   },
+   {
+    "price": 493.05,
+    "label": "R2 \u00b7 17 touches"
+   }
+  ],
+  "msg": "",
+  "file": "123-strong-CONCOR-1D-reset-view.jpg"
+ },
+ {
+  "n": 124,
+  "symbol": "CONCORDBIO",
+  "tf": "1D",
+  "price": 549.5,
+  "levels": [
+   {
+    "price": 807.5,
+    "label": "R3 \u00b7 8 touches"
+   },
+   {
+    "price": 756.5,
+    "label": "R2 \u00b7 12 touches"
+   },
+   {
+    "price": 692.5,
+    "label": "R1 \u00b7 14 touches"
+   },
+   {
+    "price": 547.1,
+    "label": "S1 \u00b7 5 touches"
+   },
+   {
+    "price": 505.1,
+    "label": "S2 \u00b7 4 touches"
+   }
+  ],
+  "msg": "",
+  "file": "124-strong-CONCORDBIO-1D-reset-view.jpg"
+ },
+ {
+  "n": 125,
+  "symbol": "COROMANDEL",
+  "tf": "1D",
+  "price": 1959.8,
+  "levels": [
+   {
+    "price": 2363,
+    "label": "R3 \u00b7 16 touches"
+   },
+   {
+    "price": 2190.1,
+    "label": "R1 \u00b7 25 touches"
+   },
+   {
+    "price": 2064.9,
+    "label": "R2 \u00b7 16 touches"
+   },
+   {
+    "price": 1946.4,
+    "label": "S1 \u00b7 17 touches"
+   },
+   {
+    "price": 1850,
+    "label": "S3 \u00b7 6 touches"
+   },
+   {
+    "price": 1752.25,
+    "label": "S2 \u00b7 13 touches"
+   }
+  ],
+  "msg": "",
+  "file": "125-strong-COROMANDEL-1D-reset-view.jpg"
+ },
+ {
+  "n": 126,
+  "symbol": "CRAFTSMAN",
+  "tf": "1D",
+  "price": 12005,
+  "levels": [
+   {
+    "price": 12210,
+    "label": "R1 \u00b7 2 touches"
+   },
+   {
+    "price": 9980,
+    "label": "S3 \u00b7 8 touches"
+   },
+   {
+    "price": 7067,
+    "label": "S1 \u00b7 17 touches"
+   },
+   {
+    "price": 6530,
+    "label": "S2 \u00b7 12 touches"
+   }
+  ],
+  "msg": "",
+  "file": "126-strong-CRAFTSMAN-1D-reset-view.jpg"
+ },
+ {
+  "n": 127,
+  "symbol": "CREDITACC",
+  "tf": "1D",
+  "price": 999,
+  "levels": [
+   {
+    "price": 1438,
+    "label": "R3 \u00b7 15 touches"
+   },
+   {
+    "price": 1324.7,
+    "label": "R2 \u00b7 19 touches"
+   },
+   {
+    "price": 1229.1,
+    "label": "R1 \u00b7 19 touches"
+   },
+   {
+    "price": 993.9,
+    "label": "S1 \u00b7 6 touches"
+   },
+   {
+    "price": 963.1,
+    "label": "S3 \u00b7 2 touches"
+   },
+   {
+    "price": 905.5,
+    "label": "S2 \u00b7 4 touches"
+   }
+  ],
+  "msg": "",
+  "file": "127-strong-CREDITACC-1D-reset-view.jpg"
+ },
+ {
+  "n": 128,
+  "symbol": "CRISIL",
+  "tf": "1D",
+  "price": 3940,
+  "levels": [
+   {
+    "price": 5400,
+    "label": "R3 \u00b7 10 touches"
+   },
+   {
+    "price": 4795,
+    "label": "R2 \u00b7 17 touches"
+   },
+   {
+    "price": 4437,
+    "label": "R1 \u00b7 24 touches"
+   },
+   {
+    "price": 3775,
+    "label": "S1 \u00b7 3 touches"
+   }
+  ],
+  "msg": "",
+  "file": "128-strong-CRISIL-1D-reset-view.jpg"
+ },
+ {
+  "n": 129,
+  "symbol": "CROMPTON",
+  "tf": "1D",
+  "price": 211,
+  "levels": [
+   {
+    "price": 339.5,
+    "label": "R1 \u00b7 15 touches"
+   },
+   {
+    "price": 271.85,
+    "label": "R3 \u00b7 12 touches"
+   },
+   {
+    "price": 251.75,
+    "label": "R2 \u00b7 13 touches"
+   },
+   {
+    "price": 205.5,
+    "label": "S1 \u00b7 4 touches"
+   },
+   {
+    "price": 191.55,
+    "label": "S2 \u00b7 2 touches"
+   }
+  ],
+  "msg": "",
+  "file": "129-strong-CROMPTON-1D-reset-view.jpg"
+ },
+ {
+  "n": 130,
+  "symbol": "CRUDEOIL",
+  "tf": "1D",
+  "price": 7840,
+  "levels": [
+   {
+    "price": 8959,
+    "label": "R3 \u00b7 2 touches"
+   },
+   {
+    "price": 8455,
+    "label": "R2 \u00b7 3 touches"
+   },
+   {
+    "price": 7861,
+    "label": "R1 \u00b7 4 touches"
+   },
+   {
+    "price": 7405,
+    "label": "S1 \u00b7 4 touches"
+   }
+  ],
+  "msg": "",
+  "file": "130-strong-CRUDEOIL-1D-reset-view.jpg"
+ },
+ {
+  "n": 131,
+  "symbol": "CUB",
+  "tf": "1D",
+  "price": 233.1,
+  "levels": [
+   {
+    "price": 248.85,
+    "label": "R1 \u00b7 4 touches"
+   },
+   {
+    "price": 232.5,
+    "label": "S3 \u00b7 11 touches"
+   },
+   {
+    "price": 216.4,
+    "label": "S1 \u00b7 15 touches"
+   },
+   {
+    "price": 198.8,
+    "label": "S2 \u00b7 14 touches"
+   }
+  ],
+  "msg": "",
+  "file": "131-strong-CUB-1D-reset-view.jpg"
+ },
+ {
+  "n": 132,
+  "symbol": "CUMMINSIND",
+  "tf": "1D",
+  "price": 4205.5,
+  "levels": [
+   {
+    "price": 5595,
+    "label": "R3 \u00b7 11 touches"
+   },
+   {
+    "price": 5237,
+    "label": "R2 \u00b7 14 touches"
+   },
+   {
+    "price": 4495,
+    "label": "R1 \u00b7 14 touches"
+   },
+   {
+    "price": 3883.1,
+    "label": "S1 \u00b7 10 touches"
+   },
+   {
+    "price": 3494.2,
+    "label": "S3 \u00b7 7 touches"
+   },
+   {
+    "price": 2996.45,
+    "label": "S2 \u00b7 9 touches"
+   }
+  ],
+  "msg": "",
+  "file": "132-strong-CUMMINSIND-1D-reset-view.jpg"
+ },
+ {
+  "n": 133,
+  "symbol": "CYIENT",
+  "tf": "1D",
+  "price": 1156.9,
+  "levels": [
+   {
+    "price": 1361,
+    "label": "R3 \u00b7 4 touches"
+   },
+   {
+    "price": 1306.95,
+    "label": "R2 \u00b7 17 touches"
+   },
+   {
+    "price": 1194.5,
+    "label": "R1 \u00b7 20 touches"
+   },
+   {
+    "price": 1101.1,
+    "label": "S1 \u00b7 14 touches"
+   },
+   {
+    "price": 879.45,
+    "label": "S2 \u00b7 11 touches"
+   },
+   {
+    "price": 839,
+    "label": "S3 \u00b7 5 touches"
+   }
+  ],
+  "msg": "",
+  "file": "133-strong-CYIENT-1D-reset-view.jpg"
+ },
+ {
+  "n": 134,
+  "symbol": "DABUR",
+  "tf": "1D",
+  "price": 412.75,
+  "levels": [
+   {
+    "price": 536.45,
+    "label": "R2 \u00b7 17 touches"
+   },
+   {
+    "price": 504.5,
+    "label": "R1 \u00b7 31 touches"
+   },
+   {
+    "price": 479.15,
+    "label": "R3 \u00b7 10 touches"
+   },
+   {
+    "price": 405.35,
+    "label": "S1 \u00b7 7 touches"
+   },
+   {
+    "price": 392.9,
+    "label": "S3 \u00b7 2 touches"
+   },
+   {
+    "price": 378,
+    "label": "S2 \u00b7 5 touches"
+   }
+  ],
+  "msg": "",
+  "file": "134-strong-DABUR-1D-reset-view.jpg"
+ },
+ {
+  "n": 135,
+  "symbol": "DALBHARAT",
+  "tf": "1D",
+  "price": 1487.1,
+  "levels": [
+   {
+    "price": 1963.7,
+    "label": "R2 \u00b7 19 touches"
+   },
+   {
+    "price": 1848,
+    "label": "R3 \u00b7 15 touches"
+   },
+   {
+    "price": 1717.3,
+    "label": "R1 \u00b7 20 touches"
+   }
+  ],
+  "msg": "",
+  "file": "135-strong-DALBHARAT-1D-reset-view.jpg"
+ },
+ {
+  "n": 136,
+  "symbol": "DATAPATTNS",
+  "tf": "1D",
+  "price": 4336.9,
+  "levels": [
+   {
+    "price": 4999.9,
+    "label": "R2 \u00b7 3 touches"
+   },
+   {
+    "price": 4712.4,
+    "label": "R1 \u00b7 5 touches"
+   },
+   {
+    "price": 4420.9,
+    "label": "R3 \u00b7 2 touches"
+   },
+   {
+    "price": 4249,
+    "label": "S2 \u00b7 12 touches"
+   },
+   {
+    "price": 2840,
+    "label": "S1 \u00b7 12 touches"
+   },
+   {
+    "price": 2615.7,
+    "label": "S3 \u00b7 11 touches"
+   }
+  ],
+  "msg": "",
+  "file": "136-strong-DATAPATTNS-1D-reset-view.jpg"
+ },
+ {
+  "n": 137,
+  "symbol": "DCMSHRIRAM",
+  "tf": "1D",
+  "price": 876.15,
+  "levels": [
+   {
+    "price": 1187.5,
+    "label": "R1 \u00b7 22 touches"
+   },
+   {
+    "price": 1070,
+    "label": "R2 \u00b7 20 touches"
+   },
+   {
+    "price": 992.6,
+    "label": "R3 \u00b7 16 touches"
+   },
+   {
+    "price": 866.6,
+    "label": "S1 \u00b7 2 touches"
+   }
+  ],
+  "msg": "",
+  "file": "137-strong-DCMSHRIRAM-1D-reset-view.jpg"
+ },
+ {
+  "n": 138,
+  "symbol": "DEEPAKFERT",
+  "tf": "1D",
+  "price": 1446.9,
+  "levels": [
+   {
+    "price": 1642,
+    "label": "R2 \u00b7 13 touches"
+   },
+   {
+    "price": 1511.2,
+    "label": "R1 \u00b7 17 touches"
+   },
+   {
+    "price": 1408,
+    "label": "S2 \u00b7 12 touches"
+   },
+   {
+    "price": 1211,
+    "label": "S1 \u00b7 15 touches"
+   },
+   {
+    "price": 1093.8,
+    "label": "S3 \u00b7 11 touches"
+   }
+  ],
+  "msg": "",
+  "file": "138-strong-DEEPAKFERT-1D-reset-view.jpg"
+ },
+ {
+  "n": 139,
+  "symbol": "DEEPAKNTR",
+  "tf": "1D",
+  "price": 1539,
+  "levels": [
+   {
+    "price": 1897.9,
+    "label": "R3 \u00b7 12 touches"
+   },
+   {
+    "price": 1770,
+    "label": "R1 \u00b7 22 touches"
+   },
+   {
+    "price": 1627,
+    "label": "R2 \u00b7 16 touches"
+   },
+   {
+    "price": 1517,
+    "label": "S1 \u00b7 8 touches"
+   },
+   {
+    "price": 1421.2,
+    "label": "S2 \u00b7 4 touches"
+   }
+  ],
+  "msg": "",
+  "file": "139-strong-DEEPAKNTR-1D-reset-view.jpg"
+ },
+ {
+  "n": 140,
+  "symbol": "DELHIVERY",
+  "tf": "1D",
+  "price": 458.6,
+  "levels": [
+   {
+    "price": 524,
+    "label": "R3 \u00b7 2 touches"
+   },
+   {
+    "price": 478.4,
+    "label": "R1 \u00b7 18 touches"
+   },
+   {
+    "price": 458.8,
+    "label": "R2 \u00b7 7 touches"
+   },
+   {
+    "price": 437.6,
+    "label": "S1 \u00b7 21 touches"
+   },
+   {
+    "price": 404.1,
+    "label": "S2 \u00b7 18 touches"
+   },
+   {
+    "price": 374.45,
+    "label": "S3 \u00b7 8 touches"
+   }
+  ],
+  "msg": "",
+  "file": "140-strong-DELHIVERY-1D-reset-view.jpg"
+ },
+ {
+  "n": 141,
+  "symbol": "DEVYANI",
+  "tf": "1D",
+  "price": 125.85,
+  "levels": [
+   {
+    "price": 178.65,
+    "label": "R3 \u00b7 11 touches"
+   },
+   {
+    "price": 161.65,
+    "label": "R1 \u00b7 14 touches"
+   },
+   {
+    "price": 132.1,
+    "label": "R2 \u00b7 13 touches"
+   },
+   {
+    "price": 121.4,
+    "label": "S2 \u00b7 8 touches"
+   },
+   {
+    "price": 112.55,
+    "label": "S1 \u00b7 11 touches"
+   },
+   {
+    "price": 105.4,
+    "label": "S3 \u00b7 5 touches"
+   }
+  ],
+  "msg": "",
+  "file": "141-strong-DEVYANI-1D-reset-view.jpg"
+ },
+ {
+  "n": 142,
+  "symbol": "DIVISLAB",
+  "tf": "1D",
+  "price": 11560,
+  "levels": [
+   {
+    "price": 6793,
+    "label": "S3 \u00b7 16 touches"
+   },
+   {
+    "price": 6383,
+    "label": "S1 \u00b7 29 touches"
+   },
+   {
+    "price": 6008.5,
+    "label": "S2 \u00b7 18 touches"
+   }
+  ],
+  "msg": "",
+  "file": "142-strong-DIVISLAB-1D-reset-view.jpg"
+ },
+ {
+  "n": 143,
+  "symbol": "DIXON",
+  "tf": "1D",
+  "price": 13138,
+  "levels": [
+   {
+    "price": 17287,
+    "label": "R3 \u00b7 9 touches"
+   },
+   {
+    "price": 14685,
+    "label": "R1 \u00b7 14 touches"
+   },
+   {
+    "price": 13220,
+    "label": "R2 \u00b7 12 touches"
+   },
+   {
+    "price": 12290,
+    "label": "S3 \u00b7 5 touches"
+   },
+   {
+    "price": 11595,
+    "label": "S1 \u00b7 12 touches"
+   },
+   {
+    "price": 9835,
+    "label": "S2 \u00b7 6 touches"
+   }
+  ],
+  "msg": "",
+  "file": "143-strong-DIXON-1D-reset-view.jpg"
+ },
+ {
+  "n": 144,
+  "symbol": "DLF",
+  "tf": "1D",
+  "price": 805.45,
+  "levels": [
+   {
+    "price": 882.45,
+    "label": "R2 \u00b7 3 touches"
+   },
+   {
+    "price": 844.5,
+    "label": "R1 \u00b7 11 touches"
+   },
+   {
+    "price": 786.5,
+    "label": "S3 \u00b7 12 touches"
+   },
+   {
+    "price": 689.75,
+    "label": "S1 \u00b7 22 touches"
+   },
+   {
+    "price": 634.15,
+    "label": "S2 \u00b7 16 touches"
+   }
+  ],
+  "msg": "",
+  "file": "144-strong-DLF-1D-reset-view.jpg"
+ },
+ {
+  "n": 145,
+  "symbol": "DMART",
+  "tf": "1D",
+  "price": 3541.3,
+  "levels": [
+   {
+    "price": 4235.2,
+    "label": "R3 \u00b7 16 touches"
+   },
+   {
+    "price": 3982.7,
+    "label": "R1 \u00b7 30 touches"
+   },
+   {
+    "price": 3669.9,
+    "label": "R2 \u00b7 16 touches"
+   },
+   {
+    "price": 3427,
+    "label": "S1 \u00b7 8 touches"
+   }
+  ],
+  "msg": "",
+  "file": "145-strong-DMART-1D-reset-view.jpg"
+ },
+ {
+  "n": 146,
+  "symbol": "DOMS",
+  "tf": "1D",
+  "price": 2280,
+  "levels": [
+   {
+    "price": 2706.4,
+    "label": "R3 \u00b7 8 touches"
+   },
+   {
+    "price": 2544.7,
+    "label": "R2 \u00b7 21 touches"
+   },
+   {
+    "price": 2333.5,
+    "label": "R1 \u00b7 24 touches"
+   },
+   {
+    "price": 2182,
+    "label": "S1 \u00b7 15 touches"
+   },
+   {
+    "price": 2041,
+    "label": "S2 \u00b7 8 touches"
+   }
+  ],
+  "msg": "",
+  "file": "146-strong-DOMS-1D-reset-view.jpg"
+ },
+ {
+  "n": 147,
+  "symbol": "DRREDDY",
+  "tf": "1D",
+  "price": 1381.7,
+  "levels": [
+   {
+    "price": 1406.1,
+    "label": "R1 \u00b7 9 touches"
+   },
+   {
+    "price": 1321,
+    "label": "S2 \u00b7 23 touches"
+   },
+   {
+    "price": 1232.5,
+    "label": "S1 \u00b7 44 touches"
+   },
+   {
+    "price": 1159.7,
+    "label": "S3 \u00b7 17 touches"
+   }
+  ],
+  "msg": "",
+  "file": "147-strong-DRREDDY-1D-reset-view.jpg"
+ },
+ {
+  "n": 148,
+  "symbol": "EICHERMOT",
+  "tf": "1D",
+  "price": 8003.5,
+  "levels": [
+   {
+    "price": 8112.5,
+    "label": "R1 \u00b7 9 touches"
+   },
+   {
+    "price": 7451.5,
+    "label": "S2 \u00b7 15 touches"
+   },
+   {
+    "price": 6942.5,
+    "label": "S1 \u00b7 27 touches"
+   },
+   {
+    "price": 5414,
+    "label": "S3 \u00b7 13 touches"
+   }
+  ],
+  "msg": "",
+  "file": "148-strong-EICHERMOT-1D-reset-view.jpg"
+ },
+ {
+  "n": 149,
+  "symbol": "EIDPARRY",
+  "tf": "1D",
+  "price": 666.9,
+  "levels": [
+   {
+    "price": 1022,
+    "label": "R1 \u00b7 15 touches"
+   },
+   {
+    "price": 859.85,
+    "label": "R2 \u00b7 14 touches"
+   },
+   {
+    "price": 770.05,
+    "label": "R3 \u00b7 14 touches"
+   },
+   {
+    "price": 666,
+    "label": "S1 \u00b7 6 touches"
+   },
+   {
+    "price": 635.5,
+    "label": "S2 \u00b7 2 touches"
+   }
+  ],
+  "msg": "",
+  "file": "149-strong-EIDPARRY-1D-reset-view.jpg"
+ },
+ {
+  "n": 150,
+  "symbol": "EIHOTEL",
+  "tf": "1D",
+  "price": 337.75,
+  "levels": [
+   {
+    "price": 393.4,
+    "label": "R1 \u00b7 20 touches"
+   },
+   {
+    "price": 369,
+    "label": "R3 \u00b7 13 touches"
+   },
+   {
+    "price": 342,
+    "label": "R2 \u00b7 18 touches"
+   },
+   {
+    "price": 326,
+    "label": "S3 \u00b7 4 touches"
+   },
+   {
+    "price": 309.6,
+    "label": "S1 \u00b7 13 touches"
+   },
+   {
+    "price": 283.3,
+    "label": "S2 \u00b7 7 touches"
+   }
+  ],
+  "msg": "",
+  "file": "150-strong-EIHOTEL-1D-reset-view.jpg"
+ },
+ {
+  "n": 151,
+  "symbol": "ELECON",
+  "tf": "1D",
+  "price": 440.95,
+  "levels": [
+   {
+    "price": 560,
+    "label": "R3 \u00b7 10 touches"
+   },
+   {
+    "price": 524.1,
+    "label": "R2 \u00b7 13 touches"
+   },
+   {
+    "price": 459.3,
+    "label": "R1 \u00b7 15 touches"
+   },
+   {
+    "price": 436.1,
+    "label": "S3 \u00b7 4 touches"
+   },
+   {
+    "price": 412.85,
+    "label": "S1 \u00b7 11 touches"
+   },
+   {
+    "price": 376.95,
+    "label": "S2 \u00b7 4 touches"
+   }
+  ],
+  "msg": "",
+  "file": "151-strong-ELECON-1D-reset-view.jpg"
+ },
+ {
+  "n": 152,
+  "symbol": "ELGIEQUIP",
+  "tf": "1D",
+  "price": 558.4,
+  "levels": [
+   {
+    "price": 653.4,
+    "label": "R3 \u00b7 4 touches"
+   },
+   {
+    "price": 613.55,
+    "label": "R2 \u00b7 11 touches"
+   },
+   {
+    "price": 571.8,
+    "label": "R1 \u00b7 22 touches"
+   },
+   {
+    "price": 536.5,
+    "label": "S3 \u00b7 11 touches"
+   },
+   {
+    "price": 502.9,
+    "label": "S1 \u00b7 18 touches"
+   },
+   {
+    "price": 464.25,
+    "label": "S2 \u00b7 16 touches"
+   }
+  ],
+  "msg": "",
+  "file": "152-strong-ELGIEQUIP-1D-reset-view.jpg"
+ },
+ {
+  "n": 153,
+  "symbol": "EMAMILTD",
+  "tf": "1D",
+  "price": 414.35,
+  "levels": [
+   {
+    "price": 614,
+    "label": "R2 \u00b7 14 touches"
+   },
+   {
+    "price": 570,
+    "label": "R3 \u00b7 10 touches"
+   },
+   {
+    "price": 540,
+    "label": "R1 \u00b7 19 touches"
+   },
+   {
+    "price": 404.8,
+    "label": "S1 \u00b7 13 touches"
+   },
+   {
+    "price": 383.35,
+    "label": "S2 \u00b7 5 touches"
+   },
+   {
+    "price": 357,
+    "label": "S3 \u00b7 4 touches"
+   }
+  ],
+  "msg": "",
+  "file": "153-strong-EMAMILTD-1D-reset-view.jpg"
+ },
+ {
+  "n": 154,
+  "symbol": "EMCURE",
+  "tf": "1D",
+  "price": 2302,
+  "levels": [
+   {
+    "price": 2402,
+    "label": "R1 \u00b7 2 touches"
+   },
+   {
+    "price": 1543,
+    "label": "S3 \u00b7 9 touches"
+   },
+   {
+    "price": 1430,
+    "label": "S1 \u00b7 26 touches"
+   },
+   {
+    "price": 1345,
+    "label": "S2 \u00b7 17 touches"
+   }
+  ],
+  "msg": "",
+  "file": "154-strong-EMCURE-1D-reset-view.jpg"
+ },
+ {
+  "n": 155,
+  "symbol": "ENDURANCE",
+  "tf": "1D",
+  "price": 2587.4,
+  "levels": [
+   {
+    "price": 3011,
+    "label": "R2 \u00b7 8 touches"
+   },
+   {
+    "price": 2747.9,
+    "label": "R1 \u00b7 24 touches"
+   },
+   {
+    "price": 2621,
+    "label": "R3 \u00b7 3 touches"
+   },
+   {
+    "price": 2535,
+    "label": "S1 \u00b7 22 touches"
+   },
+   {
+    "price": 2365.3,
+    "label": "S2 \u00b7 12 touches"
+   },
+   {
+    "price": 2142.8,
+    "label": "S3 \u00b7 8 touches"
+   }
+  ],
+  "msg": "",
+  "file": "155-strong-ENDURANCE-1D-reset-view.jpg"
+ },
+ {
+  "n": 156,
+  "symbol": "ENERGY",
+  "tf": "1D",
+  "price": 37.25,
+  "levels": [
+   {
+    "price": 41.8,
+    "label": "R2 \u00b7 7 touches"
+   },
+   {
+    "price": 38.95,
+    "label": "R1 \u00b7 22 touches"
+   },
+   {
+    "price": 36.65,
+    "label": "S1 \u00b7 15 touches"
+   },
+   {
+    "price": 34.6,
+    "label": "S2 \u00b7 10 touches"
+   },
+   {
+    "price": 29,
+    "label": "S3 \u00b7 2 touches"
+   }
+  ],
+  "msg": "",
+  "file": "156-strong-ENERGY-1D-reset-view.jpg"
+ },
+ {
+  "n": 157,
+  "symbol": "ENGINERSIN",
+  "tf": "1D",
+  "price": 300.75,
+  "levels": [
+   {
+    "price": 321,
+    "label": "R1 \u00b7 4 touches"
+   },
+   {
+    "price": 308.8,
+    "label": "R2 \u00b7 2 touches"
+   },
+   {
+    "price": 239,
+    "label": "S2 \u00b7 16 touches"
+   },
+   {
+    "price": 215,
+    "label": "S3 \u00b7 13 touches"
+   },
+   {
+    "price": 193,
+    "label": "S1 \u00b7 18 touches"
+   }
+  ],
+  "msg": "",
+  "file": "157-strong-ENGINERSIN-1D-reset-view.jpg"
+ },
+ {
+  "n": 158,
+  "symbol": "ERIS",
+  "tf": "1D",
+  "price": 1297.1,
+  "levels": [
+   {
+    "price": 1521.8,
+    "label": "R2 \u00b7 18 touches"
+   },
+   {
+    "price": 1410,
+    "label": "R3 \u00b7 17 touches"
+   },
+   {
+    "price": 1323.1,
+    "label": "R1 \u00b7 23 touches"
+   },
+   {
+    "price": 1236,
+    "label": "S1 \u00b7 10 touches"
+   },
+   {
+    "price": 1141,
+    "label": "S2 \u00b7 4 touches"
+   },
+   {
+    "price": 1069,
+    "label": "S3 \u00b7 2 touches"
+   }
+  ],
+  "msg": "",
+  "file": "158-strong-ERIS-1D-reset-view.jpg"
+ },
+ {
+  "n": 159,
+  "symbol": "ESCORTS",
+  "tf": "1D",
+  "price": 2576.3,
+  "levels": [
+   {
+    "price": 3616.6,
+    "label": "R3 \u00b7 17 touches"
+   },
+   {
+    "price": 3338.15,
+    "label": "R1 \u00b7 20 touches"
+   },
+   {
+    "price": 2967.7,
+    "label": "R2 \u00b7 20 touches"
+   },
+   {
+    "price": 2565,
+    "label": "S1 \u00b7 3 touches"
+   },
+   {
+    "price": 2361,
+    "label": "S2 \u00b7 2 touches"
+   }
+  ],
+  "msg": "",
+  "file": "159-strong-ESCORTS-1D-reset-view.jpg"
+ },
+ {
+  "n": 160,
+  "symbol": "ETERNAL",
+  "tf": "1D",
+  "price": 363,
+  "levels": [
+   {
+    "price": 378,
+    "label": "R1 \u00b7 3 touches"
+   },
+   {
+    "price": 308.1,
+    "label": "S1 \u00b7 22 touches"
+   },
+   {
+    "price": 264,
+    "label": "S3 \u00b7 12 touches"
+   },
+   {
+    "price": 240.7,
+    "label": "S2 \u00b7 15 touches"
+   }
+  ],
+  "msg": "",
+  "file": "160-strong-ETERNAL-1D-reset-view.jpg"
+ },
+ {
+  "n": 161,
+  "symbol": "EXIDEIND",
+  "tf": "1D",
+  "price": 399.1,
+  "levels": [
+   {
+    "price": 457.9,
+    "label": "R3 \u00b7 4 touches"
+   },
+   {
+    "price": 420.35,
+    "label": "R2 \u00b7 5 touches"
+   },
+   {
+    "price": 405.1,
+    "label": "R1 \u00b7 18 touches"
+   },
+   {
+    "price": 380.35,
+    "label": "S1 \u00b7 28 touches"
+   },
+   {
+    "price": 359.35,
+    "label": "S3 \u00b7 11 touches"
+   },
+   {
+    "price": 338.1,
+    "label": "S2 \u00b7 18 touches"
+   }
+  ],
+  "msg": "",
+  "file": "161-strong-EXIDEIND-1D-reset-view.jpg"
+ },
+ {
+  "n": 162,
+  "symbol": "FACT",
+  "tf": "1D",
+  "price": 788.5,
+  "levels": [
+   {
+    "price": 1006.6,
+    "label": "R3 \u00b7 14 touches"
+   },
+   {
+    "price": 911.65,
+    "label": "R1 \u00b7 26 touches"
+   },
+   {
+    "price": 846,
+    "label": "R2 \u00b7 19 touches"
+   },
+   {
+    "price": 754.85,
+    "label": "S1 \u00b7 12 touches"
+   },
+   {
+    "price": 715.1,
+    "label": "S3 \u00b7 3 touches"
+   },
+   {
+    "price": 665.15,
+    "label": "S2 \u00b7 5 touches"
+   }
+  ],
+  "msg": "",
+  "file": "162-strong-FACT-1D-reset-view.jpg"
+ },
+ {
+  "n": 163,
+  "symbol": "FEDERALBNK",
+  "tf": "1D",
+  "price": 360,
+  "levels": [
+   {
+    "price": 368.9,
+    "label": "R1 \u00b7 4 touches"
+   },
+   {
+    "price": 347.05,
+    "label": "S3 \u00b7 12 touches"
+   },
+   {
+    "price": 200.45,
+    "label": "S1 \u00b7 19 touches"
+   },
+   {
+    "price": 185.1,
+    "label": "S2 \u00b7 13 touches"
+   }
+  ],
+  "msg": "",
+  "file": "163-strong-FEDERALBNK-1D-reset-view.jpg"
+ },
+ {
+  "n": 164,
+  "symbol": "FINCABLES",
+  "tf": "1D",
+  "price": 1183.5,
+  "levels": [
+   {
+    "price": 1499,
+    "label": "R3 \u00b7 3 touches"
+   },
+   {
+    "price": 1339.3,
+    "label": "R1 \u00b7 6 touches"
+   },
+   {
+    "price": 1186.5,
+    "label": "R2 \u00b7 4 touches"
+   },
+   {
+    "price": 975.5,
+    "label": "S2 \u00b7 13 touches"
+   },
+   {
+    "price": 850.75,
+    "label": "S3 \u00b7 12 touches"
+   },
+   {
+    "price": 789,
+    "label": "S1 \u00b7 16 touches"
+   }
+  ],
+  "msg": "",
+  "file": "164-strong-FINCABLES-1D-reset-view.jpg"
+ },
+ {
+  "n": 165,
+  "symbol": "FINNIFTY",
+  "tf": "1D",
+  "price": 28337.15,
+  "levels": [
+   {
+    "price": 28562.5,
+    "label": "R1 \u00b7 4 touches"
+   },
+   {
+    "price": 27258.5,
+    "label": "S1 \u00b7 42 touches"
+   },
+   {
+    "price": 25614.75,
+    "label": "S2 \u00b7 29 touches"
+   },
+   {
+    "price": 23501.4,
+    "label": "S3 \u00b7 13 touches"
+   }
+  ],
+  "msg": "",
+  "file": "165-strong-FINNIFTY-1D-reset-view.jpg"
+ },
+ {
+  "n": 166,
+  "symbol": "FINPIPE",
+  "tf": "1D",
+  "price": 145.54,
+  "levels": [
+   {
+    "price": 214.7,
+    "label": "R3 \u00b7 14 touches"
+   },
+   {
+    "price": 182.95,
+    "label": "R1 \u00b7 19 touches"
+   },
+   {
+    "price": 169,
+    "label": "R2 \u00b7 18 touches"
+   },
+   {
+    "price": 140.65,
+    "label": "S1 \u00b7 2 touches"
+   }
+  ],
+  "msg": "",
+  "file": "166-strong-FINPIPE-1D-reset-view.jpg"
+ },
+ {
+  "n": 167,
+  "symbol": "FIRSTCRY",
+  "tf": "1D",
+  "price": 160.17,
+  "levels": [
+   {
+    "price": 389.65,
+    "label": "R3 \u00b7 9 touches"
+   },
+   {
+    "price": 351.35,
+    "label": "R2 \u00b7 11 touches"
+   },
+   {
+    "price": 211.8,
+    "label": "R1 \u00b7 12 touches"
+   },
+   {
+    "price": 156.6,
+    "label": "S1 \u00b7 4 touches"
+   }
+  ],
+  "msg": "",
+  "file": "167-strong-FIRSTCRY-1D-reset-view.jpg"
+ },
+ {
+  "n": 168,
+  "symbol": "FIVESTAR",
+  "tf": "1D",
+  "price": 400.85,
+  "levels": [
+   {
+    "price": 652.5,
+    "label": "R3 \u00b7 11 touches"
+   },
+   {
+    "price": 569,
+    "label": "R2 \u00b7 11 touches"
+   },
+   {
+    "price": 529,
+    "label": "R1 \u00b7 15 touches"
+   },
+   {
+    "price": 386.8,
+    "label": "S2 \u00b7 2 touches"
+   },
+   {
+    "price": 343.25,
+    "label": "S1 \u00b7 3 touches"
+   }
+  ],
+  "msg": "",
+  "file": "168-strong-FIVESTAR-1D-reset-view.jpg"
+ },
+ {
+  "n": 169,
+  "symbol": "FLUOROCHEM",
+  "tf": "1D",
+  "price": 4824.5,
+  "levels": [
+   {
+    "price": 4899,
+    "label": "R1 \u00b7 6 touches"
+   },
+   {
+    "price": 3814.2,
+    "label": "S2 \u00b7 21 touches"
+   },
+   {
+    "price": 3550,
+    "label": "S1 \u00b7 25 touches"
+   },
+   {
+    "price": 3275,
+    "label": "S3 \u00b7 14 touches"
+   }
+  ],
+  "msg": "",
+  "file": "169-strong-FLUOROCHEM-1D-reset-view.jpg"
+ },
+ {
+  "n": 170,
+  "symbol": "FORCEMOT",
+  "tf": "1D",
+  "price": 20179,
+  "levels": [
+   {
+    "price": 25800,
+    "label": "R3 \u00b7 3 touches"
+   },
+   {
+    "price": 21460,
+    "label": "R1 \u00b7 8 touches"
+   },
+   {
+    "price": 20478,
+    "label": "R2 \u00b7 4 touches"
+   },
+   {
+    "price": 19448,
+    "label": "S3 \u00b7 10 touches"
+   },
+   {
+    "price": 18339,
+    "label": "S2 \u00b7 15 touches"
+   },
+   {
+    "price": 16773,
+    "label": "S1 \u00b7 17 touches"
+   }
+  ],
+  "msg": "",
+  "file": "170-strong-FORCEMOT-1D-reset-view.jpg"
+ },
+ {
+  "n": 171,
+  "symbol": "FORTIS",
+  "tf": "1D",
+  "price": 832,
+  "levels": [
+   {
+    "price": 964.5,
+    "label": "R1 \u00b7 21 touches"
+   },
+   {
+    "price": 904.4,
+    "label": "R2 \u00b7 15 touches"
+   },
+   {
+    "price": 861.4,
+    "label": "R3 \u00b7 4 touches"
+   },
+   {
+    "price": 826.45,
+    "label": "S2 \u00b7 11 touches"
+   },
+   {
+    "price": 745.35,
+    "label": "S1 \u00b7 12 touches"
+   },
+   {
+    "price": 654.9,
+    "label": "S3 \u00b7 8 touches"
+   }
+  ],
+  "msg": "",
+  "file": "171-strong-FORTIS-1D-reset-view.jpg"
+ },
+ {
+  "n": 172,
+  "symbol": "FSL",
+  "tf": "1D",
+  "price": 284.4,
+  "levels": [
+   {
+    "price": 363.6,
+    "label": "R1 \u00b7 21 touches"
+   },
+   {
+    "price": 336.85,
+    "label": "R2 \u00b7 19 touches"
+   },
+   {
+    "price": 316.4,
+    "label": "R3 \u00b7 10 touches"
+   },
+   {
+    "price": 273.85,
+    "label": "S1 \u00b7 13 touches"
+   },
+   {
+    "price": 251.1,
+    "label": "S2 \u00b7 7 touches"
+   },
+   {
+    "price": 230.4,
+    "label": "S3 \u00b7 7 touches"
+   }
+  ],
+  "msg": "",
+  "file": "172-strong-FSL-1D-reset-view.jpg"
+ },
+ {
+  "n": 173,
+  "symbol": "GAIL",
+  "tf": "1D",
+  "price": 185,
+  "levels": [
+   {
+    "price": 202.8,
+    "label": "R2 \u00b7 2 touches"
+   },
+   {
+    "price": 192.3,
+    "label": "R1 \u00b7 11 touches"
+   },
+   {
+    "price": 182.4,
+    "label": "S2 \u00b7 28 touches"
+   },
+   {
+    "price": 172.15,
+    "label": "S1 \u00b7 40 touches"
+   },
+   {
+    "price": 161.2,
+    "label": "S3 \u00b7 18 touches"
+   }
+  ],
+  "msg": "",
+  "file": "173-strong-GAIL-1D-reset-view.jpg"
+ },
+ {
+  "n": 174,
+  "symbol": "GESHIP",
+  "tf": "1D",
+  "price": 1550.6,
+  "levels": [
+   {
+    "price": 1582,
+    "label": "R1 \u00b7 9 touches"
+   },
+   {
+    "price": 1358.8,
+    "label": "S3 \u00b7 12 touches"
+   },
+   {
+    "price": 1065,
+    "label": "S2 \u00b7 12 touches"
+   },
+   {
+    "price": 935.7,
+    "label": "S1 \u00b7 15 touches"
+   }
+  ],
+  "msg": "",
+  "file": "174-strong-GESHIP-1D-reset-view.jpg"
+ },
+ {
+  "n": 175,
+  "symbol": "GICRE",
+  "tf": "1D",
+  "price": 335.65,
+  "levels": [
+   {
+    "price": 394,
+    "label": "R2 \u00b7 25 touches"
+   },
+   {
+    "price": 370.75,
+    "label": "R1 \u00b7 34 touches"
+   },
+   {
+    "price": 351.2,
+    "label": "R3 \u00b7 17 touches"
+   },
+   {
+    "price": 329.4,
+    "label": "S1 \u00b7 4 touches"
+   },
+   {
+    "price": 309,
+    "label": "S2 \u00b7 3 touches"
+   }
+  ],
+  "msg": "",
+  "file": "175-strong-GICRE-1D-reset-view.jpg"
+ },
+ {
+  "n": 176,
+  "symbol": "GILLETTE",
+  "tf": "1D",
+  "price": 7253.5,
+  "levels": [
+   {
+    "price": 9824,
+    "label": "R3 \u00b7 12 touches"
+   },
+   {
+    "price": 8256,
+    "label": "R2 \u00b7 18 touches"
+   },
+   {
+    "price": 7730,
+    "label": "R1 \u00b7 23 touches"
+   },
+   {
+    "price": 7206,
+    "label": "S1 \u00b7 11 touches"
+   },
+   {
+    "price": 6984,
+    "label": "S2 \u00b7 3 touches"
+   }
+  ],
+  "msg": "",
+  "file": "176-strong-GILLETTE-1D-reset-view.jpg"
+ },
+ {
+  "n": 177,
+  "symbol": "GLAND",
+  "tf": "1D",
+  "price": 3362,
+  "levels": [
+   {
+    "price": 3429,
+    "label": "R1 \u00b7 2 touches"
+   },
+   {
+    "price": 1998,
+    "label": "S3 \u00b7 10 touches"
+   },
+   {
+    "price": 1856,
+    "label": "S1 \u00b7 20 touches"
+   },
+   {
+    "price": 1693.3,
+    "label": "S2 \u00b7 18 touches"
+   }
+  ],
+  "msg": "",
+  "file": "177-strong-GLAND-1D-reset-view.jpg"
+ },
+ {
+  "n": 178,
+  "symbol": "GLAXO",
+  "tf": "1D",
+  "price": 2770.4,
+  "levels": [
+   {
+    "price": 3500,
+    "label": "R3 \u00b7 3 touches"
+   },
+   {
+    "price": 3075,
+    "label": "R1 \u00b7 11 touches"
+   },
+   {
+    "price": 2879,
+    "label": "R2 \u00b7 7 touches"
+   },
+   {
+    "price": 2700,
+    "label": "S2 \u00b7 18 touches"
+   },
+   {
+    "price": 2529.9,
+    "label": "S1 \u00b7 23 touches"
+   },
+   {
+    "price": 2390.05,
+    "label": "S3 \u00b7 14 touches"
+   }
+  ],
+  "msg": "",
+  "file": "178-strong-GLAXO-1D-reset-view.jpg"
+ },
+ {
+  "n": 179,
+  "symbol": "GLENMARK",
+  "tf": "1D",
+  "price": 2834.9,
+  "levels": [
+   {
+    "price": 2204.8,
+    "label": "S1 \u00b7 21 touches"
+   },
+   {
+    "price": 2078.3,
+    "label": "S3 \u00b7 11 touches"
+   },
+   {
+    "price": 1951.1,
+    "label": "S2 \u00b7 18 touches"
+   }
+  ],
+  "msg": "",
+  "file": "179-strong-GLENMARK-1D-reset-view.jpg"
+ },
+ {
+  "n": 180,
+  "symbol": "GMDCLTD",
+  "tf": "1D",
+  "price": 466,
+  "levels": [
+   {
+    "price": 632.5,
+    "label": "R2 \u00b7 11 touches"
+   },
+   {
+    "price": 564.45,
+    "label": "R1 \u00b7 16 touches"
+   },
+   {
+    "price": 523.15,
+    "label": "R3 \u00b7 8 touches"
+   },
+   {
+    "price": 458.05,
+    "label": "S3 \u00b7 4 touches"
+   },
+   {
+    "price": 375.05,
+    "label": "S1 \u00b7 6 touches"
+   },
+   {
+    "price": 340,
+    "label": "S2 \u00b7 5 touches"
+   }
+  ],
+  "msg": "",
+  "file": "180-strong-GMDCLTD-1D-reset-view.jpg"
+ },
+ {
+  "n": 181,
+  "symbol": "GMRAIRPORT",
+  "tf": "1D",
+  "price": 99.26,
+  "levels": [
+   {
+    "price": 112.4,
+    "label": "R2 \u00b7 7 touches"
+   },
+   {
+    "price": 105.55,
+    "label": "R1 \u00b7 13 touches"
+   },
+   {
+    "price": 99.1,
+    "label": "S2 \u00b7 19 touches"
+   },
+   {
+    "price": 92,
+    "label": "S1 \u00b7 24 touches"
+   },
+   {
+    "price": 85.75,
+    "label": "S3 \u00b7 18 touches"
+   }
+  ],
+  "msg": "",
+  "file": "181-strong-GMRAIRPORT-1D-reset-view.jpg"
+ },
+ {
+  "n": 182,
+  "symbol": "GODFRYPHLP",
+  "tf": "1D",
+  "price": 1797,
+  "levels": [
+   {
+    "price": 2903.7,
+    "label": "R2 \u00b7 10 touches"
+   },
+   {
+    "price": 2067.1,
+    "label": "R1 \u00b7 13 touches"
+   },
+   {
+    "price": 1885,
+    "label": "R3 \u00b7 9 touches"
+   },
+   {
+    "price": 1735.1,
+    "label": "S2 \u00b7 3 touches"
+   },
+   {
+    "price": 1641.2,
+    "label": "S1 \u00b7 3 touches"
+   },
+   {
+    "price": 1371,
+    "label": "S3 \u00b7 2 touches"
+   }
+  ],
+  "msg": "",
+  "file": "182-strong-GODFRYPHLP-1D-reset-view.jpg"
+ },
+ {
+  "n": 183,
+  "symbol": "GODIGIT",
+  "tf": "1D",
+  "price": 251.65,
+  "levels": [
+   {
+    "price": 343.45,
+    "label": "R1 \u00b7 31 touches"
+   },
+   {
+    "price": 317.8,
+    "label": "R2 \u00b7 20 touches"
+   },
+   {
+    "price": 285.55,
+    "label": "R3 \u00b7 14 touches"
+   },
+   {
+    "price": 248,
+    "label": "S1 \u00b7 6 touches"
+   },
+   {
+    "price": 234.65,
+    "label": "S2 \u00b7 2 touches"
+   }
+  ],
+  "msg": "",
+  "file": "183-strong-GODIGIT-1D-reset-view.jpg"
+ },
+ {
+  "n": 184,
+  "symbol": "GODREJAGRO",
+  "tf": "1D",
+  "price": 579.95,
+  "levels": [
+   {
+    "price": 748.25,
+    "label": "R1 \u00b7 18 touches"
+   },
+   {
+    "price": 668,
+    "label": "R3 \u00b7 12 touches"
+   },
+   {
+    "price": 603.5,
+    "label": "R2 \u00b7 15 touches"
+   },
+   {
+    "price": 561.25,
+    "label": "S1 \u00b7 23 touches"
+   },
+   {
+    "price": 534.3,
+    "label": "S2 \u00b7 3 touches"
+   },
+   {
+    "price": 514,
+    "label": "S3 \u00b7 2 touches"
+   }
+  ],
+  "msg": "",
+  "file": "184-strong-GODREJAGRO-1D-reset-view.jpg"
+ },
+ {
+  "n": 185,
+  "symbol": "GODREJCP",
+  "tf": "1D",
+  "price": 918.9,
+  "levels": [
+   {
+    "price": 1273.9,
+    "label": "R3 \u00b7 16 touches"
+   },
+   {
+    "price": 1195.2,
+    "label": "R1 \u00b7 25 touches"
+   },
+   {
+    "price": 1075.3,
+    "label": "R2 \u00b7 22 touches"
+   },
+   {
+    "price": 893.2,
+    "label": "S2 \u00b7 3 touches"
+   },
+   {
+    "price": 856,
+    "label": "S1 \u00b7 10 touches"
+   }
+  ],
+  "msg": "",
+  "file": "185-strong-GODREJCP-1D-reset-view.jpg"
+ },
+ {
+  "n": 186,
+  "symbol": "GODREJIND",
+  "tf": "1D",
+  "price": 1049,
+  "levels": [
+   {
+    "price": 1272.1,
+    "label": "R3 \u00b7 11 touches"
+   },
+   {
+    "price": 1189.7,
+    "label": "R2 \u00b7 19 touches"
+   },
+   {
+    "price": 1063,
+    "label": "R1 \u00b7 19 touches"
+   },
+   {
+    "price": 1012,
+    "label": "S2 \u00b7 5 touches"
+   },
+   {
+    "price": 974.5,
+    "label": "S1 \u00b7 11 touches"
+   },
+   {
+    "price": 890,
+    "label": "S3 \u00b7 5 touches"
+   }
+  ],
+  "msg": "",
+  "file": "186-strong-GODREJIND-1D-reset-view.jpg"
+ },
+ {
+  "n": 187,
+  "symbol": "GODREJPROP",
+  "tf": "1D",
+  "price": 1943,
+  "levels": [
+   {
+    "price": 2339,
+    "label": "R3 \u00b7 8 touches"
+   },
+   {
+    "price": 2117,
+    "label": "R1 \u00b7 22 touches"
+   },
+   {
+    "price": 1951.9,
+    "label": "R2 \u00b7 18 touches"
+   },
+   {
+    "price": 1759.8,
+    "label": "S2 \u00b7 6 touches"
+   },
+   {
+    "price": 1635,
+    "label": "S1 \u00b7 7 touches"
+   },
+   {
+    "price": 1468.4,
+    "label": "S3 \u00b7 5 touches"
+   }
+  ],
+  "msg": "",
+  "file": "187-strong-GODREJPROP-1D-reset-view.jpg"
+ },
+ {
+  "n": 188,
+  "symbol": "GOLD",
+  "tf": "1D",
+  "price": 124358,
+  "levels": [
+   {
+    "price": 177590,
+    "label": "R3 \u00b7 5 touches"
+   },
+   {
+    "price": 151700,
+    "label": "R1 \u00b7 16 touches"
+   },
+   {
+    "price": 144343,
+    "label": "R2 \u00b7 6 touches"
+   }
+  ],
+  "msg": "",
+  "file": "188-strong-GOLD-1D-reset-view.jpg"
+ },
+ {
+  "n": 189,
+  "symbol": "GOLDBEES",
+  "tf": "1D",
+  "price": 103.78,
+  "levels": [
+   {
+    "price": 133.6,
+    "label": "R3 \u00b7 9 touches"
+   },
+   {
+    "price": 123.4,
+    "label": "R1 \u00b7 20 touches"
+   },
+   {
+    "price": 114.25,
+    "label": "R2 \u00b7 12 touches"
+   },
+   {
+    "price": 82,
+    "label": "S1 \u00b7 15 touches"
+   },
+   {
+    "price": 72,
+    "label": "S3 \u00b7 7 touches"
+   },
+   {
+    "price": 66.7,
+    "label": "S2 \u00b7 7 touches"
+   }
+  ],
+  "msg": "",
+  "file": "189-strong-GOLDBEES-1D-reset-view.jpg"
+ },
+ {
+  "n": 190,
+  "symbol": "GPIL",
+  "tf": "1D",
+  "price": 211.14,
+  "levels": [
+   {
+    "price": 284,
+    "label": "R3 \u00b7 13 touches"
+   },
+   {
+    "price": 251.9,
+    "label": "R1 \u00b7 16 touches"
+   },
+   {
+    "price": 235.05,
+    "label": "R2 \u00b7 15 touches"
+   },
+   {
+    "price": 209.75,
+    "label": "S2 \u00b7 10 touches"
+   },
+   {
+    "price": 187.9,
+    "label": "S1 \u00b7 13 touches"
+   },
+   {
+    "price": 179.25,
+    "label": "S3 \u00b7 5 touches"
+   }
+  ],
+  "msg": "",
+  "file": "190-strong-GPIL-1D-reset-view.jpg"
+ },
+ {
+  "n": 191,
+  "symbol": "GRANULES",
+  "tf": "1D",
+  "price": 825.55,
+  "levels": [
+   {
+    "price": 923.65,
+    "label": "R2 \u00b7 2 touches"
+   },
+   {
+    "price": 859.7,
+    "label": "R1 \u00b7 9 touches"
+   },
+   {
+    "price": 803.9,
+    "label": "S3 \u00b7 12 touches"
+   },
+   {
+    "price": 589.4,
+    "label": "S1 \u00b7 16 touches"
+   },
+   {
+    "price": 540.55,
+    "label": "S2 \u00b7 15 touches"
+   }
+  ],
+  "msg": "",
+  "file": "191-strong-GRANULES-1D-reset-view.jpg"
+ },
+ {
+  "n": 192,
+  "symbol": "GRAPHITE",
+  "tf": "1D",
+  "price": 792,
+  "levels": [
+   {
+    "price": 861.5,
+    "label": "R1 \u00b7 3 touches"
+   },
+   {
+    "price": 807.7,
+    "label": "R2 \u00b7 2 touches"
+   },
+   {
+    "price": 760,
+    "label": "S3 \u00b7 13 touches"
+   },
+   {
+    "price": 587.4,
+    "label": "S1 \u00b7 16 touches"
+   },
+   {
+    "price": 553.6,
+    "label": "S2 \u00b7 14 touches"
+   }
+  ],
+  "msg": "",
+  "file": "192-strong-GRAPHITE-1D-reset-view.jpg"
+ },
+ {
+  "n": 193,
+  "symbol": "GRASIM",
+  "tf": "1D",
+  "price": 3124.2,
+  "levels": [
+   {
+    "price": 3343.1,
+    "label": "R2 \u00b7 6 touches"
+   },
+   {
+    "price": 3125,
+    "label": "R1 \u00b7 15 touches"
+   },
+   {
+    "price": 2893.7,
+    "label": "S2 \u00b7 18 touches"
+   },
+   {
+    "price": 2753.1,
+    "label": "S1 \u00b7 36 touches"
+   },
+   {
+    "price": 2563.1,
+    "label": "S3 \u00b7 11 touches"
+   }
+  ],
+  "msg": "",
+  "file": "193-strong-GRASIM-1D-reset-view.jpg"
+ },
+ {
+  "n": 194,
+  "symbol": "GRAVITA",
+  "tf": "1D",
+  "price": 1469.6,
+  "levels": [
+   {
+    "price": 1870,
+    "label": "R3 \u00b7 15 touches"
+   },
+   {
+    "price": 1748.2,
+    "label": "R1 \u00b7 25 touches"
+   },
+   {
+    "price": 1593,
+    "label": "R2 \u00b7 19 touches"
+   },
+   {
+    "price": 1460,
+    "label": "S3 \u00b7 3 touches"
+   },
+   {
+    "price": 1388,
+    "label": "S2 \u00b7 3 touches"
+   },
+   {
+    "price": 1300,
+    "label": "S1 \u00b7 3 touches"
+   }
+  ],
+  "msg": "",
+  "file": "194-strong-GRAVITA-1D-reset-view.jpg"
+ },
+ {
+  "n": 195,
+  "symbol": "GRSE",
+  "tf": "1D",
+  "price": 2144,
+  "levels": [
+   {
+    "price": 2760,
+    "label": "R3 \u00b7 11 touches"
+   },
+   {
+    "price": 2606,
+    "label": "R1 \u00b7 25 touches"
+   },
+   {
+    "price": 2423.1,
+    "label": "R2 \u00b7 13 touches"
+   },
+   {
+    "price": 2003.1,
+    "label": "S2 \u00b7 4 touches"
+   },
+   {
+    "price": 1790,
+    "label": "S1 \u00b7 7 touches"
+   },
+   {
+    "price": 1391.2,
+    "label": "S3 \u00b7 4 touches"
+   }
+  ],
+  "msg": "",
+  "file": "195-strong-GRSE-1D-reset-view.jpg"
+ },
+ {
+  "n": 196,
+  "symbol": "GUJENERGY",
+  "tf": "1D",
+  "price": 240.51,
+  "levels": [
+   {
+    "price": 455,
+    "label": "R3 \u00b7 13 touches"
+   },
+   {
+    "price": 423.9,
+    "label": "R1 \u00b7 21 touches"
+   },
+   {
+    "price": 395,
+    "label": "R2 \u00b7 15 touches"
+   },
+   {
+    "price": 225.5,
+    "label": "S1 \u00b7 5 touches"
+   }
+  ],
+  "msg": "",
+  "file": "196-strong-GUJENERGY-1D-reset-view.jpg"
+ },
+ {
+  "n": 197,
+  "symbol": "GVT&D",
+  "tf": "1D",
+  "price": 4263,
+  "levels": [
+   {
+    "price": 4730,
+    "label": "R2 \u00b7 7 touches"
+   },
+   {
+    "price": 4452,
+    "label": "R1 \u00b7 11 touches"
+   },
+   {
+    "price": 4265,
+    "label": "R3 \u00b7 4 touches"
+   },
+   {
+    "price": 3912,
+    "label": "S1 \u00b7 8 touches"
+   },
+   {
+    "price": 2967.7,
+    "label": "S2 \u00b7 8 touches"
+   },
+   {
+    "price": 2734,
+    "label": "S3 \u00b7 7 touches"
+   }
+  ],
+  "msg": "",
+  "file": "197-strong-GVTandD-1D-reset-view.jpg"
+ },
+ {
+  "n": 198,
+  "symbol": "HAL",
+  "tf": "1D",
+  "price": 5074,
+  "levels": [
+   {
+    "price": 5119,
+    "label": "R1 \u00b7 7 touches"
+   },
+   {
+    "price": 4926.1,
+    "label": "S2 \u00b7 22 touches"
+   },
+   {
+    "price": 4579,
+    "label": "S1 \u00b7 29 touches"
+   },
+   {
+    "price": 4296,
+    "label": "S3 \u00b7 21 touches"
+   }
+  ],
+  "msg": "",
+  "file": "198-strong-HAL-1D-reset-view.jpg"
+ },
+ {
+  "n": 199,
+  "symbol": "HAPPSTMNDS",
+  "tf": "1D",
+  "price": 290.5,
+  "levels": [
+   {
+    "price": 646.1,
+    "label": "R2 \u00b7 12 touches"
+   },
+   {
+    "price": 577.1,
+    "label": "R1 \u00b7 13 touches"
+   },
+   {
+    "price": 505.8,
+    "label": "R3 \u00b7 10 touches"
+   }
+  ],
+  "msg": "",
+  "file": "199-strong-HAPPSTMNDS-1D-reset-view.jpg"
+ },
+ {
+  "n": 200,
+  "symbol": "HAVELLS",
+  "tf": "1D",
+  "price": 1142.4,
+  "levels": [
+   {
+    "price": 1582,
+    "label": "R2 \u00b7 15 touches"
+   },
+   {
+    "price": 1482,
+    "label": "R1 \u00b7 28 touches"
+   },
+   {
+    "price": 1410.7,
+    "label": "R3 \u00b7 13 touches"
+   },
+   {
+    "price": 1133.5,
+    "label": "S1 \u00b7 9 touches"
+   },
+   {
+    "price": 1072.4,
+    "label": "S3 \u00b7 2 touches"
+   },
+   {
+    "price": 999.2,
+    "label": "S2 \u00b7 3 touches"
+   }
+  ],
+  "msg": "",
+  "file": "200-strong-HAVELLS-1D-reset-view.jpg"
+ },
+ {
+  "n": 201,
+  "symbol": "HBLENGINE",
+  "tf": "1D",
+  "price": 757.95,
+  "levels": [
+   {
+    "price": 960.9,
+    "label": "R2 \u00b7 5 touches"
+   },
+   {
+    "price": 865,
+    "label": "R3 \u00b7 4 touches"
+   },
+   {
+    "price": 829.9,
+    "label": "R1 \u00b7 13 touches"
+   },
+   {
+    "price": 753,
+    "label": "S1 \u00b7 14 touches"
+   },
+   {
+    "price": 701,
+    "label": "S3 \u00b7 8 touches"
+   },
+   {
+    "price": 613,
+    "label": "S2 \u00b7 12 touches"
+   }
+  ],
+  "msg": "",
+  "file": "201-strong-HBLENGINE-1D-reset-view.jpg"
+ },
+ {
+  "n": 202,
+  "symbol": "HCLTECH",
+  "tf": "1D",
+  "price": 1424.1,
+  "levels": [
+   {
+    "price": 1702.6,
+    "label": "R1 \u00b7 18 touches"
+   },
+   {
+    "price": 1592.6,
+    "label": "R3 \u00b7 9 touches"
+   },
+   {
+    "price": 1502.9,
+    "label": "R2 \u00b7 16 touches"
+   },
+   {
+    "price": 1399.5,
+    "label": "S1 \u00b7 14 touches"
+   },
+   {
+    "price": 1290,
+    "label": "S2 \u00b7 12 touches"
+   },
+   {
+    "price": 1172.8,
+    "label": "S3 \u00b7 7 touches"
+   }
+  ],
+  "msg": "",
+  "file": "202-strong-HCLTECH-1D-reset-view.jpg"
+ },
+ {
+  "n": 203,
+  "symbol": "HDFCAMC",
+  "tf": "1D",
+  "price": 2706,
+  "levels": [
+   {
+    "price": 2967,
+    "label": "R2 \u00b7 3 touches"
+   },
+   {
+    "price": 2827.5,
+    "label": "R1 \u00b7 11 touches"
+   },
+   {
+    "price": 2666.5,
+    "label": "S1 \u00b7 26 touches"
+   },
+   {
+    "price": 2432,
+    "label": "S2 \u00b7 16 touches"
+   },
+   {
+    "price": 2247.5,
+    "label": "S3 \u00b7 8 touches"
+   }
+  ],
+  "msg": "",
+  "file": "203-strong-HDFCAMC-1D-reset-view.jpg"
+ },
+ {
+  "n": 204,
+  "symbol": "HDFCBANK",
+  "tf": "1D",
+  "price": 857.25,
+  "levels": [
+   {
+    "price": 994,
+    "label": "R1 \u00b7 40 touches"
+   },
+   {
+    "price": 921,
+    "label": "R2 \u00b7 13 touches"
+   },
+   {
+    "price": 869.1,
+    "label": "R3 \u00b7 8 touches"
+   },
+   {
+    "price": 819,
+    "label": "S2 \u00b7 16 touches"
+   },
+   {
+    "price": 741.05,
+    "label": "S1 \u00b7 16 touches"
+   },
+   {
+    "price": 698.5,
+    "label": "S3 \u00b7 5 touches"
+   }
+  ],
+  "msg": "",
+  "file": "204-strong-HDFCBANK-1D-reset-view.jpg"
+ },
+ {
+  "n": 205,
+  "symbol": "HDFCLIFE",
+  "tf": "1D",
+  "price": 588.45,
+  "levels": [
+   {
+    "price": 796.9,
+    "label": "R3 \u00b7 12 touches"
+   },
+   {
+    "price": 747,
+    "label": "R1 \u00b7 23 touches"
+   },
+   {
+    "price": 611.35,
+    "label": "R2 \u00b7 18 touches"
+   },
+   {
+    "price": 588,
+    "label": "S2 \u00b7 5 touches"
+   },
+   {
+    "price": 555.1,
+    "label": "S1 \u00b7 11 touches"
+   },
+   {
+    "price": 508.05,
+    "label": "S3 \u00b7 4 touches"
+   }
+  ],
+  "msg": "",
+  "file": "205-strong-HDFCLIFE-1D-reset-view.jpg"
+ },
+ {
+  "n": 206,
+  "symbol": "HEG",
+  "tf": "1D",
+  "price": 285.79,
+  "levels": [
+   {
+    "price": 590,
+    "label": "R3 \u00b7 9 touches"
+   },
+   {
+    "price": 545,
+    "label": "R2 \u00b7 14 touches"
+   },
+   {
+    "price": 506,
+    "label": "R1 \u00b7 23 touches"
+   },
+   {
+    "price": 256.45,
+    "label": "S1 \u00b7 3 touches"
+   }
+  ],
+  "msg": "",
+  "file": "206-strong-HEG-1D-reset-view.jpg"
+ },
+ {
+  "n": 207,
+  "symbol": "HEROMOTOCO",
+  "tf": "1D",
+  "price": 5701,
+  "levels": [
+   {
+    "price": 5766,
+    "label": "R1 \u00b7 9 touches"
+   },
+   {
+    "price": 5375,
+    "label": "S1 \u00b7 20 touches"
+   },
+   {
+    "price": 5024,
+    "label": "S2 \u00b7 19 touches"
+   },
+   {
+    "price": 4251.4,
+    "label": "S3 \u00b7 14 touches"
+   }
+  ],
+  "msg": "",
+  "file": "207-strong-HEROMOTOCO-1D-reset-view.jpg"
+ },
+ {
+  "n": 208,
+  "symbol": "HEXT",
+  "tf": "1D",
+  "price": 499,
+  "levels": [
+   {
+    "price": 829.4,
+    "label": "R2 \u00b7 9 touches"
+   },
+   {
+    "price": 732.1,
+    "label": "R1 \u00b7 14 touches"
+   },
+   {
+    "price": 520.7,
+    "label": "R3 \u00b7 9 touches"
+   },
+   {
+    "price": 496,
+    "label": "S3 \u00b7 2 touches"
+   },
+   {
+    "price": 479.4,
+    "label": "S1 \u00b7 7 touches"
+   },
+   {
+    "price": 453.8,
+    "label": "S2 \u00b7 3 touches"
+   }
+  ],
+  "msg": "",
+  "file": "208-strong-HEXT-1D-reset-view.jpg"
+ },
+ {
+  "n": 209,
+  "symbol": "HFCL",
+  "tf": "1D",
+  "price": 172.48,
+  "levels": [
+   {
+    "price": 255.25,
+    "label": "R3 \u00b7 3 touches"
+   },
+   {
+    "price": 224.8,
+    "label": "R1 \u00b7 9 touches"
+   },
+   {
+    "price": 205.1,
+    "label": "R2 \u00b7 7 touches"
+   },
+   {
+    "price": 78.5,
+    "label": "S1 \u00b7 13 touches"
+   },
+   {
+    "price": 73.3,
+    "label": "S2 \u00b7 13 touches"
+   },
+   {
+    "price": 69.05,
+    "label": "S3 \u00b7 7 touches"
+   }
+  ],
+  "msg": "",
+  "file": "209-strong-HFCL-1D-reset-view.jpg"
+ },
+ {
+  "n": 210,
+  "symbol": "HINDALCO",
+  "tf": "1D",
+  "price": 923,
+  "levels": [
+   {
+    "price": 1087.95,
+    "label": "R3 \u00b7 5 touches"
+   },
+   {
+    "price": 1021.35,
+    "label": "R2 \u00b7 12 touches"
+   },
+   {
+    "price": 956.4,
+    "label": "R1 \u00b7 15 touches"
+   },
+   {
+    "price": 876.1,
+    "label": "S3 \u00b7 9 touches"
+   },
+   {
+    "price": 715,
+    "label": "S2 \u00b7 9 touches"
+   },
+   {
+    "price": 654.25,
+    "label": "S1 \u00b7 12 touches"
+   }
+  ],
+  "msg": "",
+  "file": "210-strong-HINDALCO-1D-reset-view.jpg"
+ },
+ {
+  "n": 211,
+  "symbol": "HINDCOPPER",
+  "tf": "1D",
+  "price": 418.5,
+  "levels": [
+   {
+    "price": 575.75,
+    "label": "R3 \u00b7 8 touches"
+   },
+   {
+    "price": 521.7,
+    "label": "R1 \u00b7 11 touches"
+   },
+   {
+    "price": 476,
+    "label": "R2 \u00b7 9 touches"
+   },
+   {
+    "price": 287.65,
+    "label": "S3 \u00b7 5 touches"
+   },
+   {
+    "price": 250.4,
+    "label": "S1 \u00b7 9 touches"
+   },
+   {
+    "price": 230,
+    "label": "S2 \u00b7 8 touches"
+   }
+  ],
+  "msg": "",
+  "file": "211-strong-HINDCOPPER-1D-reset-view.jpg"
+ },
+ {
+  "n": 212,
+  "symbol": "HINDPETRO",
+  "tf": "1D",
+  "price": 386,
+  "levels": [
+   {
+    "price": 452.75,
+    "label": "R2 \u00b7 11 touches"
+   },
+   {
+    "price": 426.75,
+    "label": "R3 \u00b7 6 touches"
+   },
+   {
+    "price": 411.5,
+    "label": "R1 \u00b7 24 touches"
+   },
+   {
+    "price": 380,
+    "label": "S1 \u00b7 22 touches"
+   },
+   {
+    "price": 357.4,
+    "label": "S2 \u00b7 14 touches"
+   },
+   {
+    "price": 332.2,
+    "label": "S3 \u00b7 9 touches"
+   }
+  ],
+  "msg": "",
+  "file": "212-strong-HINDPETRO-1D-reset-view.jpg"
+ },
+ {
+  "n": 213,
+  "symbol": "HINDUNILVR",
+  "tf": "1D",
+  "price": 2117.2,
+  "levels": [
+   {
+    "price": 2488,
+    "label": "R3 \u00b7 14 touches"
+   },
+   {
+    "price": 2341,
+    "label": "R1 \u00b7 32 touches"
+   },
+   {
+    "price": 2213,
+    "label": "R2 \u00b7 15 touches"
+   },
+   {
+    "price": 2070.2,
+    "label": "S1 \u00b7 13 touches"
+   },
+   {
+    "price": 1961,
+    "label": "S2 \u00b7 6 touches"
+   },
+   {
+    "price": 1814.4,
+    "label": "S3 \u00b7 2 touches"
+   }
+  ],
+  "msg": "",
+  "file": "213-strong-HINDUNILVR-1D-reset-view.jpg"
+ },
+ {
+  "n": 214,
+  "symbol": "HINDZINC",
+  "tf": "1D",
+  "price": 545,
+  "levels": [
+   {
+    "price": 659.85,
+    "label": "R3 \u00b7 5 touches"
+   },
+   {
+    "price": 615.5,
+    "label": "R2 \u00b7 10 touches"
+   },
+   {
+    "price": 559.85,
+    "label": "R1 \u00b7 13 touches"
+   },
+   {
+    "price": 516.85,
+    "label": "S3 \u00b7 10 touches"
+   },
+   {
+    "price": 468.2,
+    "label": "S2 \u00b7 12 touches"
+   },
+   {
+    "price": 441.8,
+    "label": "S1 \u00b7 16 touches"
+   }
+  ],
+  "msg": "",
+  "file": "214-strong-HINDZINC-1D-reset-view.jpg"
+ },
+ {
+  "n": 215,
+  "symbol": "HOMEFIRST",
+  "tf": "1D",
+  "price": 999.1,
+  "levels": [
+   {
+    "price": 1273.9,
+    "label": "R2 \u00b7 19 touches"
+   },
+   {
+    "price": 1176.1,
+    "label": "R3 \u00b7 18 touches"
+   },
+   {
+    "price": 1103.8,
+    "label": "R1 \u00b7 25 touches"
+   },
+   {
+    "price": 981.1,
+    "label": "S1 \u00b7 7 touches"
+   },
+   {
+    "price": 898.55,
+    "label": "S2 \u00b7 6 touches"
+   }
+  ],
+  "msg": "",
+  "file": "215-strong-HOMEFIRST-1D-reset-view.jpg"
+ },
+ {
+  "n": 216,
+  "symbol": "HONASA",
+  "tf": "1D",
+  "price": 512.55,
+  "levels": [
+   {
+    "price": 304.7,
+    "label": "S1 \u00b7 15 touches"
+   },
+   {
+    "price": 260.8,
+    "label": "S2 \u00b7 11 touches"
+   },
+   {
+    "price": 241.8,
+    "label": "S3 \u00b7 10 touches"
+   }
+  ],
+  "msg": "",
+  "file": "216-strong-HONASA-1D-reset-view.jpg"
+ },
+ {
+  "n": 217,
+  "symbol": "HONAUT",
+  "tf": "1D",
+  "price": 29175,
+  "levels": [
+   {
+    "price": 40480,
+    "label": "R3 \u00b7 17 touches"
+   },
+   {
+    "price": 36485,
+    "label": "R1 \u00b7 19 touches"
+   },
+   {
+    "price": 33910,
+    "label": "R2 \u00b7 19 touches"
+   },
+   {
+    "price": 28800,
+    "label": "S1 \u00b7 4 touches"
+   }
+  ],
+  "msg": "",
+  "file": "217-strong-HONAUT-1D-reset-view.jpg"
+ },
+ {
+  "n": 218,
+  "symbol": "HSCL",
+  "tf": "1D",
+  "price": 549.25,
+  "levels": [
+   {
+    "price": 687.3,
+    "label": "R2 \u00b7 8 touches"
+   },
+   {
+    "price": 640,
+    "label": "R1 \u00b7 11 touches"
+   },
+   {
+    "price": 570.9,
+    "label": "R3 \u00b7 4 touches"
+   },
+   {
+    "price": 497.35,
+    "label": "S3 \u00b7 10 touches"
+   },
+   {
+    "price": 471,
+    "label": "S1 \u00b7 26 touches"
+   },
+   {
+    "price": 438,
+    "label": "S2 \u00b7 16 touches"
+   }
+  ],
+  "msg": "",
+  "file": "218-strong-HSCL-1D-reset-view.jpg"
+ },
+ {
+  "n": 219,
+  "symbol": "HUDCO",
+  "tf": "1D",
+  "price": 155.64,
+  "levels": [
+   {
+    "price": 237.45,
+    "label": "R2 \u00b7 17 touches"
+   },
+   {
+    "price": 218,
+    "label": "R3 \u00b7 17 touches"
+   },
+   {
+    "price": 205.15,
+    "label": "R1 \u00b7 20 touches"
+   }
+  ],
+  "msg": "",
+  "file": "219-strong-HUDCO-1D-reset-view.jpg"
+ },
+ {
+  "n": 220,
+  "symbol": "HYUNDAI",
+  "tf": "1D",
+  "price": 2006,
+  "levels": [
+   {
+    "price": 2420,
+    "label": "R3 \u00b7 10 touches"
+   },
+   {
+    "price": 2214.9,
+    "label": "R1 \u00b7 20 touches"
+   },
+   {
+    "price": 2064.1,
+    "label": "R2 \u00b7 12 touches"
+   },
+   {
+    "price": 1927.5,
+    "label": "S3 \u00b7 6 touches"
+   },
+   {
+    "price": 1867.8,
+    "label": "S1 \u00b7 17 touches"
+   },
+   {
+    "price": 1760,
+    "label": "S2 \u00b7 11 touches"
+   }
+  ],
+  "msg": "",
+  "file": "220-strong-HYUNDAI-1D-reset-view.jpg"
+ },
+ {
+  "n": 221,
+  "symbol": "ICICIBANK",
+  "tf": "1D",
+  "price": 1593.4,
+  "levels": [
+   {
+    "price": 1426.4,
+    "label": "S1 \u00b7 38 touches"
+   },
+   {
+    "price": 1336,
+    "label": "S2 \u00b7 22 touches"
+   },
+   {
+    "price": 1255.5,
+    "label": "S3 \u00b7 15 touches"
+   }
+  ],
+  "msg": "",
+  "file": "221-strong-ICICIBANK-1D-reset-view.jpg"
+ },
+ {
+  "n": 222,
+  "symbol": "ICICIGI",
+  "tf": "1D",
+  "price": 1738.5,
+  "levels": [
+   {
+    "price": 2021.5,
+    "label": "R2 \u00b7 20 touches"
+   },
+   {
+    "price": 1865.5,
+    "label": "R1 \u00b7 32 touches"
+   },
+   {
+    "price": 1748,
+    "label": "R3 \u00b7 19 touches"
+   },
+   {
+    "price": 1645.2,
+    "label": "S1 \u00b7 9 touches"
+   },
+   {
+    "price": 1533,
+    "label": "S2 \u00b7 3 touches"
+   }
+  ],
+  "msg": "",
+  "file": "222-strong-ICICIGI-1D-reset-view.jpg"
+ },
+ {
+  "n": 223,
+  "symbol": "ICICIPRULI",
+  "tf": "1D",
+  "price": 468,
+  "levels": [
+   {
+    "price": 656.2,
+    "label": "R3 \u00b7 14 touches"
+   },
+   {
+    "price": 615.3,
+    "label": "R1 \u00b7 24 touches"
+   },
+   {
+    "price": 574.75,
+    "label": "R2 \u00b7 15 touches"
+   },
+   {
+    "price": 466.3,
+    "label": "S1 \u00b7 6 touches"
+   },
+   {
+    "price": 440.65,
+    "label": "S2 \u00b7 2 touches"
+   }
+  ],
+  "msg": "",
+  "file": "223-strong-ICICIPRULI-1D-reset-view.jpg"
+ },
+ {
+  "n": 224,
+  "symbol": "IDBI",
+  "tf": "1D",
+  "price": 77.34,
+  "levels": [
+   {
+    "price": 96.25,
+    "label": "R3 \u00b7 13 touches"
+   },
+   {
+    "price": 89.95,
+    "label": "R2 \u00b7 16 touches"
+   },
+   {
+    "price": 81,
+    "label": "R1 \u00b7 20 touches"
+   },
+   {
+    "price": 75.7,
+    "label": "S1 \u00b7 14 touches"
+   },
+   {
+    "price": 70,
+    "label": "S2 \u00b7 5 touches"
+   },
+   {
+    "price": 66.5,
+    "label": "S3 \u00b7 2 touches"
+   }
+  ],
+  "msg": "",
+  "file": "224-strong-IDBI-1D-reset-view.jpg"
+ },
+ {
+  "n": 225,
+  "symbol": "IDFCFIRSTB",
+  "tf": "1D",
+  "price": 86.8,
+  "levels": [
+   {
+    "price": 86.2,
+    "label": "S3 \u00b7 15 touches"
+   },
+   {
+    "price": 80.4,
+    "label": "S1 \u00b7 22 touches"
+   },
+   {
+    "price": 67.55,
+    "label": "S2 \u00b7 20 touches"
+   }
+  ],
+  "msg": "",
+  "file": "225-strong-IDFCFIRSTB-1D-reset-view.jpg"
+ },
+ {
+  "n": 226,
+  "symbol": "IEX",
+  "tf": "1D",
+  "price": 110.9,
+  "levels": [
+   {
+    "price": 133.5,
+    "label": "R2 \u00b7 13 touches"
+   },
+   {
+    "price": 126,
+    "label": "R3 \u00b7 10 touches"
+   },
+   {
+    "price": 119,
+    "label": "R1 \u00b7 16 touches"
+   },
+   {
+    "price": 110.35,
+    "label": "S1 \u00b7 5 touches"
+   },
+   {
+    "price": 100.9,
+    "label": "S2 \u00b7 3 touches"
+   }
+  ],
+  "msg": "",
+  "file": "226-strong-IEX-1D-reset-view.jpg"
+ },
+ {
+  "n": 227,
+  "symbol": "IFCI",
+  "tf": "1D",
+  "price": 58.52,
+  "levels": [
+   {
+    "price": 72.8,
+    "label": "R3 \u00b7 6 touches"
+   },
+   {
+    "price": 64.7,
+    "label": "R2 \u00b7 10 touches"
+   },
+   {
+    "price": 59.4,
+    "label": "R1 \u00b7 14 touches"
+   },
+   {
+    "price": 56.75,
+    "label": "S3 \u00b7 6 touches"
+   },
+   {
+    "price": 53,
+    "label": "S1 \u00b7 11 touches"
+   },
+   {
+    "price": 47.6,
+    "label": "S2 \u00b7 7 touches"
+   }
+  ],
+  "msg": "",
+  "file": "227-strong-IFCI-1D-reset-view.jpg"
+ },
+ {
+  "n": 228,
+  "symbol": "IGIL",
+  "tf": "1D",
+  "price": 429.65,
+  "levels": [
+   {
+    "price": 542.05,
+    "label": "R2 \u00b7 2 touches"
+   },
+   {
+    "price": 453,
+    "label": "R1 \u00b7 4 touches"
+   },
+   {
+    "price": 359.9,
+    "label": "S2 \u00b7 17 touches"
+   },
+   {
+    "price": 335.9,
+    "label": "S1 \u00b7 29 touches"
+   },
+   {
+    "price": 315.4,
+    "label": "S3 \u00b7 14 touches"
+   }
+  ],
+  "msg": "",
+  "file": "228-strong-IGIL-1D-reset-view.jpg"
+ },
+ {
+  "n": 229,
+  "symbol": "IGL",
+  "tf": "1D",
+  "price": 146.8,
+  "levels": [
+   {
+    "price": 205.1,
+    "label": "R1 \u00b7 20 touches"
+   },
+   {
+    "price": 171.25,
+    "label": "R3 \u00b7 13 touches"
+   },
+   {
+    "price": 151,
+    "label": "R2 \u00b7 15 touches"
+   },
+   {
+    "price": 146,
+    "label": "S2 \u00b7 2 touches"
+   },
+   {
+    "price": 140.35,
+    "label": "S1 \u00b7 6 touches"
+   }
+  ],
+  "msg": "",
+  "file": "229-strong-IGL-1D-reset-view.jpg"
+ },
+ {
+  "n": 230,
+  "symbol": "IIFL",
+  "tf": "1D",
+  "price": 598.5,
+  "levels": [
+   {
+    "price": 694.4,
+    "label": "R2 \u00b7 5 touches"
+   },
+   {
+    "price": 628.5,
+    "label": "R1 \u00b7 7 touches"
+   },
+   {
+    "price": 531.65,
+    "label": "S3 \u00b7 13 touches"
+   },
+   {
+    "price": 495.5,
+    "label": "S2 \u00b7 16 touches"
+   },
+   {
+    "price": 449.9,
+    "label": "S1 \u00b7 16 touches"
+   }
+  ],
+  "msg": "",
+  "file": "230-strong-IIFL-1D-reset-view.jpg"
+ },
+ {
+  "n": 231,
+  "symbol": "IKS",
+  "tf": "1D",
+  "price": 1588,
+  "levels": [
+   {
+    "price": 1860,
+    "label": "R3 \u00b7 12 touches"
+   },
+   {
+    "price": 1738,
+    "label": "R2 \u00b7 22 touches"
+   },
+   {
+    "price": 1592,
+    "label": "R1 \u00b7 31 touches"
+   },
+   {
+    "price": 1491.5,
+    "label": "S1 \u00b7 11 touches"
+   },
+   {
+    "price": 1408,
+    "label": "S2 \u00b7 5 touches"
+   },
+   {
+    "price": 1262,
+    "label": "S3 \u00b7 3 touches"
+   }
+  ],
+  "msg": "",
+  "file": "231-strong-IKS-1D-reset-view.jpg"
+ },
+ {
+  "n": 232,
+  "symbol": "INDGN",
+  "tf": "1D",
+  "price": 670.6,
+  "levels": [
+   {
+    "price": 677,
+    "label": "R1 \u00b7 2 touches"
+   },
+   {
+    "price": 576.95,
+    "label": "S1 \u00b7 29 touches"
+   },
+   {
+    "price": 546.15,
+    "label": "S3 \u00b7 20 touches"
+   },
+   {
+    "price": 513.85,
+    "label": "S2 \u00b7 22 touches"
+   }
+  ],
+  "msg": "",
+  "file": "232-strong-INDGN-1D-reset-view.jpg"
+ },
+ {
+  "n": 233,
+  "symbol": "INDHOTEL",
+  "tf": "1D",
+  "price": 884.8,
+  "levels": [
+   {
+    "price": 886.2,
+    "label": "R1 \u00b7 5 touches"
+   },
+   {
+    "price": 777.4,
+    "label": "S3 \u00b7 17 touches"
+   },
+   {
+    "price": 735,
+    "label": "S1 \u00b7 40 touches"
+   },
+   {
+    "price": 693.9,
+    "label": "S2 \u00b7 18 touches"
+   }
+  ],
+  "msg": "",
+  "file": "233-strong-INDHOTEL-1D-reset-view.jpg"
+ },
+ {
+  "n": 234,
+  "symbol": "INDIACEM",
+  "tf": "1D",
+  "price": 312.85,
+  "levels": [
+   {
+    "price": 405,
+    "label": "R3 \u00b7 14 touches"
+   },
+   {
+    "price": 382,
+    "label": "R1 \u00b7 28 touches"
+   },
+   {
+    "price": 358.8,
+    "label": "R2 \u00b7 15 touches"
+   },
+   {
+    "price": 298.05,
+    "label": "S1 \u00b7 10 touches"
+   },
+   {
+    "price": 286.5,
+    "label": "S3 \u00b7 4 touches"
+   },
+   {
+    "price": 259,
+    "label": "S2 \u00b7 5 touches"
+   }
+  ],
+  "msg": "",
+  "file": "234-strong-INDIACEM-1D-reset-view.jpg"
+ },
+ {
+  "n": 235,
+  "symbol": "INDIAMART",
+  "tf": "1D",
+  "price": 1540.7,
+  "levels": [
+   {
+    "price": 2459.7,
+    "label": "R2 \u00b7 16 touches"
+   },
+   {
+    "price": 2310.7,
+    "label": "R3 \u00b7 12 touches"
+   },
+   {
+    "price": 2199,
+    "label": "R1 \u00b7 20 touches"
+   },
+   {
+    "price": 1537.6,
+    "label": "S1 \u00b7 3 touches"
+   }
+  ],
+  "msg": "",
+  "file": "235-strong-INDIAMART-1D-reset-view.jpg"
+ },
+ {
+  "n": 236,
+  "symbol": "INDIANB",
+  "tf": "1D",
+  "price": 929.85,
+  "levels": [
+   {
+    "price": 1000.9,
+    "label": "R1 \u00b7 2 touches"
+   },
+   {
+    "price": 964.45,
+    "label": "R2 \u00b7 2 touches"
+   },
+   {
+    "price": 906.7,
+    "label": "S3 \u00b7 11 touches"
+   },
+   {
+    "price": 853.95,
+    "label": "S1 \u00b7 22 touches"
+   },
+   {
+    "price": 792.8,
+    "label": "S2 \u00b7 13 touches"
+   }
+  ],
+  "msg": "",
+  "file": "236-strong-INDIANB-1D-reset-view.jpg"
+ },
+ {
+  "n": 237,
+  "symbol": "INDIAVIX",
+  "tf": "1D",
+  "price": 16.55,
+  "levels": [
+   {
+    "price": 22.75,
+    "label": "R3 \u00b7 2 touches"
+   },
+   {
+    "price": 18.55,
+    "label": "R1 \u00b7 6 touches"
+   },
+   {
+    "price": 16.75,
+    "label": "R2 \u00b7 4 touches"
+   },
+   {
+    "price": 12.85,
+    "label": "S1 \u00b7 17 touches"
+   },
+   {
+    "price": 11.95,
+    "label": "S2 \u00b7 14 touches"
+   },
+   {
+    "price": 10,
+    "label": "S3 \u00b7 11 touches"
+   }
+  ],
+  "msg": "",
+  "file": "237-strong-INDIAVIX-1D-reset-view.jpg"
+ },
+ {
+  "n": 238,
+  "symbol": "INDIGO",
+  "tf": "1D",
+  "price": 5659.6,
+  "levels": [
+   {
+    "price": 5970,
+    "label": "R1 \u00b7 9 touches"
+   },
+   {
+    "price": 5648.5,
+    "label": "S1 \u00b7 23 touches"
+   },
+   {
+    "price": 5094,
+    "label": "S2 \u00b7 21 touches"
+   },
+   {
+    "price": 4645,
+    "label": "S3 \u00b7 16 touches"
+   }
+  ],
+  "msg": "",
+  "file": "238-strong-INDIGO-1D-reset-view.jpg"
+ },
+ {
+  "n": 239,
+  "symbol": "INDUSINDBK",
+  "tf": "1D",
+  "price": 958.4,
+  "levels": [
+   {
+    "price": 1077.85,
+    "label": "R2 \u00b7 3 touches"
+   },
+   {
+    "price": 1013.1,
+    "label": "R1 \u00b7 14 touches"
+   },
+   {
+    "price": 950.55,
+    "label": "S2 \u00b7 21 touches"
+   },
+   {
+    "price": 851.15,
+    "label": "S1 \u00b7 27 touches"
+   },
+   {
+    "price": 779.7,
+    "label": "S3 \u00b7 12 touches"
+   }
+  ],
+  "msg": "",
+  "file": "239-strong-INDUSINDBK-1D-reset-view.jpg"
+ },
+ {
+  "n": 240,
+  "symbol": "INDUSTOWER",
+  "tf": "1D",
+  "price": 377.65,
+  "levels": [
+   {
+    "price": 449.4,
+    "label": "R3 \u00b7 7 touches"
+   },
+   {
+    "price": 424.45,
+    "label": "R2 \u00b7 18 touches"
+   },
+   {
+    "price": 399.5,
+    "label": "R1 \u00b7 31 touches"
+   },
+   {
+    "price": 369.55,
+    "label": "S1 \u00b7 26 touches"
+   },
+   {
+    "price": 336.15,
+    "label": "S2 \u00b7 13 touches"
+   },
+   {
+    "price": 312.55,
+    "label": "S3 \u00b7 4 touches"
+   }
+  ],
+  "msg": "",
+  "file": "240-strong-INDUSTOWER-1D-reset-view.jpg"
+ },
+ {
+  "n": 241,
+  "symbol": "INFY",
+  "tf": "1D",
+  "price": 1151.3,
+  "levels": [
+   {
+    "price": 1646.2,
+    "label": "R2 \u00b7 14 touches"
+   },
+   {
+    "price": 1539,
+    "label": "R1 \u00b7 23 touches"
+   },
+   {
+    "price": 1297,
+    "label": "R3 \u00b7 11 touches"
+   },
+   {
+    "price": 1116.8,
+    "label": "S1 \u00b7 9 touches"
+   },
+   {
+    "price": 1038.05,
+    "label": "S2 \u00b7 5 touches"
+   },
+   {
+    "price": 990.1,
+    "label": "S3 \u00b7 3 touches"
+   }
+  ],
+  "msg": "",
+  "file": "241-strong-INFY-1D-reset-view.jpg"
+ },
+ {
+  "n": 242,
+  "symbol": "INOXINDIA",
+  "tf": "1D",
+  "price": 2139.3,
+  "levels": [
+   {
+    "price": 2320,
+    "label": "R2 \u00b7 3 touches"
+   },
+   {
+    "price": 2183.1,
+    "label": "R1 \u00b7 4 touches"
+   },
+   {
+    "price": 1233.9,
+    "label": "S2 \u00b7 21 touches"
+   },
+   {
+    "price": 1133.5,
+    "label": "S1 \u00b7 26 touches"
+   },
+   {
+    "price": 1068.2,
+    "label": "S3 \u00b7 13 touches"
+   }
+  ],
+  "msg": "",
+  "file": "242-strong-INOXINDIA-1D-reset-view.jpg"
+ },
+ {
+  "n": 243,
+  "symbol": "INOXWIND",
+  "tf": "1D",
+  "price": 53.35,
+  "levels": [
+   {
+    "price": 176.7,
+    "label": "R1 \u00b7 11 touches"
+   },
+   {
+    "price": 150.2,
+    "label": "R2 \u00b7 10 touches"
+   },
+   {
+    "price": 77.2,
+    "label": "R3 \u00b7 8 touches"
+   }
+  ],
+  "msg": "",
+  "file": "243-strong-INOXWIND-1D-reset-view.jpg"
+ },
+ {
+  "n": 244,
+  "symbol": "INTELLECT",
+  "tf": "1D",
+  "price": 583.9,
+  "levels": [
+   {
+    "price": 885.55,
+    "label": "R3 \u00b7 9 touches"
+   },
+   {
+    "price": 774.45,
+    "label": "R2 \u00b7 13 touches"
+   },
+   {
+    "price": 683,
+    "label": "R1 \u00b7 16 touches"
+   },
+   {
+    "price": 573.4,
+    "label": "S1 \u00b7 3 touches"
+   }
+  ],
+  "msg": "",
+  "file": "244-strong-INTELLECT-1D-reset-view.jpg"
+ },
+ {
+  "n": 245,
+  "symbol": "IOB",
+  "tf": "1D",
+  "price": 30.79,
+  "levels": [
+   {
+    "price": 40.75,
+    "label": "R3 \u00b7 15 touches"
+   },
+   {
+    "price": 36.55,
+    "label": "R2 \u00b7 17 touches"
+   },
+   {
+    "price": 34.05,
+    "label": "R1 \u00b7 27 touches"
+   },
+   {
+    "price": 30.7,
+    "label": "S1 \u00b7 5 touches"
+   },
+   {
+    "price": 28.6,
+    "label": "S2 \u00b7 2 touches"
+   }
+  ],
+  "msg": "",
+  "file": "245-strong-IOB-1D-reset-view.jpg"
+ },
+ {
+  "n": 246,
+  "symbol": "IOC",
+  "tf": "1D",
+  "price": 144.21,
+  "levels": [
+   {
+    "price": 169.7,
+    "label": "R3 \u00b7 5 touches"
+   },
+   {
+    "price": 157.2,
+    "label": "R2 \u00b7 10 touches"
+   },
+   {
+    "price": 146.85,
+    "label": "R1 \u00b7 30 touches"
+   },
+   {
+    "price": 136.8,
+    "label": "S1 \u00b7 29 touches"
+   },
+   {
+    "price": 128.1,
+    "label": "S2 \u00b7 11 touches"
+   },
+   {
+    "price": 122.35,
+    "label": "S3 \u00b7 6 touches"
+   }
+  ],
+  "msg": "",
+  "file": "246-strong-IOC-1D-reset-view.jpg"
+ },
+ {
+  "n": 247,
+  "symbol": "IPCALAB",
+  "tf": "1D",
+  "price": 1782.9,
+  "levels": [
+   {
+    "price": 2012,
+    "label": "R3 \u00b7 2 touches"
+   },
+   {
+    "price": 1945.1,
+    "label": "R1 \u00b7 10 touches"
+   },
+   {
+    "price": 1785,
+    "label": "R2 \u00b7 7 touches"
+   },
+   {
+    "price": 1488.3,
+    "label": "S1 \u00b7 25 touches"
+   },
+   {
+    "price": 1403,
+    "label": "S2 \u00b7 21 touches"
+   },
+   {
+    "price": 1305,
+    "label": "S3 \u00b7 14 touches"
+   }
+  ],
+  "msg": "",
+  "file": "247-strong-IPCALAB-1D-reset-view.jpg"
+ },
+ {
+  "n": 248,
+  "symbol": "IRB",
+  "tf": "1D",
+  "price": 17.3,
+  "levels": [
+   {
+    "price": 24.5,
+    "label": "R3 \u00b7 15 touches"
+   },
+   {
+    "price": 21.7,
+    "label": "R1 \u00b7 25 touches"
+   },
+   {
+    "price": 20.3,
+    "label": "R2 \u00b7 17 touches"
+   }
+  ],
+  "msg": "",
+  "file": "248-strong-IRB-1D-reset-view.jpg"
+ },
+ {
+  "n": 249,
+  "symbol": "IRCON",
+  "tf": "1D",
+  "price": 110.73,
+  "levels": [
+   {
+    "price": 184.65,
+    "label": "R2 \u00b7 11 touches"
+   },
+   {
+    "price": 163.75,
+    "label": "R1 \u00b7 18 touches"
+   },
+   {
+    "price": 133.8,
+    "label": "R3 \u00b7 11 touches"
+   },
+   {
+    "price": 102.65,
+    "label": "S1 \u00b7 3 touches"
+   },
+   {
+    "price": 96.1,
+    "label": "S2 \u00b7 2 touches"
+   }
+  ],
+  "msg": "",
+  "file": "249-strong-IRCON-1D-reset-view.jpg"
+ },
+ {
+  "n": 250,
+  "symbol": "IRCTC",
+  "tf": "1D",
+  "price": 458.65,
+  "levels": [
+   {
+    "price": 781.9,
+    "label": "R2 \u00b7 16 touches"
+   },
+   {
+    "price": 727.85,
+    "label": "R1 \u00b7 21 touches"
+   },
+   {
+    "price": 523,
+    "label": "R3 \u00b7 12 touches"
+   },
+   {
+    "price": 441,
+    "label": "S1 \u00b7 5 touches"
+   }
+  ],
+  "msg": "",
+  "file": "250-strong-IRCTC-1D-reset-view.jpg"
+ },
+ {
+  "n": 251,
+  "symbol": "IREDA",
+  "tf": "1D",
+  "price": 125.59,
+  "levels": [
+   {
+    "price": 158.7,
+    "label": "R3 \u00b7 8 touches"
+   },
+   {
+    "price": 149.5,
+    "label": "R2 \u00b7 12 touches"
+   },
+   {
+    "price": 137,
+    "label": "R1 \u00b7 14 touches"
+   },
+   {
+    "price": 124.2,
+    "label": "S3 \u00b7 4 touches"
+   },
+   {
+    "price": 120.55,
+    "label": "S1 \u00b7 15 touches"
+   },
+   {
+    "price": 112.05,
+    "label": "S2 \u00b7 10 touches"
+   }
+  ],
+  "msg": "",
+  "file": "251-strong-IREDA-1D-reset-view.jpg"
+ },
+ {
+  "n": 252,
+  "symbol": "IRFC",
+  "tf": "1D",
+  "price": 82.25,
+  "levels": [
+   {
+    "price": 134.6,
+    "label": "R2 \u00b7 12 touches"
+   },
+   {
+    "price": 126,
+    "label": "R1 \u00b7 21 touches"
+   },
+   {
+    "price": 110.55,
+    "label": "R3 \u00b7 11 touches"
+   },
+   {
+    "price": 81.7,
+    "label": "S1 \u00b7 5 touches"
+   },
+   {
+    "price": 73.05,
+    "label": "S2 \u00b7 3 touches"
+   }
+  ],
+  "msg": "",
+  "file": "252-strong-IRFC-1D-reset-view.jpg"
+ },
+ {
+  "n": 253,
+  "symbol": "ITC",
+  "tf": "1D",
+  "price": 304.7,
+  "levels": [
+   {
+    "price": 437.95,
+    "label": "R2 \u00b7 14 touches"
+   },
+   {
+    "price": 411.25,
+    "label": "R1 \u00b7 31 touches"
+   },
+   {
+    "price": 305.4,
+    "label": "R3 \u00b7 12 touches"
+   },
+   {
+    "price": 287,
+    "label": "S2 \u00b7 5 touches"
+   },
+   {
+    "price": 269.8,
+    "label": "S1 \u00b7 7 touches"
+   },
+   {
+    "price": 252.8,
+    "label": "S3 \u00b7 5 touches"
+   }
+  ],
+  "msg": "",
+  "file": "253-strong-ITC-1D-reset-view.jpg"
+ },
+ {
+  "n": 254,
+  "symbol": "ITCHOTELS",
+  "tf": "1D",
+  "price": 184.66,
+  "levels": [
+   {
+    "price": 222.4,
+    "label": "R2 \u00b7 10 touches"
+   },
+   {
+    "price": 208.25,
+    "label": "R1 \u00b7 14 touches"
+   },
+   {
+    "price": 188,
+    "label": "R3 \u00b7 9 touches"
+   },
+   {
+    "price": 175.25,
+    "label": "S2 \u00b7 15 touches"
+   },
+   {
+    "price": 160.35,
+    "label": "S1 \u00b7 17 touches"
+   },
+   {
+    "price": 149.85,
+    "label": "S3 \u00b7 7 touches"
+   }
+  ],
+  "msg": "",
+  "file": "254-strong-ITCHOTELS-1D-reset-view.jpg"
+ },
+ {
+  "n": 255,
+  "symbol": "ITI",
+  "tf": "1D",
+  "price": 256.92,
+  "levels": [
+   {
+    "price": 319.9,
+    "label": "R1 \u00b7 23 touches"
+   },
+   {
+    "price": 297.7,
+    "label": "R2 \u00b7 21 touches"
+   },
+   {
+    "price": 277.5,
+    "label": "R3 \u00b7 15 touches"
+   },
+   {
+    "price": 255.25,
+    "label": "S2 \u00b7 4 touches"
+   },
+   {
+    "price": 240,
+    "label": "S1 \u00b7 14 touches"
+   },
+   {
+    "price": 214.4,
+    "label": "S3 \u00b7 2 touches"
+   }
+  ],
+  "msg": "",
+  "file": "255-strong-ITI-1D-reset-view.jpg"
+ },
+ {
+  "n": 256,
+  "symbol": "JBMA",
+  "tf": "1D",
+  "price": 472.3,
+  "levels": [
+   {
+    "price": 676.2,
+    "label": "R2 \u00b7 20 touches"
+   },
+   {
+    "price": 627.8,
+    "label": "R1 \u00b7 25 touches"
+   },
+   {
+    "price": 590.6,
+    "label": "R3 \u00b7 11 touches"
+   },
+   {
+    "price": 465,
+    "label": "S1 \u00b7 3 touches"
+   }
+  ],
+  "msg": "",
+  "file": "256-strong-JBMA-1D-reset-view.jpg"
+ },
+ {
+  "n": 257,
+  "symbol": "JIOFIN",
+  "tf": "1D",
+  "price": 222.6,
+  "levels": [
+   {
+    "price": 309.8,
+    "label": "R2 \u00b7 18 touches"
+   },
+   {
+    "price": 239.3,
+    "label": "R1 \u00b7 20 touches"
+   },
+   {
+    "price": 224.85,
+    "label": "R3 \u00b7 13 touches"
+   },
+   {
+    "price": 208.5,
+    "label": "S1 \u00b7 5 touches"
+   }
+  ],
+  "msg": "",
+  "file": "257-strong-JIOFIN-1D-reset-view.jpg"
+ },
+ {
+  "n": 258,
+  "symbol": "JKCEMENT",
+  "tf": "1D",
+  "price": 5470.3,
+  "levels": [
+   {
+    "price": 6513.5,
+    "label": "R2 \u00b7 11 touches"
+   },
+   {
+    "price": 6105,
+    "label": "R3 \u00b7 8 touches"
+   },
+   {
+    "price": 5628,
+    "label": "R1 \u00b7 17 touches"
+   },
+   {
+    "price": 5323,
+    "label": "S1 \u00b7 26 touches"
+   },
+   {
+    "price": 5029.9,
+    "label": "S3 \u00b7 12 touches"
+   },
+   {
+    "price": 4786.85,
+    "label": "S2 \u00b7 16 touches"
+   }
+  ],
+  "msg": "",
+  "file": "258-strong-JKCEMENT-1D-reset-view.jpg"
+ },
+ {
+  "n": 259,
+  "symbol": "JSWDULUX",
+  "tf": "1D",
+  "price": 272,
+  "levels": [
+   {
+    "price": 384.3,
+    "label": "R3 \u00b7 12 touches"
+   },
+   {
+    "price": 340,
+    "label": "R1 \u00b7 29 touches"
+   },
+   {
+    "price": 306.7,
+    "label": "R2 \u00b7 24 touches"
+   },
+   {
+    "price": 266.7,
+    "label": "S1 \u00b7 4 touches"
+   }
+  ],
+  "msg": "",
+  "file": "259-strong-JSWDULUX-1D-reset-view.jpg"
+ },
+ {
+  "n": 260,
+  "symbol": "JSWSTEEL",
+  "tf": "1D",
+  "price": 1321.2,
+  "levels": [
+   {
+    "price": 1370,
+    "label": "R1 \u00b7 2 touches"
+   },
+   {
+    "price": 1296.4,
+    "label": "S3 \u00b7 20 touches"
+   },
+   {
+    "price": 1210.7,
+    "label": "S1 \u00b7 23 touches"
+   },
+   {
+    "price": 1044.6,
+    "label": "S2 \u00b7 21 touches"
+   }
+  ],
+  "msg": "",
+  "file": "260-strong-JSWSTEEL-1D-reset-view.jpg"
+ },
+ {
+  "n": 261,
+  "symbol": "KOTAKBANK",
+  "tf": "1D",
+  "price": 500,
+  "levels": [
+   {
+    "price": 422.4,
+    "label": "S1 \u00b7 34 touches"
+   },
+   {
+    "price": 397.8,
+    "label": "S2 \u00b7 31 touches"
+   },
+   {
+    "price": 372.7,
+    "label": "S3 \u00b7 19 touches"
+   }
+  ],
+  "msg": "",
+  "file": "261-strong-KOTAKBANK-1D-reset-view.jpg"
+ },
+ {
+  "n": 262,
+  "symbol": "LALPATHLAB",
+  "tf": "1D",
+  "price": 1989.9,
+  "levels": [
+   {
+    "price": 2002.5,
+    "label": "R1 \u00b7 7 touches"
+   },
+   {
+    "price": 1618,
+    "label": "S3 \u00b7 14 touches"
+   },
+   {
+    "price": 1471.5,
+    "label": "S1 \u00b7 23 touches"
+   },
+   {
+    "price": 1376.4,
+    "label": "S2 \u00b7 19 touches"
+   }
+  ],
+  "msg": "",
+  "file": "262-strong-LALPATHLAB-1D-reset-view.jpg"
+ },
+ {
+  "n": 263,
+  "symbol": "LT",
+  "tf": "1D",
+  "price": 4108.5,
+  "levels": [
+   {
+    "price": 4232,
+    "label": "R1 \u00b7 7 touches"
+   },
+   {
+    "price": 4062.6,
+    "label": "S2 \u00b7 26 touches"
+   },
+   {
+    "price": 3628.6,
+    "label": "S1 \u00b7 28 touches"
+   },
+   {
+    "price": 3376.4,
+    "label": "S3 \u00b7 10 touches"
+   }
+  ],
+  "msg": "",
+  "file": "263-strong-LT-1D-reset-view.jpg"
+ },
+ {
+  "n": 264,
+  "symbol": "MAFANG",
+  "tf": "1D",
+  "price": 236.2,
+  "levels": [
+   {
+    "price": 254.95,
+    "label": "R1 \u00b7 4 touches"
+   },
+   {
+    "price": 207.25,
+    "label": "S3 \u00b7 9 touches"
+   },
+   {
+    "price": 168.5,
+    "label": "S1 \u00b7 18 touches"
+   },
+   {
+    "price": 155.2,
+    "label": "S2 \u00b7 13 touches"
+   }
+  ],
+  "msg": "",
+  "file": "264-strong-MAFANG-1D-reset-view.jpg"
+ },
+ {
+  "n": 265,
+  "symbol": "MAHABANK",
+  "tf": "1D",
+  "price": 95.73,
+  "levels": [
+   {
+    "price": 79.9,
+    "label": "S3 \u00b7 13 touches"
+   },
+   {
+    "price": 57.6,
+    "label": "S1 \u00b7 19 touches"
+   },
+   {
+    "price": 52.65,
+    "label": "S2 \u00b7 13 touches"
+   }
+  ],
+  "msg": "",
+  "file": "265-strong-MAHABANK-1D-reset-view.jpg"
+ },
+ {
+  "n": 266,
+  "symbol": "MAPMYINDIA",
+  "tf": "1D",
+  "price": 815,
+  "levels": [
+   {
+    "price": 1761,
+    "label": "R1 \u00b7 19 touches"
+   },
+   {
+    "price": 1617,
+    "label": "R2 \u00b7 18 touches"
+   },
+   {
+    "price": 955,
+    "label": "R3 \u00b7 11 touches"
+   },
+   {
+    "price": 790.05,
+    "label": "S1 \u00b7 5 touches"
+   }
+  ],
+  "msg": "",
+  "file": "266-strong-MAPMYINDIA-1D-reset-view.jpg"
+ },
+ {
+  "n": 267,
+  "symbol": "MARUTI",
+  "tf": "1D",
+  "price": 13765,
+  "levels": [
+   {
+    "price": 16338,
+    "label": "R1 \u00b7 11 touches"
+   },
+   {
+    "price": 15459,
+    "label": "R3 \u00b7 7 touches"
+   },
+   {
+    "price": 14333,
+    "label": "R2 \u00b7 8 touches"
+   },
+   {
+    "price": 13461.2,
+    "label": "S3 \u00b7 10 touches"
+   },
+   {
+    "price": 12550,
+    "label": "S1 \u00b7 28 touches"
+   },
+   {
+    "price": 11305,
+    "label": "S2 \u00b7 13 touches"
+   }
+  ],
+  "msg": "",
+  "file": "267-strong-MARUTI-1D-reset-view.jpg"
+ },
+ {
+  "n": 268,
+  "symbol": "MAXHEALTH",
+  "tf": "1D",
+  "price": 1071.3,
+  "levels": [
+   {
+    "price": 1221.9,
+    "label": "R3 \u00b7 9 touches"
+   },
+   {
+    "price": 1169.9,
+    "label": "R1 \u00b7 21 touches"
+   },
+   {
+    "price": 1090,
+    "label": "R2 \u00b7 19 touches"
+   },
+   {
+    "price": 1042.1,
+    "label": "S3 \u00b7 4 touches"
+   },
+   {
+    "price": 1003.55,
+    "label": "S1 \u00b7 16 touches"
+   },
+   {
+    "price": 919.8,
+    "label": "S2 \u00b7 9 touches"
+   }
+  ],
+  "msg": "",
+  "file": "268-strong-MAXHEALTH-1D-reset-view.jpg"
+ },
+ {
+  "n": 269,
+  "symbol": "MEDANTA",
+  "tf": "1D",
+  "price": 1473.7,
+  "levels": [
+   {
+    "price": 1487.9,
+    "label": "R1 \u00b7 8 touches"
+   },
+   {
+    "price": 1369.7,
+    "label": "S3 \u00b7 17 touches"
+   },
+   {
+    "price": 1278,
+    "label": "S2 \u00b7 19 touches"
+   },
+   {
+    "price": 1142.85,
+    "label": "S1 \u00b7 24 touches"
+   }
+  ],
+  "msg": "",
+  "file": "269-strong-MEDANTA-1D-reset-view.jpg"
+ },
+ {
+  "n": 270,
+  "symbol": "MIDCPNIFTY",
+  "tf": "1D",
+  "price": 14360.25,
+  "levels": [
+   {
+    "price": 14692.9,
+    "label": "R1 \u00b7 14 touches"
+   },
+   {
+    "price": 13750.4,
+    "label": "S1 \u00b7 33 touches"
+   },
+   {
+    "price": 12756.15,
+    "label": "S2 \u00b7 23 touches"
+   },
+   {
+    "price": 11872.85,
+    "label": "S3 \u00b7 9 touches"
+   }
+  ],
+  "msg": "",
+  "file": "270-strong-MIDCPNIFTY-1D-reset-view.jpg"
+ },
+ {
+  "n": 271,
+  "symbol": "M&M",
+  "tf": "1D",
+  "price": 3450,
+  "levels": [
+   {
+    "price": 3695,
+    "label": "R2 \u00b7 14 touches"
+   },
+   {
+    "price": 3483.7,
+    "label": "R1 \u00b7 15 touches"
+   },
+   {
+    "price": 3208.5,
+    "label": "S1 \u00b7 26 touches"
+   },
+   {
+    "price": 2980.5,
+    "label": "S2 \u00b7 19 touches"
+   },
+   {
+    "price": 2802.4,
+    "label": "S3 \u00b7 6 touches"
+   }
+  ],
+  "msg": "",
+  "file": "271-strong-MandM-1D-reset-view.jpg"
+ },
+ {
+  "n": 272,
+  "symbol": "MONQ50",
+  "tf": "1D",
+  "price": 221.93,
+  "levels": [
+   {
+    "price": 252.3,
+    "label": "R1 \u00b7 2 touches"
+   },
+   {
+    "price": 235.7,
+    "label": "R2 \u00b7 2 touches"
+   },
+   {
+    "price": 143.8,
+    "label": "S3 \u00b7 12 touches"
+   },
+   {
+    "price": 101.9,
+    "label": "S2 \u00b7 12 touches"
+   },
+   {
+    "price": 95.2,
+    "label": "S1 \u00b7 16 touches"
+   }
+  ],
+  "msg": "",
+  "file": "272-strong-MONQ50-1D-reset-view.jpg"
+ },
+ {
+  "n": 273,
+  "symbol": "MPHASIS",
+  "tf": "1D",
+  "price": 2441.2,
+  "levels": [
+   {
+    "price": 2891,
+    "label": "R1 \u00b7 21 touches"
+   },
+   {
+    "price": 2705.3,
+    "label": "R2 \u00b7 20 touches"
+   },
+   {
+    "price": 2556.9,
+    "label": "R3 \u00b7 10 touches"
+   },
+   {
+    "price": 2403,
+    "label": "S1 \u00b7 19 touches"
+   },
+   {
+    "price": 2210.7,
+    "label": "S2 \u00b7 13 touches"
+   },
+   {
+    "price": 2063.6,
+    "label": "S3 \u00b7 5 touches"
+   }
+  ],
+  "msg": "",
+  "file": "273-strong-MPHASIS-1D-reset-view.jpg"
+ },
+ {
+  "n": 274,
+  "symbol": "NATIONALUM",
+  "tf": "1D",
+  "price": 304.55,
+  "levels": [
+   {
+    "price": 411.7,
+    "label": "R3 \u00b7 6 touches"
+   },
+   {
+    "price": 379.7,
+    "label": "R2 \u00b7 9 touches"
+   },
+   {
+    "price": 341,
+    "label": "R1 \u00b7 14 touches"
+   },
+   {
+    "price": 221.25,
+    "label": "S3 \u00b7 5 touches"
+   },
+   {
+    "price": 197.6,
+    "label": "S1 \u00b7 13 touches"
+   },
+   {
+    "price": 179.95,
+    "label": "S2 \u00b7 9 touches"
+   }
+  ],
+  "msg": "",
+  "file": "274-strong-NATIONALUM-1D-reset-view.jpg"
+ },
+ {
+  "n": 275,
+  "symbol": "NAUKRI",
+  "tf": "1D",
+  "price": 1203.8,
+  "levels": [
+   {
+    "price": 1453.5,
+    "label": "R3 \u00b7 13 touches"
+   },
+   {
+    "price": 1362.9,
+    "label": "R1 \u00b7 25 touches"
+   },
+   {
+    "price": 1287.1,
+    "label": "R2 \u00b7 17 touches"
+   },
+   {
+    "price": 1171.1,
+    "label": "S1 \u00b7 10 touches"
+   },
+   {
+    "price": 1047.8,
+    "label": "S3 \u00b7 6 touches"
+   },
+   {
+    "price": 979.35,
+    "label": "S2 \u00b7 10 touches"
+   }
+  ],
+  "msg": "",
+  "file": "275-strong-NAUKRI-1D-reset-view.jpg"
+ },
+ {
+  "n": 276,
+  "symbol": "NESTLEIND",
+  "tf": "1D",
+  "price": 1317,
+  "levels": [
+   {
+    "price": 1485.4,
+    "label": "R2 \u00b7 10 touches"
+   },
+   {
+    "price": 1368.1,
+    "label": "R1 \u00b7 12 touches"
+   },
+   {
+    "price": 1324.9,
+    "label": "R3 \u00b7 4 touches"
+   },
+   {
+    "price": 1254.4,
+    "label": "S2 \u00b7 23 touches"
+   },
+   {
+    "price": 1171,
+    "label": "S1 \u00b7 24 touches"
+   },
+   {
+    "price": 1084.7,
+    "label": "S3 \u00b7 10 touches"
+   }
+  ],
+  "msg": "",
+  "file": "276-strong-NESTLEIND-1D-reset-view.jpg"
+ },
+ {
+  "n": 277,
+  "symbol": "NIFTY",
+  "tf": "1D",
+  "price": 25607.2,
+  "levels": [
+   {
+    "price": 25992.6,
+    "label": "R1 \u00b7 29 touches"
+   },
+   {
+    "price": 24502.15,
+    "label": "S1 \u00b7 44 touches"
+   },
+   {
+    "price": 22976.85,
+    "label": "S2 \u00b7 19 touches"
+   },
+   {
+    "price": 22179.9,
+    "label": "S3 \u00b7 5 touches"
+   }
+  ],
+  "msg": "",
+  "file": "277-strong-NIFTY-1D-reset-view.jpg"
+ },
+ {
+  "n": 278,
+  "symbol": "NIFTY500",
+  "tf": "1D",
+  "price": 23949.35,
+  "levels": [
+   {
+    "price": 24241.9,
+    "label": "R1 \u00b7 12 touches"
+   },
+   {
+    "price": 23026.95,
+    "label": "S1 \u00b7 56 touches"
+   },
+   {
+    "price": 21661.6,
+    "label": "S2 \u00b7 20 touches"
+   },
+   {
+    "price": 20073.4,
+    "label": "S3 \u00b7 7 touches"
+   }
+  ],
+  "msg": "",
+  "file": "278-strong-NIFTY500-1D-reset-view.jpg"
+ },
+ {
+  "n": 279,
+  "symbol": "NIFTYAUTO",
+  "tf": "1D",
+  "price": 28199.9,
+  "levels": [
+   {
+    "price": 28602.5,
+    "label": "R1 \u00b7 9 touches"
+   },
+   {
+    "price": 27087.35,
+    "label": "S1 \u00b7 26 touches"
+   },
+   {
+    "price": 25516.6,
+    "label": "S3 \u00b7 12 touches"
+   },
+   {
+    "price": 23800.9,
+    "label": "S2 \u00b7 22 touches"
+   }
+  ],
+  "msg": "",
+  "file": "279-strong-NIFTYAUTO-1D-reset-view.jpg"
+ },
+ {
+  "n": 280,
+  "symbol": "NIFTYENERGY",
+  "tf": "1D",
+  "price": 36935,
+  "levels": [
+   {
+    "price": 40879.05,
+    "label": "R2 \u00b7 6 touches"
+   },
+   {
+    "price": 38136.85,
+    "label": "R1 \u00b7 20 touches"
+   },
+   {
+    "price": 36938.9,
+    "label": "R3 \u00b7 2 touches"
+   },
+   {
+    "price": 35708.5,
+    "label": "S1 \u00b7 48 touches"
+   },
+   {
+    "price": 33481.85,
+    "label": "S2 \u00b7 17 touches"
+   },
+   {
+    "price": 31511.7,
+    "label": "S3 \u00b7 5 touches"
+   }
+  ],
+  "msg": "",
+  "file": "280-strong-NIFTYENERGY-1D-reset-view.jpg"
+ },
+ {
+  "n": 281,
+  "symbol": "NIFTYFMCG",
+  "tf": "1D",
+  "price": 49212.45,
+  "levels": [
+   {
+    "price": 58485.05,
+    "label": "R3 \u00b7 7 touches"
+   },
+   {
+    "price": 55695.35,
+    "label": "R1 \u00b7 43 touches"
+   },
+   {
+    "price": 51201.9,
+    "label": "R2 \u00b7 20 touches"
+   },
+   {
+    "price": 48988.4,
+    "label": "S2 \u00b7 5 touches"
+   },
+   {
+    "price": 46296.05,
+    "label": "S1 \u00b7 8 touches"
+   },
+   {
+    "price": 43764.55,
+    "label": "S3 \u00b7 3 touches"
+   }
+  ],
+  "msg": "",
+  "file": "281-strong-NIFTYFMCG-1D-reset-view.jpg"
+ },
+ {
+  "n": 282,
+  "symbol": "NIFTYIT",
+  "tf": "1D",
+  "price": 32758.1,
+  "levels": [
+   {
+    "price": 39139.5,
+    "label": "R2 \u00b7 12 touches"
+   },
+   {
+    "price": 36727.35,
+    "label": "R1 \u00b7 20 touches"
+   },
+   {
+    "price": 34259.4,
+    "label": "R3 \u00b7 8 touches"
+   },
+   {
+    "price": 31290.95,
+    "label": "S1 \u00b7 15 touches"
+   },
+   {
+    "price": 30164.5,
+    "label": "S3 \u00b7 7 touches"
+   },
+   {
+    "price": 28288.05,
+    "label": "S2 \u00b7 12 touches"
+   }
+  ],
+  "msg": "",
+  "file": "282-strong-NIFTYIT-1D-reset-view.jpg"
+ },
+ {
+  "n": 283,
+  "symbol": "NIFTYMEDIA",
+  "tf": "1D",
+  "price": 1674.55,
+  "levels": [
+   {
+    "price": 1878.15,
+    "label": "R3 \u00b7 2 touches"
+   },
+   {
+    "price": 1800.75,
+    "label": "R2 \u00b7 2 touches"
+   },
+   {
+    "price": 1735.65,
+    "label": "R1 \u00b7 13 touches"
+   },
+   {
+    "price": 1616.85,
+    "label": "S2 \u00b7 20 touches"
+   },
+   {
+    "price": 1507.5,
+    "label": "S1 \u00b7 30 touches"
+   },
+   {
+    "price": 1394.65,
+    "label": "S3 \u00b7 15 touches"
+   }
+  ],
+  "msg": "",
+  "file": "283-strong-NIFTYMEDIA-1D-reset-view.jpg"
+ },
+ {
+  "n": 284,
+  "symbol": "NIFTYMETAL",
+  "tf": "1D",
+  "price": 11878,
+  "levels": [
+   {
+    "price": 13931.35,
+    "label": "R3 \u00b7 2 touches"
+   },
+   {
+    "price": 13303.1,
+    "label": "R2 \u00b7 10 touches"
+   },
+   {
+    "price": 12553.1,
+    "label": "R1 \u00b7 19 touches"
+   },
+   {
+    "price": 10184.55,
+    "label": "S2 \u00b7 10 touches"
+   },
+   {
+    "price": 9266.65,
+    "label": "S1 \u00b7 14 touches"
+   },
+   {
+    "price": 8715.15,
+    "label": "S3 \u00b7 9 touches"
+   }
+  ],
+  "msg": "",
+  "file": "284-strong-NIFTYMETAL-1D-reset-view.jpg"
+ },
+ {
+  "n": 285,
+  "symbol": "NIFTYMIDCAP100",
+  "tf": "1D",
+  "price": 61846.3,
+  "levels": [
+   {
+    "price": 63198.4,
+    "label": "R1 \u00b7 12 touches"
+   },
+   {
+    "price": 59603.4,
+    "label": "S1 \u00b7 45 touches"
+   },
+   {
+    "price": 56126.55,
+    "label": "S2 \u00b7 18 touches"
+   },
+   {
+    "price": 52248.5,
+    "label": "S3 \u00b7 10 touches"
+   }
+  ],
+  "msg": "",
+  "file": "285-strong-NIFTYMIDCAP100-1D-reset-view.jpg"
+ },
+ {
+  "n": 286,
+  "symbol": "NIFTYNXT50",
+  "tf": "1D",
+  "price": 72656.95,
+  "levels": [
+   {
+    "price": 72862.75,
+    "label": "R1 \u00b7 20 touches"
+   },
+   {
+    "price": 69057,
+    "label": "S1 \u00b7 48 touches"
+   },
+   {
+    "price": 64999.15,
+    "label": "S2 \u00b7 17 touches"
+   },
+   {
+    "price": 59896.1,
+    "label": "S3 \u00b7 9 touches"
+   }
+  ],
+  "msg": "",
+  "file": "286-strong-NIFTYNXT50-1D-reset-view.jpg"
+ },
+ {
+  "n": 287,
+  "symbol": "NIFTYPHARMA",
+  "tf": "1D",
+  "price": 28973.55,
+  "levels": [
+   {
+    "price": 26656.4,
+    "label": "S3 \u00b7 11 touches"
+   },
+   {
+    "price": 22442.05,
+    "label": "S1 \u00b7 46 touches"
+   },
+   {
+    "price": 21149.9,
+    "label": "S2 \u00b7 14 touches"
+   }
+  ],
+  "msg": "",
+  "file": "287-strong-NIFTYPHARMA-1D-reset-view.jpg"
+ },
+ {
+  "n": 288,
+  "symbol": "NIFTYPSUBANK",
+  "tf": "1D",
+  "price": 9491.8,
+  "levels": [
+   {
+    "price": 9980.5,
+    "label": "R1 \u00b7 2 touches"
+   },
+   {
+    "price": 8624.8,
+    "label": "S1 \u00b7 22 touches"
+   },
+   {
+    "price": 8034.2,
+    "label": "S2 \u00b7 15 touches"
+   },
+   {
+    "price": 6799.85,
+    "label": "S3 \u00b7 13 touches"
+   }
+  ],
+  "msg": "",
+  "file": "288-strong-NIFTYPSUBANK-1D-reset-view.jpg"
+ },
+ {
+  "n": 289,
+  "symbol": "NIFTYREALTY",
+  "tf": "1D",
+  "price": 958.95,
+  "levels": [
+   {
+    "price": 1038.7,
+    "label": "R1 \u00b7 8 touches"
+   },
+   {
+    "price": 983.05,
+    "label": "R2 \u00b7 3 touches"
+   },
+   {
+    "price": 947.3,
+    "label": "S2 \u00b7 16 touches"
+   },
+   {
+    "price": 878.2,
+    "label": "S1 \u00b7 23 touches"
+   },
+   {
+    "price": 794.65,
+    "label": "S3 \u00b7 13 touches"
+   }
+  ],
+  "msg": "",
+  "file": "289-strong-NIFTYREALTY-1D-reset-view.jpg"
+ },
+ {
+  "n": 290,
+  "symbol": "NIFTYSMLCAP100",
+  "tf": "1D",
+  "price": 19481.3,
+  "levels": [
+   {
+    "price": 19794.25,
+    "label": "R1 \u00b7 9 touches"
+   },
+   {
+    "price": 19036.3,
+    "label": "S2 \u00b7 23 touches"
+   },
+   {
+    "price": 17508.85,
+    "label": "S1 \u00b7 28 touches"
+   },
+   {
+    "price": 16519.75,
+    "label": "S3 \u00b7 10 touches"
+   }
+  ],
+  "msg": "",
+  "file": "290-strong-NIFTYSMLCAP100-1D-reset-view.jpg"
+ },
+ {
+  "n": 291,
+  "symbol": "NTPC",
+  "tf": "1D",
+  "price": 319.75,
+  "levels": [
+   {
+    "price": 395.55,
+    "label": "R3 \u00b7 7 touches"
+   },
+   {
+    "price": 360.85,
+    "label": "R2 \u00b7 19 touches"
+   },
+   {
+    "price": 335.35,
+    "label": "R1 \u00b7 46 touches"
+   },
+   {
+    "price": 315.55,
+    "label": "S1 \u00b7 17 touches"
+   },
+   {
+    "price": 296.85,
+    "label": "S2 \u00b7 5 touches"
+   }
+  ],
+  "msg": "",
+  "file": "291-strong-NTPC-1D-reset-view.jpg"
+ },
+ {
+  "n": 292,
+  "symbol": "NYKAA",
+  "tf": "1D",
+  "price": 350.65,
+  "levels": [
+   {
+    "price": 367,
+    "label": "R1 \u00b7 3 touches"
+   },
+   {
+    "price": 342.05,
+    "label": "S2 \u00b7 11 touches"
+   },
+   {
+    "price": 265.2,
+    "label": "S1 \u00b7 16 touches"
+   },
+   {
+    "price": 249.3,
+    "label": "S3 \u00b7 11 touches"
+   }
+  ],
+  "msg": "",
+  "file": "292-strong-NYKAA-1D-reset-view.jpg"
+ },
+ {
+  "n": 293,
+  "symbol": "ONGC",
+  "tf": "1D",
+  "price": 224.31,
+  "levels": [
+   {
+    "price": 258.35,
+    "label": "R2 \u00b7 19 touches"
+   },
+   {
+    "price": 242.5,
+    "label": "R1 \u00b7 40 touches"
+   },
+   {
+    "price": 225.05,
+    "label": "R3 \u00b7 18 touches"
+   }
+  ],
+  "msg": "",
+  "file": "293-strong-ONGC-1D-reset-view.jpg"
+ },
+ {
+  "n": 294,
+  "symbol": "POWERGRID",
+  "tf": "1D",
+  "price": 268.2,
+  "levels": [
+   {
+    "price": 305.35,
+    "label": "R2 \u00b7 21 touches"
+   },
+   {
+    "price": 286.95,
+    "label": "R1 \u00b7 38 touches"
+   },
+   {
+    "price": 268.5,
+    "label": "R3 \u00b7 20 touches"
+   },
+   {
+    "price": 252.05,
+    "label": "S1 \u00b7 12 touches"
+   }
+  ],
+  "msg": "",
+  "file": "294-strong-POWERGRID-1D-reset-view.jpg"
+ },
+ {
+  "n": 295,
+  "symbol": "POWERINDIA",
+  "tf": "1D",
+  "price": 31120,
+  "levels": [
+   {
+    "price": 36590,
+    "label": "R2 \u00b7 5 touches"
+   },
+   {
+    "price": 34215,
+    "label": "R3 \u00b7 4 touches"
+   },
+   {
+    "price": 32250,
+    "label": "R1 \u00b7 9 touches"
+   },
+   {
+    "price": 30550,
+    "label": "S2 \u00b7 7 touches"
+   },
+   {
+    "price": 20020,
+    "label": "S1 \u00b7 8 touches"
+   },
+   {
+    "price": 18340,
+    "label": "S3 \u00b7 7 touches"
+   }
+  ],
+  "msg": "",
+  "file": "295-strong-POWERINDIA-1D-reset-view.jpg"
+ },
+ {
+  "n": 296,
+  "symbol": "RELIANCE",
+  "tf": "1D",
+  "price": 1382.6,
+  "levels": [
+   {
+    "price": 1537.8,
+    "label": "R2 \u00b7 11 touches"
+   },
+   {
+    "price": 1430.5,
+    "label": "R1 \u00b7 20 touches"
+   },
+   {
+    "price": 1328.6,
+    "label": "S1 \u00b7 24 touches"
+   },
+   {
+    "price": 1234.3,
+    "label": "S2 \u00b7 16 touches"
+   },
+   {
+    "price": 1160.8,
+    "label": "S3 \u00b7 5 touches"
+   }
+  ],
+  "msg": "",
+  "file": "296-strong-RELIANCE-1D-reset-view.jpg"
+ },
+ {
+  "n": 297,
+  "symbol": "RHFL",
+  "tf": "1D",
+  "price": 1.41,
+  "levels": [
+   {
+    "price": 3.35,
+    "label": "R3 \u00b7 7 touches"
+   },
+   {
+    "price": 3.15,
+    "label": "R2 \u00b7 7 touches"
+   },
+   {
+    "price": 2.95,
+    "label": "R1 \u00b7 7 touches"
+   },
+   {
+    "price": 1.35,
+    "label": "S1 \u00b7 2 touches"
+   }
+  ],
+  "msg": "",
+  "file": "297-strong-RHFL-1D-reset-view.jpg"
+ },
+ {
+  "n": 298,
+  "symbol": "SAIL",
+  "tf": "1D",
+  "price": 163.95,
+  "levels": [
+   {
+    "price": 208.45,
+    "label": "R3 \u00b7 2 touches"
+   },
+   {
+    "price": 191.35,
+    "label": "R2 \u00b7 4 touches"
+   },
+   {
+    "price": 175.15,
+    "label": "R1 \u00b7 11 touches"
+   },
+   {
+    "price": 161.35,
+    "label": "S2 \u00b7 14 touches"
+   },
+   {
+    "price": 140,
+    "label": "S1 \u00b7 14 touches"
+   },
+   {
+    "price": 127.75,
+    "label": "S3 \u00b7 13 touches"
+   }
+  ],
+  "msg": "",
+  "file": "298-strong-SAIL-1D-reset-view.jpg"
+ },
+ {
+  "n": 299,
+  "symbol": "SBILIFE",
+  "tf": "1D",
+  "price": 1856,
+  "levels": [
+   {
+    "price": 2132,
+    "label": "R3 \u00b7 4 touches"
+   },
+   {
+    "price": 2017.9,
+    "label": "R2 \u00b7 10 touches"
+   },
+   {
+    "price": 1912,
+    "label": "R1 \u00b7 18 touches"
+   },
+   {
+    "price": 1781,
+    "label": "S1 \u00b7 29 touches"
+   },
+   {
+    "price": 1652.9,
+    "label": "S2 \u00b7 8 touches"
+   },
+   {
+    "price": 1402.9,
+    "label": "S3 \u00b7 8 touches"
+   }
+  ],
+  "msg": "",
+  "file": "299-strong-SBILIFE-1D-reset-view.jpg"
+ },
+ {
+  "n": 300,
+  "symbol": "SBIN",
+  "tf": "1D",
+  "price": 1123.9,
+  "levels": [
+   {
+    "price": 1234.7,
+    "label": "R2 \u00b7 2 touches"
+   },
+   {
+    "price": 1124.5,
+    "label": "R1 \u00b7 3 touches"
+   },
+   {
+    "price": 1055.4,
+    "label": "S3 \u00b7 12 touches"
+   },
+   {
+    "price": 994,
+    "label": "S2 \u00b7 16 touches"
+   },
+   {
+    "price": 802.85,
+    "label": "S1 \u00b7 19 touches"
+   }
+  ],
+  "msg": "",
+  "file": "300-strong-SBIN-1D-reset-view.jpg"
+ },
+ {
+  "n": 301,
+  "symbol": "SBINIFTY50",
+  "tf": "1D",
+  "price": 275.86,
+  "levels": [
+   {
+    "price": 279.35,
+    "label": "R1 \u00b7 21 touches"
+   },
+   {
+    "price": 265.5,
+    "label": "S1 \u00b7 50 touches"
+   },
+   {
+    "price": 249.5,
+    "label": "S2 \u00b7 28 touches"
+   },
+   {
+    "price": 239.3,
+    "label": "S3 \u00b7 11 touches"
+   }
+  ],
+  "msg": "",
+  "file": "301-strong-SBINIFTY50-1D-reset-view.jpg"
+ },
+ {
+  "n": 302,
+  "symbol": "SENSEX",
+  "tf": "1D",
+  "price": 83339.26,
+  "levels": [
+   {
+    "price": 83957.15,
+    "label": "R1 \u00b7 37 touches"
+   },
+   {
+    "price": 79899.4,
+    "label": "S3 \u00b7 8 touches"
+   },
+   {
+    "price": 77492.35,
+    "label": "S1 \u00b7 35 touches"
+   },
+   {
+    "price": 73067.8,
+    "label": "S2 \u00b7 16 touches"
+   }
+  ],
+  "msg": "",
+  "file": "302-strong-SENSEX-1D-reset-view.jpg"
+ },
+ {
+  "n": 303,
+  "symbol": "SHRIRAMFIN",
+  "tf": "1D",
+  "price": 923.5,
+  "levels": [
+   {
+    "price": 1079,
+    "label": "R3 \u00b7 7 touches"
+   },
+   {
+    "price": 1018,
+    "label": "R1 \u00b7 16 touches"
+   },
+   {
+    "price": 949.1,
+    "label": "R2 \u00b7 10 touches"
+   },
+   {
+    "price": 879.1,
+    "label": "S3 \u00b7 7 touches"
+   },
+   {
+    "price": 650.8,
+    "label": "S1 \u00b7 14 touches"
+   },
+   {
+    "price": 603.15,
+    "label": "S2 \u00b7 11 touches"
+   }
+  ],
+  "msg": "",
+  "file": "303-strong-SHRIRAMFIN-1D-reset-view.jpg"
+ },
+ {
+  "n": 304,
+  "symbol": "SILVER",
+  "tf": "1D",
+  "price": 151800,
+  "levels": [
+   {
+    "price": 261410,
+    "label": "R3 \u00b7 5 touches"
+   },
+   {
+    "price": 238271,
+    "label": "R1 \u00b7 8 touches"
+   },
+   {
+    "price": 223500,
+    "label": "R2 \u00b7 6 touches"
+   }
+  ],
+  "msg": "",
+  "file": "304-strong-SILVER-1D-reset-view.jpg"
+ },
+ {
+  "n": 305,
+  "symbol": "SILVERBEES",
+  "tf": "1D",
+  "price": 147.49,
+  "levels": [
+   {
+    "price": 243.5,
+    "label": "R3 \u00b7 8 touches"
+   },
+   {
+    "price": 220,
+    "label": "R1 \u00b7 13 touches"
+   },
+   {
+    "price": 208.1,
+    "label": "R2 \u00b7 9 touches"
+   },
+   {
+    "price": 104.45,
+    "label": "S2 \u00b7 7 touches"
+   },
+   {
+    "price": 92.75,
+    "label": "S1 \u00b7 16 touches"
+   },
+   {
+    "price": 86.65,
+    "label": "S3 \u00b7 6 touches"
+   }
+  ],
+  "msg": "",
+  "file": "305-strong-SILVERBEES-1D-reset-view.jpg"
+ },
+ {
+  "n": 306,
+  "symbol": "SUNPHARMA",
+  "tf": "1D",
+  "price": 1899.9,
+  "levels": [
+   {
+    "price": 1943.9,
+    "label": "R1 \u00b7 12 touches"
+   },
+   {
+    "price": 1819,
+    "label": "S2 \u00b7 27 touches"
+   },
+   {
+    "price": 1707,
+    "label": "S1 \u00b7 35 touches"
+   },
+   {
+    "price": 1600,
+    "label": "S3 \u00b7 16 touches"
+   }
+  ],
+  "msg": "",
+  "file": "306-strong-SUNPHARMA-1D-reset-view.jpg"
+ },
+ {
+  "n": 307,
+  "symbol": "TATACAP",
+  "tf": "1D",
+  "price": 340.1,
+  "levels": [
+   {
+    "price": 390.2,
+    "label": "R3 \u00b7 2 touches"
+   },
+   {
+    "price": 367.3,
+    "label": "R1 \u00b7 12 touches"
+   },
+   {
+    "price": 346,
+    "label": "R2 \u00b7 7 touches"
+   },
+   {
+    "price": 327.8,
+    "label": "S1 \u00b7 21 touches"
+   },
+   {
+    "price": 313.55,
+    "label": "S3 \u00b7 2 touches"
+   },
+   {
+    "price": 303.4,
+    "label": "S2 \u00b7 7 touches"
+   }
+  ],
+  "msg": "",
+  "file": "307-strong-TATACAP-1D-reset-view.jpg"
+ },
+ {
+  "n": 308,
+  "symbol": "TATACONSUM",
+  "tf": "1D",
+  "price": 1155,
+  "levels": [
+   {
+    "price": 1211,
+    "label": "R2 \u00b7 2 touches"
+   },
+   {
+    "price": 1170.5,
+    "label": "R1 \u00b7 25 touches"
+   },
+   {
+    "price": 1104.2,
+    "label": "S1 \u00b7 38 touches"
+   },
+   {
+    "price": 1037.7,
+    "label": "S2 \u00b7 16 touches"
+   },
+   {
+    "price": 952.5,
+    "label": "S3 \u00b7 8 touches"
+   }
+  ],
+  "msg": "",
+  "file": "308-strong-TATACONSUM-1D-reset-view.jpg"
+ },
+ {
+  "n": 309,
+  "symbol": "TATAPOWER",
+  "tf": "1D",
+  "price": 320.05,
+  "levels": [
+   {
+    "price": 407.6,
+    "label": "R2 \u00b7 23 touches"
+   },
+   {
+    "price": 383.5,
+    "label": "R1 \u00b7 41 touches"
+   },
+   {
+    "price": 360.2,
+    "label": "R3 \u00b7 17 touches"
+   }
+  ],
+  "msg": "",
+  "file": "309-strong-TATAPOWER-1D-reset-view.jpg"
+ },
+ {
+  "n": 310,
+  "symbol": "TATASTEEL",
+  "tf": "1D",
+  "price": 163.94,
+  "levels": [
+   {
+    "price": 193.65,
+    "label": "R3 \u00b7 12 touches"
+   },
+   {
+    "price": 182.55,
+    "label": "R1 \u00b7 20 touches"
+   },
+   {
+    "price": 170.25,
+    "label": "R2 \u00b7 18 touches"
+   },
+   {
+    "price": 157,
+    "label": "S1 \u00b7 11 touches"
+   },
+   {
+    "price": 138,
+    "label": "S2 \u00b7 9 touches"
+   },
+   {
+    "price": 125.3,
+    "label": "S3 \u00b7 5 touches"
+   }
+  ],
+  "msg": "",
+  "file": "310-strong-TATASTEEL-1D-reset-view.jpg"
+ },
+ {
+  "n": 311,
+  "symbol": "TCS",
+  "tf": "1D",
+  "price": 2572.5,
+  "levels": [
+   {
+    "price": 3451.3,
+    "label": "R2 \u00b7 13 touches"
+   },
+   {
+    "price": 3082,
+    "label": "R1 \u00b7 16 touches"
+   },
+   {
+    "price": 2625,
+    "label": "R3 \u00b7 8 touches"
+   },
+   {
+    "price": 2435.4,
+    "label": "S1 \u00b7 13 touches"
+   },
+   {
+    "price": 2283.4,
+    "label": "S2 \u00b7 9 touches"
+   },
+   {
+    "price": 2032.4,
+    "label": "S3 \u00b7 5 touches"
+   }
+  ],
+  "msg": "",
+  "file": "311-strong-TCS-1D-reset-view.jpg"
+ },
+ {
+  "n": 312,
+  "symbol": "TECHM",
+  "tf": "1D",
+  "price": 1813.9,
+  "levels": [
+   {
+    "price": 1860,
+    "label": "R1 \u00b7 5 touches"
+   },
+   {
+    "price": 1638,
+    "label": "S2 \u00b7 21 touches"
+   },
+   {
+    "price": 1523.1,
+    "label": "S1 \u00b7 25 touches"
+   },
+   {
+    "price": 1433.05,
+    "label": "S3 \u00b7 16 touches"
+   }
+  ],
+  "msg": "",
+  "file": "312-strong-TECHM-1D-reset-view.jpg"
+ },
+ {
+  "n": 313,
+  "symbol": "TITAN",
+  "tf": "1D",
+  "price": 4675.3,
+  "levels": [
+   {
+    "price": 5056.6,
+    "label": "R1 \u00b7 6 touches"
+   },
+   {
+    "price": 4679.8,
+    "label": "R2 \u00b7 5 touches"
+   },
+   {
+    "price": 3900,
+    "label": "S3 \u00b7 14 touches"
+   },
+   {
+    "price": 3580,
+    "label": "S1 \u00b7 16 touches"
+   },
+   {
+    "price": 3303.1,
+    "label": "S2 \u00b7 14 touches"
+   }
+  ],
+  "msg": "",
+  "file": "313-strong-TITAN-1D-reset-view.jpg"
+ },
+ {
+  "n": 314,
+  "symbol": "TMCV",
+  "tf": "1D",
+  "price": 424.95,
+  "levels": [
+   {
+    "price": 500,
+    "label": "R2 \u00b7 6 touches"
+   },
+   {
+    "price": 464.4,
+    "label": "R3 \u00b7 6 touches"
+   },
+   {
+    "price": 437,
+    "label": "R1 \u00b7 16 touches"
+   },
+   {
+    "price": 422.8,
+    "label": "S3 \u00b7 2 touches"
+   },
+   {
+    "price": 403.9,
+    "label": "S1 \u00b7 10 touches"
+   },
+   {
+    "price": 375.8,
+    "label": "S2 \u00b7 6 touches"
+   }
+  ],
+  "msg": "",
+  "file": "314-strong-TMCV-1D-reset-view.jpg"
+ },
+ {
+  "n": 315,
+  "symbol": "TMPV",
+  "tf": "1D",
+  "price": 258,
+  "levels": [
+   {
+    "price": 723.05,
+    "label": "R2 \u00b7 13 touches"
+   },
+   {
+    "price": 366.95,
+    "label": "R1 \u00b7 15 touches"
+   },
+   {
+    "price": 343,
+    "label": "R3 \u00b7 11 touches"
+   }
+  ],
+  "msg": "",
+  "file": "315-strong-TMPV-1D-reset-view.jpg"
+ },
+ {
+  "n": 316,
+  "symbol": "TRENT",
+  "tf": "1D",
+  "price": 3273,
+  "levels": [
+   {
+    "price": 3782.9,
+    "label": "R3 \u00b7 5 touches"
+   },
+   {
+    "price": 3566.8,
+    "label": "R1 \u00b7 14 touches"
+   },
+   {
+    "price": 3305.2,
+    "label": "R2 \u00b7 10 touches"
+   },
+   {
+    "price": 3065.9,
+    "label": "S3 \u00b7 8 touches"
+   },
+   {
+    "price": 2908.1,
+    "label": "S1 \u00b7 13 touches"
+   },
+   {
+    "price": 2620.2,
+    "label": "S2 \u00b7 10 touches"
+   }
+  ],
+  "msg": "",
+  "file": "316-strong-TRENT-1D-reset-view.jpg"
+ },
+ {
+  "n": 317,
+  "symbol": "ULTRACEMCO",
+  "tf": "1D",
+  "price": 12578,
+  "levels": [
+   {
+    "price": 12825,
+    "label": "R1 \u00b7 16 touches"
+   },
+   {
+    "price": 11991,
+    "label": "S1 \u00b7 42 touches"
+   },
+   {
+    "price": 11235,
+    "label": "S2 \u00b7 25 touches"
+   },
+   {
+    "price": 10551,
+    "label": "S3 \u00b7 10 touches"
+   }
+  ],
+  "msg": "",
+  "file": "317-strong-ULTRACEMCO-1D-reset-view.jpg"
+ },
+ {
+  "n": 318,
+  "symbol": "VIKRAMSOLR",
+  "tf": "1D",
+  "price": 138.75,
+  "levels": [
+   {
+    "price": 228.1,
+    "label": "R1 \u00b7 8 touches"
+   },
+   {
+    "price": 192.3,
+    "label": "R2 \u00b7 8 touches"
+   },
+   {
+    "price": 165,
+    "label": "R3 \u00b7 6 touches"
+   },
+   {
+    "price": 132.15,
+    "label": "S2 \u00b7 2 touches"
+   },
+   {
+    "price": 124.5,
+    "label": "S1 \u00b7 2 touches"
+   }
+  ],
+  "msg": "",
+  "file": "318-strong-VIKRAMSOLR-1D-reset-view.jpg"
+ },
+ {
+  "n": 319,
+  "symbol": "WAAREEENER",
+  "tf": "1D",
+  "price": 2377,
+  "levels": [
+   {
+    "price": 3157.8,
+    "label": "R1 \u00b7 18 touches"
+   },
+   {
+    "price": 2905,
+    "label": "R2 \u00b7 16 touches"
+   },
+   {
+    "price": 2576.3,
+    "label": "R3 \u00b7 15 touches"
+   },
+   {
+    "price": 2371.5,
+    "label": "S1 \u00b7 5 touches"
+   },
+   {
+    "price": 2281.8,
+    "label": "S3 \u00b7 2 touches"
+   },
+   {
+    "price": 2086.75,
+    "label": "S2 \u00b7 4 touches"
+   }
+  ],
+  "msg": "",
+  "file": "319-strong-WAAREEENER-1D-reset-view.jpg"
+ },
+ {
+  "n": 320,
+  "symbol": "YESBANK",
+  "tf": "1D",
+  "price": 17.8,
+  "levels": [
+   {
+    "price": 23.75,
+    "label": "R3 \u00b7 14 touches"
+   },
+   {
+    "price": 22.2,
+    "label": "R1 \u00b7 25 touches"
+   },
+   {
+    "price": 20.8,
+    "label": "R2 \u00b7 20 touches"
+   },
+   {
+    "price": 17.55,
+    "label": "S1 \u00b7 9 touches"
+   },
+   {
+    "price": 16.15,
+    "label": "S2 \u00b7 4 touches"
+   }
+  ],
+  "msg": "",
+  "file": "320-strong-YESBANK-1D-reset-view.jpg"
+ }
+]
