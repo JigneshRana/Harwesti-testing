@@ -2,7 +2,7 @@
 
 ## 01 — Levels · 360ONE · 1h · reset view (Alt+R)
 
-![Levels 360ONE 1h](01-levels-360ONE-1h-reset-view.jpg)
+> **Updated:** the levels were improved after this first test (the most recent peak / valley near the price now always gets its own line). New screenshot: [levels-1h/001-levels-360ONE-1h-reset-view.jpg](levels-1h/001-levels-360ONE-1h-reset-view.jpg) — it now also shows **1,234.40** as resistance. The list below is from the first test.
 
 - Steps: opened 360ONE on 1h → clean chart → **Alt+R** → **Levels**.
 - Price at the time: **1230.00**, the top of the window (the price is at its high).
@@ -18,6 +18,6 @@
 
 **Verdict:** _to be filled by the reviewer_ (✅ OK / ⚠️ Check / ❌ Wrong)
 
-## 02 — Levels · all 320 stocks · 1h · reset view
+## 02 — Levels · all 320 stocks · 1h · reset view (re-tested after the fix)
 
-Same steps for every stock. Review page with every screenshot and level list: [levels-1h/REVIEW.md](levels-1h/REVIEW.md).
+Same steps for every stock, after the levels fix (reported on 3MINDIA 1h: the 27 Nov 09:15 peak at 28,350 had no line). All earlier pictures were replaced. The review page marks the **167 stocks that changed** and their new lines: [levels-1h/REVIEW.md](levels-1h/REVIEW.md).
