@@ -17,3 +17,7 @@
 3. Is any clear turning point missing a line?
 
 **Verdict:** _to be filled by the reviewer_ (✅ OK / ⚠️ Check / ❌ Wrong)
+
+## 02 — Levels · all 320 stocks · 1h · reset view
+
+Same steps for every stock. Review page with every screenshot and level list: [levels-1h/REVIEW.md](levels-1h/REVIEW.md).
