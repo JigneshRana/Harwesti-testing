@@ -1,0 +1,6328 @@
+[
+ {
+  "n": 1,
+  "symbol": "360ONE",
+  "tf": "1h",
+  "price": 1223,
+  "lines": [
+   1250,
+   1214.95,
+   1187.65,
+   1157.7,
+   1109.25,
+   1057,
+   1031,
+   981.9,
+   965.7
+  ],
+  "last": 1796138100,
+  "above": 1,
+  "below": 8,
+  "file": "001-levels-360ONE-1h-reset-view.jpg"
+ },
+ {
+  "n": 2,
+  "symbol": "3MINDIA",
+  "tf": "1h",
+  "price": 28200,
+  "lines": [
+   31155,
+   29665,
+   28790,
+   28505,
+   27765,
+   26410
+  ],
+  "last": 1796138100,
+  "above": 4,
+  "below": 2,
+  "file": "002-levels-3MINDIA-1h-reset-view.jpg"
+ },
+ {
+  "n": 3,
+  "symbol": "AADHARHFC",
+  "tf": "1h",
+  "price": 430.4,
+  "lines": [
+   462.85,
+   454.2,
+   447.4,
+   441.95,
+   432.5,
+   428,
+   420,
+   409
+  ],
+  "last": 1796138100,
+  "above": 5,
+  "below": 3,
+  "file": "003-levels-AADHARHFC-1h-reset-view.jpg"
+ },
+ {
+  "n": 4,
+  "symbol": "AARTIIND",
+  "tf": "1h",
+  "price": 444.4,
+  "lines": [
+   508.35,
+   485.1,
+   464.5,
+   459,
+   449.4,
+   434.05,
+   425.05,
+   419
+  ],
+  "last": 1796138100,
+  "above": 5,
+  "below": 3,
+  "file": "004-levels-AARTIIND-1h-reset-view.jpg"
+ },
+ {
+  "n": 5,
+  "symbol": "AAVAS",
+  "tf": "1h",
+  "price": 1102.9,
+  "lines": [
+   1228.5,
+   1159.4,
+   1148.7,
+   1132,
+   1117.3,
+   1085,
+   1063.2,
+   1055.3
+  ],
+  "last": 1796138100,
+  "above": 5,
+  "below": 3,
+  "file": "005-levels-AAVAS-1h-reset-view.jpg"
+ },
+ {
+  "n": 6,
+  "symbol": "ABB",
+  "tf": "1h",
+  "price": 7340,
+  "lines": [
+   7388,
+   7200,
+   6790,
+   6664.5,
+   6575,
+   6428,
+   6064
+  ],
+  "last": 1796138100,
+  "above": 1,
+  "below": 6,
+  "file": "006-levels-ABB-1h-reset-view.jpg"
+ },
+ {
+  "n": 7,
+  "symbol": "ABBOTINDIA",
+  "tf": "1h",
+  "price": 27555,
+  "lines": [
+   27770,
+   27375,
+   27010,
+   26255,
+   25990,
+   25475,
+   24650
+  ],
+  "last": 1796138100,
+  "above": 1,
+  "below": 6,
+  "file": "007-levels-ABBOTINDIA-1h-reset-view.jpg"
+ },
+ {
+  "n": 8,
+  "symbol": "ABCAPITAL",
+  "tf": "1h",
+  "price": 421,
+  "lines": [
+   427,
+   414.65,
+   407.3,
+   377.9,
+   360,
+   334.45
+  ],
+  "last": 1796138100,
+  "above": 1,
+  "below": 5,
+  "file": "008-levels-ABCAPITAL-1h-reset-view.jpg"
+ },
+ {
+  "n": 9,
+  "symbol": "ABFRL",
+  "tf": "1h",
+  "price": 39.76,
+  "lines": [
+   45.7,
+   42.45,
+   41.85,
+   41.35,
+   40.1,
+   39.1,
+   37.65,
+   35.8
+  ],
+  "last": 1796138100,
+  "above": 5,
+  "below": 3,
+  "file": "009-levels-ABFRL-1h-reset-view.jpg"
+ },
+ {
+  "n": 10,
+  "symbol": "ABLBL",
+  "tf": "1h",
+  "price": 79.16,
+  "lines": [
+   82,
+   81.3,
+   80.55,
+   78.2,
+   75,
+   74.05,
+   71.45,
+   70.35,
+   69.2
+  ],
+  "last": 1796138100,
+  "above": 3,
+  "below": 6,
+  "file": "010-levels-ABLBL-1h-reset-view.jpg"
+ },
+ {
+  "n": 11,
+  "symbol": "ABREL",
+  "tf": "1h",
+  "price": 1285,
+  "lines": [
+   1331.1,
+   1194.6,
+   1058.1,
+   995
+  ],
+  "last": 1796138100,
+  "above": 1,
+  "below": 3,
+  "file": "011-levels-ABREL-1h-reset-view.jpg"
+ },
+ {
+  "n": 12,
+  "symbol": "ABSLAMC",
+  "tf": "1h",
+  "price": 925,
+  "lines": [
+   1022.15,
+   998.3,
+   963.95,
+   915,
+   895,
+   868.1,
+   854.4,
+   800.5
+  ],
+  "last": 1796138100,
+  "above": 3,
+  "below": 5,
+  "file": "012-levels-ABSLAMC-1h-reset-view.jpg"
+ },
+ {
+  "n": 13,
+  "symbol": "ACC",
+  "tf": "1h",
+  "price": 1235.5,
+  "lines": [
+   1283.9,
+   1261.7,
+   1251.7,
+   1224.4,
+   1212,
+   1198,
+   1127,
+   1115
+  ],
+  "last": 1796138100,
+  "above": 3,
+  "below": 5,
+  "file": "013-levels-ACC-1h-reset-view.jpg"
+ },
+ {
+  "n": 14,
+  "symbol": "ACE",
+  "tf": "1h",
+  "price": 1358,
+  "lines": [
+   1319,
+   1288,
+   1180,
+   1161.75,
+   982.15
+  ],
+  "last": 1796138100,
+  "above": 0,
+  "below": 5,
+  "file": "014-levels-ACE-1h-reset-view.jpg"
+ },
+ {
+  "n": 15,
+  "symbol": "ACMESOLAR",
+  "tf": "1h",
+  "price": 433.35,
+  "lines": [
+   436.5,
+   423.05,
+   415.6,
+   406,
+   398.65,
+   387.3,
+   366.3
+  ],
+  "last": 1796138100,
+  "above": 1,
+  "below": 6,
+  "file": "015-levels-ACMESOLAR-1h-reset-view.jpg"
+ },
+ {
+  "n": 16,
+  "symbol": "ADANIENSOL",
+  "tf": "1h",
+  "price": 1340.5,
+  "lines": [
+   1524.5,
+   1460.6,
+   1406.2,
+   1388.8,
+   1348.8,
+   1330.6,
+   1280.4,
+   1213.6,
+   1200
+  ],
+  "last": 1796138100,
+  "above": 5,
+  "below": 4,
+  "file": "016-levels-ADANIENSOL-1h-reset-view.jpg"
+ },
+ {
+  "n": 17,
+  "symbol": "ADANIENT",
+  "tf": "1h",
+  "price": 2618,
+  "lines": [
+   2777,
+   2757.2,
+   2733.1,
+   2684,
+   2628.6,
+   2610,
+   2579.3,
+   2557,
+   2473.1,
+   2430.7
+  ],
+  "last": 1796138100,
+  "above": 5,
+  "below": 5,
+  "file": "017-levels-ADANIENT-1h-reset-view.jpg"
+ },
+ {
+  "n": 18,
+  "symbol": "ADANIGREEN",
+  "tf": "1h",
+  "price": 1215,
+  "lines": [
+   1479,
+   1438,
+   1379.4,
+   1344.6,
+   1324.9,
+   1227.5,
+   1200.1,
+   1171
+  ],
+  "last": 1796138100,
+  "above": 6,
+  "below": 2,
+  "file": "018-levels-ADANIGREEN-1h-reset-view.jpg"
+ },
+ {
+  "n": 19,
+  "symbol": "ADANIPORTS",
+  "tf": "1h",
+  "price": 1867.6,
+  "lines": [
+   1979,
+   1948.9,
+   1925.5,
+   1875,
+   1845.6,
+   1744.8,
+   1687.9
+  ],
+  "last": 1796138100,
+  "above": 4,
+  "below": 3,
+  "file": "019-levels-ADANIPORTS-1h-reset-view.jpg"
+ },
+ {
+  "n": 20,
+  "symbol": "ADANIPOWER",
+  "tf": "1h",
+  "price": 200.55,
+  "lines": [
+   216.15,
+   208.9,
+   204.45,
+   201.2,
+   198.7,
+   187.5,
+   183.25,
+   175.7
+  ],
+  "last": 1796138100,
+  "above": 4,
+  "below": 4,
+  "file": "020-levels-ADANIPOWER-1h-reset-view.jpg"
+ },
+ {
+  "n": 21,
+  "symbol": "AEGISLOG",
+  "tf": "1h",
+  "price": 1284.2,
+  "lines": [
+   1508.9,
+   1362.3,
+   1326.9,
+   1306.7,
+   1244.5,
+   1207.9,
+   1166.4,
+   1126.1,
+   1080.2
+  ],
+  "last": 1796138100,
+  "above": 4,
+  "below": 5,
+  "file": "021-levels-AEGISLOG-1h-reset-view.jpg"
+ },
+ {
+  "n": 22,
+  "symbol": "AEGISVOPAK",
+  "tf": "1h",
+  "price": 300.4,
+  "lines": [
+   302.2,
+   286.55,
+   274.05,
+   271.2,
+   253.05,
+   245,
+   218.35
+  ],
+  "last": 1796138100,
+  "above": 1,
+  "below": 6,
+  "file": "022-levels-AEGISVOPAK-1h-reset-view.jpg"
+ },
+ {
+  "n": 23,
+  "symbol": "AFCONS",
+  "tf": "1h",
+  "price": 240.84,
+  "lines": [
+   259.15,
+   248,
+   239.5,
+   213.1,
+   204.15
+  ],
+  "last": 1796138100,
+  "above": 2,
+  "below": 3,
+  "file": "023-levels-AFCONS-1h-reset-view.jpg"
+ },
+ {
+  "n": 24,
+  "symbol": "AFFLE",
+  "tf": "1h",
+  "price": 1630.4,
+  "lines": [
+   1716.7,
+   1675,
+   1655,
+   1636,
+   1607,
+   1555,
+   1283
+  ],
+  "last": 1796138100,
+  "above": 4,
+  "below": 3,
+  "file": "024-levels-AFFLE-1h-reset-view.jpg"
+ },
+ {
+  "n": 25,
+  "symbol": "AGARWALEYE",
+  "tf": "1h",
+  "price": 555.5,
+  "lines": [
+   618.3,
+   566.3,
+   532,
+   492.5,
+   459.5,
+   452
+  ],
+  "last": 1796138100,
+  "above": 2,
+  "below": 4,
+  "file": "025-levels-AGARWALEYE-1h-reset-view.jpg"
+ },
+ {
+  "n": 26,
+  "symbol": "AIAENG",
+  "tf": "1h",
+  "price": 3257,
+  "lines": [
+   3801.6,
+   3725,
+   3643.3,
+   3421.8,
+   3355.7,
+   3210,
+   3082.7
+  ],
+  "last": 1796138100,
+  "above": 5,
+  "below": 2,
+  "file": "026-levels-AIAENG-1h-reset-view.jpg"
+ },
+ {
+  "n": 27,
+  "symbol": "AIIL",
+  "tf": "1h",
+  "price": 562.95,
+  "lines": [
+   604,
+   595.95,
+   575,
+   568.55,
+   560.05,
+   553.6,
+   544.4,
+   536.85,
+   498.9,
+   476
+  ],
+  "last": 1796138100,
+  "above": 4,
+  "below": 6,
+  "file": "027-levels-AIIL-1h-reset-view.jpg"
+ },
+ {
+  "n": 28,
+  "symbol": "AJANTPHARM",
+  "tf": "1h",
+  "price": 3345,
+  "lines": [
+   3619.9,
+   3516.4,
+   3477.8,
+   3428.8,
+   3326.1,
+   3269.9,
+   3227.6
+  ],
+  "last": 1796138100,
+  "above": 4,
+  "below": 3,
+  "file": "028-levels-AJANTPHARM-1h-reset-view.jpg"
+ },
+ {
+  "n": 29,
+  "symbol": "AKUMS",
+  "tf": "1h",
+  "price": 775,
+  "lines": [
+   806.45,
+   789.7,
+   771.6,
+   745.35,
+   735.3,
+   720,
+   693.6,
+   658
+  ],
+  "last": 1796138100,
+  "above": 2,
+  "below": 6,
+  "file": "029-levels-AKUMS-1h-reset-view.jpg"
+ },
+ {
+  "n": 30,
+  "symbol": "ALKEM",
+  "tf": "1h",
+  "price": 5180,
+  "lines": [
+   5448,
+   5302.5,
+   5259,
+   5196,
+   5164,
+   5052.5,
+   5003.5,
+   4877,
+   4811
+  ],
+  "last": 1796138100,
+  "above": 4,
+  "below": 5,
+  "file": "030-levels-ALKEM-1h-reset-view.jpg"
+ },
+ {
+  "n": 31,
+  "symbol": "ALKYLAMINE",
+  "tf": "1h",
+  "price": 1555.1,
+  "lines": [
+   1904,
+   1860,
+   1683.6,
+   1632.7,
+   1602.4,
+   1546,
+   1512.3,
+   1439.4
+  ],
+  "last": 1796138100,
+  "above": 5,
+  "below": 3,
+  "file": "031-levels-ALKYLAMINE-1h-reset-view.jpg"
+ },
+ {
+  "n": 32,
+  "symbol": "ALOKINDS",
+  "tf": "1h",
+  "price": 7.96,
+  "lines": [
+   9.3,
+   8.65,
+   8.3,
+   8.2,
+   7.8,
+   7.65
+  ],
+  "last": 1796138100,
+  "above": 4,
+  "below": 2,
+  "file": "032-levels-ALOKINDS-1h-reset-view.jpg"
+ },
+ {
+  "n": 33,
+  "symbol": "AMBER",
+  "tf": "1h",
+  "price": 6806.5,
+  "lines": [
+   6980,
+   6887,
+   6712.5,
+   6596,
+   6450.5,
+   6380,
+   6321,
+   6155,
+   5976.5,
+   5855.5
+  ],
+  "last": 1796138100,
+  "above": 2,
+  "below": 8,
+  "file": "033-levels-AMBER-1h-reset-view.jpg"
+ },
+ {
+  "n": 34,
+  "symbol": "AMBUJACEM",
+  "tf": "1h",
+  "price": 386.6,
+  "lines": [
+   405,
+   393.65,
+   384,
+   356.2,
+   352.4,
+   349,
+   341.2
+  ],
+  "last": 1796138100,
+  "above": 2,
+  "below": 5,
+  "file": "034-levels-AMBUJACEM-1h-reset-view.jpg"
+ },
+ {
+  "n": 35,
+  "symbol": "ANANDRATHI",
+  "tf": "1h",
+  "price": 2442,
+  "lines": [
+   2478.4,
+   2428.7,
+   2407.9,
+   2349.4,
+   2015.9
+  ],
+  "last": 1796138100,
+  "above": 1,
+  "below": 4,
+  "file": "035-levels-ANANDRATHI-1h-reset-view.jpg"
+ },
+ {
+  "n": 36,
+  "symbol": "ANANTRAJ",
+  "tf": "1h",
+  "price": 457.25,
+  "lines": [
+   590.65,
+   487,
+   479.8,
+   470.1,
+   459,
+   451.05,
+   445.15,
+   439.05
+  ],
+  "last": 1796138100,
+  "above": 5,
+  "below": 3,
+  "file": "036-levels-ANANTRAJ-1h-reset-view.jpg"
+ },
+ {
+  "n": 37,
+  "symbol": "ANGELONE",
+  "tf": "1h",
+  "price": 385.05,
+  "lines": [
+   394,
+   380,
+   376,
+   359.75,
+   347.1,
+   336,
+   328.5,
+   288.1,
+   273.8
+  ],
+  "last": 1796138100,
+  "above": 1,
+  "below": 8,
+  "file": "037-levels-ANGELONE-1h-reset-view.jpg"
+ },
+ {
+  "n": 38,
+  "symbol": "APARINDS",
+  "tf": "1h",
+  "price": 14570,
+  "lines": [
+   18288,
+   16199,
+   15447,
+   14777,
+   14192,
+   13935,
+   13780
+  ],
+  "last": 1796138100,
+  "above": 4,
+  "below": 3,
+  "file": "038-levels-APARINDS-1h-reset-view.jpg"
+ },
+ {
+  "n": 39,
+  "symbol": "APLAPOLLO",
+  "tf": "1h",
+  "price": 1587.4,
+  "lines": [
+   2312.3,
+   2224.4,
+   2188.7,
+   2131,
+   1607,
+   1492,
+   1342.2
+  ],
+  "last": 1796138100,
+  "above": 5,
+  "below": 2,
+  "file": "039-levels-APLAPOLLO-1h-reset-view.jpg"
+ },
+ {
+  "n": 40,
+  "symbol": "APLLTD",
+  "tf": "1h",
+  "price": 1025.5,
+  "lines": [
+   1075,
+   1048,
+   1007.05,
+   888.55,
+   830.95,
+   748.25
+  ],
+  "last": 1796138100,
+  "above": 2,
+  "below": 4,
+  "file": "040-levels-APLLTD-1h-reset-view.jpg"
+ },
+ {
+  "n": 41,
+  "symbol": "APOLLOHOSP",
+  "tf": "1h",
+  "price": 9110,
+  "lines": [
+   9410,
+   9199,
+   9041,
+   8675,
+   8252,
+   7714.5,
+   7465
+  ],
+  "last": 1796138100,
+  "above": 2,
+  "below": 5,
+  "file": "041-levels-APOLLOHOSP-1h-reset-view.jpg"
+ },
+ {
+  "n": 42,
+  "symbol": "APOLLOTYRE",
+  "tf": "1h",
+  "price": 428.4,
+  "lines": [
+   439,
+   431.95,
+   423.95,
+   418.85,
+   412.3,
+   409,
+   400.1,
+   389.1,
+   378.2
+  ],
+  "last": 1796138100,
+  "above": 2,
+  "below": 7,
+  "file": "042-levels-APOLLOTYRE-1h-reset-view.jpg"
+ },
+ {
+  "n": 43,
+  "symbol": "APTUS",
+  "tf": "1h",
+  "price": 184,
+  "lines": [
+   226,
+   197.55,
+   188.3,
+   182,
+   173.1
+  ],
+  "last": 1796138100,
+  "above": 3,
+  "below": 2,
+  "file": "043-levels-APTUS-1h-reset-view.jpg"
+ },
+ {
+  "n": 44,
+  "symbol": "ARE&M",
+  "tf": "1h",
+  "price": 739,
+  "lines": [
+   773.95,
+   758,
+   749.7,
+   728.55,
+   722.1,
+   698.15,
+   683
+  ],
+  "last": 1796138100,
+  "above": 3,
+  "below": 4,
+  "file": "044-levels-AREandM-1h-reset-view.jpg"
+ },
+ {
+  "n": 45,
+  "symbol": "ASAHIINDIA",
+  "tf": "1h",
+  "price": 1195.2,
+  "lines": [
+   1208.9,
+   1172.5,
+   1154.25,
+   953.2,
+   871.65
+  ],
+  "last": 1796138100,
+  "above": 1,
+  "below": 4,
+  "file": "045-levels-ASAHIINDIA-1h-reset-view.jpg"
+ },
+ {
+  "n": 46,
+  "symbol": "ASHOKLEY",
+  "tf": "1h",
+  "price": 148.1,
+  "lines": [
+   178.85,
+   172.8,
+   167.7,
+   161.4,
+   156.15,
+   154.4,
+   150.5,
+   144.8,
+   143.5,
+   140
+  ],
+  "last": 1796138100,
+  "above": 7,
+  "below": 3,
+  "file": "046-levels-ASHOKLEY-1h-reset-view.jpg"
+ },
+ {
+  "n": 47,
+  "symbol": "ASIANPAINT",
+  "tf": "1h",
+  "price": 2586.4,
+  "lines": [
+   2665.5,
+   2624,
+   2565.1,
+   2544.9,
+   2495.2,
+   2452.3,
+   2317.8,
+   2239.1,
+   2217.1
+  ],
+  "last": 1796138100,
+  "above": 2,
+  "below": 7,
+  "file": "047-levels-ASIANPAINT-1h-reset-view.jpg"
+ },
+ {
+  "n": 48,
+  "symbol": "ASTERDM",
+  "tf": "1h",
+  "price": 738.85,
+  "lines": [
+   802.8,
+   771.95,
+   744.7,
+   727,
+   717,
+   703.6,
+   673.6,
+   638.75
+  ],
+  "last": 1796138100,
+  "above": 3,
+  "below": 5,
+  "file": "048-levels-ASTERDM-1h-reset-view.jpg"
+ },
+ {
+  "n": 49,
+  "symbol": "ASTRAL",
+  "tf": "1h",
+  "price": 1257.7,
+  "lines": [
+   1469.4,
+   1438,
+   1415,
+   1397.1,
+   1371.5,
+   1287.4,
+   1225
+  ],
+  "last": 1796138100,
+  "above": 6,
+  "below": 1,
+  "file": "049-levels-ASTRAL-1h-reset-view.jpg"
+ },
+ {
+  "n": 50,
+  "symbol": "ASTRAZEN",
+  "tf": "1h",
+  "price": 6130,
+  "lines": [
+   6801,
+   6505,
+   6400,
+   6239.5,
+   6064,
+   5900.5,
+   5850.5,
+   5640
+  ],
+  "last": 1796138100,
+  "above": 4,
+  "below": 4,
+  "file": "050-levels-ASTRAZEN-1h-reset-view.jpg"
+ },
+ {
+  "n": 51,
+  "symbol": "ATGL",
+  "tf": "1h",
+  "price": 549.5,
+  "lines": [
+   594.5,
+   585.6,
+   574,
+   559.8,
+   545.55,
+   520.55
+  ],
+  "last": 1796138100,
+  "above": 4,
+  "below": 2,
+  "file": "051-levels-ATGL-1h-reset-view.jpg"
+ },
+ {
+  "n": 52,
+  "symbol": "ATHERENERG",
+  "tf": "1h",
+  "price": 1955,
+  "lines": [
+   2017.9,
+   1982.6,
+   1948.2,
+   1861,
+   1446.1,
+   1407,
+   1368.6,
+   1345.7
+  ],
+  "last": 1796138100,
+  "above": 2,
+  "below": 6,
+  "file": "052-levels-ATHERENERG-1h-reset-view.jpg"
+ },
+ {
+  "n": 53,
+  "symbol": "ATUL",
+  "tf": "1h",
+  "price": 5020,
+  "lines": [
+   6290,
+   6034.5,
+   5875,
+   5531.5,
+   5334,
+   5115,
+   4960
+  ],
+  "last": 1796138100,
+  "above": 6,
+  "below": 1,
+  "file": "053-levels-ATUL-1h-reset-view.jpg"
+ },
+ {
+  "n": 54,
+  "symbol": "AUBANK",
+  "tf": "1h",
+  "price": 981.5,
+  "lines": [
+   1015.4,
+   999.9,
+   992.4,
+   966.85,
+   950.2,
+   935.9,
+   907.15,
+   845.1
+  ],
+  "last": 1796138100,
+  "above": 3,
+  "below": 5,
+  "file": "054-levels-AUBANK-1h-reset-view.jpg"
+ },
+ {
+  "n": 55,
+  "symbol": "AUROPHARMA",
+  "tf": "1h",
+  "price": 1852.1,
+  "lines": [
+   1858,
+   1805.8,
+   1787.9,
+   1633,
+   1547.8
+  ],
+  "last": 1796138100,
+  "above": 1,
+  "below": 4,
+  "file": "055-levels-AUROPHARMA-1h-reset-view.jpg"
+ },
+ {
+  "n": 56,
+  "symbol": "AWL",
+  "tf": "1h",
+  "price": 168.78,
+  "lines": [
+   198.5,
+   192.2,
+   187.95,
+   173.5,
+   171.4,
+   162.8,
+   160.1
+  ],
+  "last": 1796138100,
+  "above": 5,
+  "below": 2,
+  "file": "056-levels-AWL-1h-reset-view.jpg"
+ },
+ {
+  "n": 57,
+  "symbol": "AXISBANK",
+  "tf": "1h",
+  "price": 1410.4,
+  "lines": [
+   1458.9,
+   1445,
+   1418.7,
+   1395.6,
+   1383,
+   1325.8,
+   1295.2,
+   1242,
+   1200
+  ],
+  "last": 1796138100,
+  "above": 3,
+  "below": 6,
+  "file": "057-levels-AXISBANK-1h-reset-view.jpg"
+ },
+ {
+  "n": 58,
+  "symbol": "BAJAJ-AUTO",
+  "tf": "1h",
+  "price": 10234,
+  "lines": [
+   11173,
+   10900,
+   10775,
+   10645,
+   10550,
+   10385,
+   10271,
+   10097,
+   9937,
+   9637
+  ],
+  "last": 1796138100,
+  "above": 7,
+  "below": 3,
+  "file": "058-levels-BAJAJ-AUTO-1h-reset-view.jpg"
+ },
+ {
+  "n": 59,
+  "symbol": "BAJAJFINSV",
+  "tf": "1h",
+  "price": 1839.1,
+  "lines": [
+   1990,
+   1948.7,
+   1896.6,
+   1875.9,
+   1704.3,
+   1624.8
+  ],
+  "last": 1796138100,
+  "above": 4,
+  "below": 2,
+  "file": "059-levels-BAJAJFINSV-1h-reset-view.jpg"
+ },
+ {
+  "n": 60,
+  "symbol": "BAJAJHFL",
+  "tf": "1h",
+  "price": 80.55,
+  "lines": [
+   86.3,
+   83.5,
+   82.7,
+   81.2,
+   79.85,
+   77.5,
+   76
+  ],
+  "last": 1796138100,
+  "above": 4,
+  "below": 3,
+  "file": "060-levels-BAJAJHFL-1h-reset-view.jpg"
+ },
+ {
+  "n": 61,
+  "symbol": "BAJAJHLDNG",
+  "tf": "1h",
+  "price": 12700,
+  "lines": [
+   12899,
+   12503,
+   12031,
+   11621,
+   11339,
+   11195,
+   11050,
+   10850,
+   10554,
+   10031
+  ],
+  "last": 1796138100,
+  "above": 1,
+  "below": 9,
+  "file": "061-levels-BAJAJHLDNG-1h-reset-view.jpg"
+ },
+ {
+  "n": 62,
+  "symbol": "BAJFINANCE",
+  "tf": "1h",
+  "price": 1086,
+  "lines": [
+   1148,
+   1126.9,
+   1100.9,
+   1090,
+   1079,
+   1065,
+   947.65,
+   899.15
+  ],
+  "last": 1796138100,
+  "above": 4,
+  "below": 4,
+  "file": "062-levels-BAJFINANCE-1h-reset-view.jpg"
+ },
+ {
+  "n": 63,
+  "symbol": "BALKRISIND",
+  "tf": "1h",
+  "price": 2415,
+  "lines": [
+   2458.4,
+   2434.4,
+   2380.4,
+   2342.7,
+   2272,
+   2094.3,
+   1964.7
+  ],
+  "last": 1796138100,
+  "above": 2,
+  "below": 5,
+  "file": "063-levels-BALKRISIND-1h-reset-view.jpg"
+ },
+ {
+  "n": 64,
+  "symbol": "BALRAMCHIN",
+  "tf": "1h",
+  "price": 686.1,
+  "lines": [
+   736,
+   691.4,
+   675.5,
+   666,
+   642,
+   609,
+   580.7
+  ],
+  "last": 1796138100,
+  "above": 2,
+  "below": 5,
+  "file": "064-levels-BALRAMCHIN-1h-reset-view.jpg"
+ },
+ {
+  "n": 65,
+  "symbol": "BANDHANBNK",
+  "tf": "1h",
+  "price": 165.67,
+  "lines": [
+   178.1,
+   171.7,
+   161,
+   156.95,
+   153.3,
+   150.9,
+   143.7
+  ],
+  "last": 1796138100,
+  "above": 2,
+  "below": 5,
+  "file": "065-levels-BANDHANBNK-1h-reset-view.jpg"
+ },
+ {
+  "n": 66,
+  "symbol": "BANKBARODA",
+  "tf": "1h",
+  "price": 277.5,
+  "lines": [
+   289.65,
+   281.45,
+   275,
+   272.25,
+   269.1,
+   241.65,
+   230.35,
+   225.2
+  ],
+  "last": 1796138100,
+  "above": 2,
+  "below": 6,
+  "file": "066-levels-BANKBARODA-1h-reset-view.jpg"
+ },
+ {
+  "n": 67,
+  "symbol": "BANKEX",
+  "tf": "1h",
+  "price": 72310.54,
+  "lines": [
+   73310.9,
+   72807.85,
+   71194.3,
+   70384.85,
+   69264.2,
+   61344.15,
+   60286.75
+  ],
+  "last": 1796138100,
+  "above": 2,
+  "below": 5,
+  "file": "067-levels-BANKEX-1h-reset-view.jpg"
+ },
+ {
+  "n": 68,
+  "symbol": "BANKINDIA",
+  "tf": "1h",
+  "price": 165.2,
+  "lines": [
+   167.3,
+   158.35,
+   131.8,
+   123.65
+  ],
+  "last": 1796138100,
+  "above": 1,
+  "below": 3,
+  "file": "068-levels-BANKINDIA-1h-reset-view.jpg"
+ },
+ {
+  "n": 69,
+  "symbol": "BANKNIFTY",
+  "tf": "1h",
+  "price": 64168.05,
+  "lines": [
+   65193.4,
+   64663,
+   63247.9,
+   62546.2,
+   61488,
+   54482.3,
+   53626.15
+  ],
+  "last": 1796138100,
+  "above": 2,
+  "below": 5,
+  "file": "069-levels-BANKNIFTY-1h-reset-view.jpg"
+ },
+ {
+  "n": 70,
+  "symbol": "BASF",
+  "tf": "1h",
+  "price": 3052.5,
+  "lines": [
+   3467.9,
+   3175,
+   3133.8,
+   3100,
+   3034.2,
+   2964.3,
+   2938,
+   2850.1
+  ],
+  "last": 1796138100,
+  "above": 4,
+  "below": 4,
+  "file": "070-levels-BASF-1h-reset-view.jpg"
+ },
+ {
+  "n": 71,
+  "symbol": "BATAINDIA",
+  "tf": "1h",
+  "price": 622.2,
+  "lines": [
+   683,
+   669.95,
+   654.6,
+   646.75,
+   635.95,
+   618.75,
+   599.6
+  ],
+  "last": 1796138100,
+  "above": 5,
+  "below": 2,
+  "file": "071-levels-BATAINDIA-1h-reset-view.jpg"
+ },
+ {
+  "n": 72,
+  "symbol": "BAYERCROP",
+  "tf": "1h",
+  "price": 3385.1,
+  "lines": [
+   3688.8,
+   3585.9,
+   3510,
+   3469,
+   3440,
+   3326,
+   3292,
+   3245
+  ],
+  "last": 1796138100,
+  "above": 5,
+  "below": 3,
+  "file": "072-levels-BAYERCROP-1h-reset-view.jpg"
+ },
+ {
+  "n": 73,
+  "symbol": "BBTC",
+  "tf": "1h",
+  "price": 1327,
+  "lines": [
+   1350.6,
+   1336.9,
+   1291.4,
+   1264.2,
+   1255,
+   1205.5,
+   1142.1,
+   1107.5
+  ],
+  "last": 1796138100,
+  "above": 2,
+  "below": 6,
+  "file": "073-levels-BBTC-1h-reset-view.jpg"
+ },
+ {
+  "n": 74,
+  "symbol": "BDL",
+  "tf": "1h",
+  "price": 1136,
+  "lines": [
+   1146,
+   1123.4,
+   1050.5,
+   1026.5,
+   1015.3,
+   1005.2,
+   974
+  ],
+  "last": 1796138100,
+  "above": 1,
+  "below": 6,
+  "file": "074-levels-BDL-1h-reset-view.jpg"
+ },
+ {
+  "n": 75,
+  "symbol": "BEL",
+  "tf": "1h",
+  "price": 419.55,
+  "lines": [
+   423.65,
+   412.25,
+   392.65,
+   385.5,
+   374.05,
+   370.2,
+   361.7,
+   354.55
+  ],
+  "last": 1796138100,
+  "above": 1,
+  "below": 7,
+  "file": "075-levels-BEL-1h-reset-view.jpg"
+ },
+ {
+  "n": 76,
+  "symbol": "BEML",
+  "tf": "1h",
+  "price": 2388,
+  "lines": [
+   2444,
+   2409,
+   2362.4,
+   2032.2,
+   1998.7,
+   1925,
+   1806
+  ],
+  "last": 1796138100,
+  "above": 2,
+  "below": 5,
+  "file": "076-levels-BEML-1h-reset-view.jpg"
+ },
+ {
+  "n": 77,
+  "symbol": "BERGEPAINT",
+  "tf": "1h",
+  "price": 472.95,
+  "lines": [
+   509.35,
+   482.8,
+   476,
+   465.5,
+   460.35
+  ],
+  "last": 1796138100,
+  "above": 3,
+  "below": 2,
+  "file": "077-levels-BERGEPAINT-1h-reset-view.jpg"
+ },
+ {
+  "n": 78,
+  "symbol": "BHARATFORG",
+  "tf": "1h",
+  "price": 1819.8,
+  "lines": [
+   1884.7,
+   1865,
+   1847.5,
+   1833.8,
+   1800.7,
+   1766.4,
+   1733.2,
+   1717.9,
+   1705.6,
+   1682.3
+  ],
+  "last": 1796138100,
+  "above": 4,
+  "below": 6,
+  "file": "078-levels-BHARATFORG-1h-reset-view.jpg"
+ },
+ {
+  "n": 79,
+  "symbol": "BHARTIARTL",
+  "tf": "1h",
+  "price": 2097.4,
+  "lines": [
+   2168.1,
+   2132.5,
+   2116.3,
+   2090,
+   2056.5,
+   2040.4,
+   1926.6,
+   1910.6,
+   1860.7,
+   1756.2
+  ],
+  "last": 1796138100,
+  "above": 3,
+  "below": 7,
+  "file": "079-levels-BHARTIARTL-1h-reset-view.jpg"
+ },
+ {
+  "n": 80,
+  "symbol": "BHARTIHEXA",
+  "tf": "1h",
+  "price": 1549.8,
+  "lines": [
+   1759,
+   1725.4,
+   1680.7,
+   1664.8,
+   1578.9,
+   1485.3
+  ],
+  "last": 1796138100,
+  "above": 5,
+  "below": 1,
+  "file": "080-levels-BHARTIHEXA-1h-reset-view.jpg"
+ },
+ {
+  "n": 81,
+  "symbol": "BHEL",
+  "tf": "1h",
+  "price": 446.35,
+  "lines": [
+   464,
+   448,
+   440.6,
+   426.15,
+   421,
+   416.3,
+   408.95,
+   399.6,
+   377.7
+  ],
+  "last": 1796138100,
+  "above": 2,
+  "below": 7,
+  "file": "081-levels-BHEL-1h-reset-view.jpg"
+ },
+ {
+  "n": 82,
+  "symbol": "BIKAJI",
+  "tf": "1h",
+  "price": 524,
+  "lines": [
+   534.4,
+   516.1,
+   477,
+   465,
+   452.75,
+   446.1
+  ],
+  "last": 1796138100,
+  "above": 1,
+  "below": 5,
+  "file": "082-levels-BIKAJI-1h-reset-view.jpg"
+ },
+ {
+  "n": 83,
+  "symbol": "BIOCON",
+  "tf": "1h",
+  "price": 372.2,
+  "lines": [
+   375,
+   361.2,
+   356.95,
+   349.3,
+   318.4
+  ],
+  "last": 1796138100,
+  "above": 1,
+  "below": 4,
+  "file": "083-levels-BIOCON-1h-reset-view.jpg"
+ },
+ {
+  "n": 84,
+  "symbol": "BLS",
+  "tf": "1h",
+  "price": 226.66,
+  "lines": [
+   240,
+   232.95,
+   230.5,
+   224.2,
+   220.2,
+   216,
+   213.75,
+   203.15
+  ],
+  "last": 1796138100,
+  "above": 3,
+  "below": 5,
+  "file": "084-levels-BLS-1h-reset-view.jpg"
+ },
+ {
+  "n": 85,
+  "symbol": "BLUEDART",
+  "tf": "1h",
+  "price": 4710,
+  "lines": [
+   4774.8,
+   4609.7,
+   4492.7,
+   4442.5,
+   4400.2,
+   4340,
+   4206,
+   4141
+  ],
+  "last": 1796138100,
+  "above": 1,
+  "below": 7,
+  "file": "085-levels-BLUEDART-1h-reset-view.jpg"
+ },
+ {
+  "n": 86,
+  "symbol": "BLUEJET",
+  "tf": "1h",
+  "price": 516,
+  "lines": [
+   602.95,
+   590.55,
+   574,
+   550.4,
+   528.3,
+   506,
+   488.6,
+   462.2
+  ],
+  "last": 1796138100,
+  "above": 5,
+  "below": 3,
+  "file": "086-levels-BLUEJET-1h-reset-view.jpg"
+ },
+ {
+  "n": 87,
+  "symbol": "BLUESTARCO",
+  "tf": "1h",
+  "price": 1751,
+  "lines": [
+   1849.8,
+   1782,
+   1743.5,
+   1594,
+   1577,
+   1554.3,
+   1521.6,
+   1480.1
+  ],
+  "last": 1796138100,
+  "above": 2,
+  "below": 6,
+  "file": "087-levels-BLUESTARCO-1h-reset-view.jpg"
+ },
+ {
+  "n": 88,
+  "symbol": "BOSCHLTD",
+  "tf": "1h",
+  "price": 53800,
+  "lines": [
+   53985,
+   52215,
+   50825,
+   49880,
+   49100,
+   48445,
+   42675
+  ],
+  "last": 1796138100,
+  "above": 1,
+  "below": 6,
+  "file": "088-levels-BOSCHLTD-1h-reset-view.jpg"
+ },
+ {
+  "n": 89,
+  "symbol": "BPCL",
+  "tf": "1h",
+  "price": 302.6,
+  "lines": [
+   322,
+   315.65,
+   311.5,
+   309.25,
+   307.25,
+   301.15,
+   292.5,
+   283.4,
+   275.4
+  ],
+  "last": 1796138100,
+  "above": 5,
+  "below": 4,
+  "file": "089-levels-BPCL-1h-reset-view.jpg"
+ },
+ {
+  "n": 90,
+  "symbol": "BRIGADE",
+  "tf": "1h",
+  "price": 620.4,
+  "lines": [
+   644.5,
+   636.05,
+   617.1,
+   577.3,
+   549.4,
+   515.05
+  ],
+  "last": 1796138100,
+  "above": 2,
+  "below": 4,
+  "file": "090-levels-BRIGADE-1h-reset-view.jpg"
+ },
+ {
+  "n": 91,
+  "symbol": "BRITANNIA",
+  "tf": "1h",
+  "price": 5007.6,
+  "lines": [
+   5213.4,
+   5098.3,
+   5052,
+   4957.3,
+   4886.8,
+   4830,
+   4787.3,
+   4752.1,
+   4692.6,
+   4499.9
+  ],
+  "last": 1796138100,
+  "above": 3,
+  "below": 7,
+  "file": "091-levels-BRITANNIA-1h-reset-view.jpg"
+ },
+ {
+  "n": 92,
+  "symbol": "BSE",
+  "tf": "1h",
+  "price": 4080,
+  "lines": [
+   4164.8,
+   4015.1,
+   3941.3,
+   3862.4,
+   3808.9,
+   3716,
+   3576.8,
+   3315.2,
+   3190
+  ],
+  "last": 1796138100,
+  "above": 1,
+  "below": 8,
+  "file": "092-levels-BSE-1h-reset-view.jpg"
+ },
+ {
+  "n": 93,
+  "symbol": "BSOFT",
+  "tf": "1h",
+  "price": 301.5,
+  "lines": [
+   352,
+   342.55,
+   329.25,
+   324.7,
+   319.25,
+   313.9,
+   306.8,
+   294.2,
+   288.1,
+   269.2
+  ],
+  "last": 1796138100,
+  "above": 7,
+  "below": 3,
+  "file": "093-levels-BSOFT-1h-reset-view.jpg"
+ },
+ {
+  "n": 94,
+  "symbol": "CAMPUS",
+  "tf": "1h",
+  "price": 201.99,
+  "lines": [
+   209.5,
+   195.8,
+   192.5,
+   190,
+   184.25,
+   182.15
+  ],
+  "last": 1796138100,
+  "above": 1,
+  "below": 5,
+  "file": "094-levels-CAMPUS-1h-reset-view.jpg"
+ },
+ {
+  "n": 95,
+  "symbol": "CAMS",
+  "tf": "1h",
+  "price": 733.5,
+  "lines": [
+   772,
+   755.8,
+   744.9,
+   723,
+   708.95,
+   698.6,
+   660.8,
+   652,
+   639.1
+  ],
+  "last": 1796138100,
+  "above": 3,
+  "below": 6,
+  "file": "095-levels-CAMS-1h-reset-view.jpg"
+ },
+ {
+  "n": 96,
+  "symbol": "CANBK",
+  "tf": "1h",
+  "price": 131.99,
+  "lines": [
+   140.3,
+   137,
+   134.75,
+   131,
+   123.05,
+   117,
+   114.65
+  ],
+  "last": 1796138100,
+  "above": 3,
+  "below": 4,
+  "file": "096-levels-CANBK-1h-reset-view.jpg"
+ },
+ {
+  "n": 97,
+  "symbol": "CANFINHOME",
+  "tf": "1h",
+  "price": 790.05,
+  "lines": [
+   808.85,
+   800.3,
+   777.45,
+   763.3,
+   735,
+   719,
+   712.75,
+   695.5
+  ],
+  "last": 1796138100,
+  "above": 2,
+  "below": 6,
+  "file": "097-levels-CANFINHOME-1h-reset-view.jpg"
+ },
+ {
+  "n": 98,
+  "symbol": "CAPLIPOINT",
+  "tf": "1h",
+  "price": 2070,
+  "lines": [
+   2576.6,
+   2448.9,
+   2239.6,
+   2120.9,
+   2062,
+   1965
+  ],
+  "last": 1796138100,
+  "above": 4,
+  "below": 2,
+  "file": "098-levels-CAPLIPOINT-1h-reset-view.jpg"
+ },
+ {
+  "n": 99,
+  "symbol": "CARBORUNIV",
+  "tf": "1h",
+  "price": 1057.1,
+  "lines": [
+   1228.7,
+   1204.8,
+   1171.1,
+   1130.2,
+   1081.6,
+   1024.8,
+   964.9
+  ],
+  "last": 1796138100,
+  "above": 5,
+  "below": 2,
+  "file": "099-levels-CARBORUNIV-1h-reset-view.jpg"
+ },
+ {
+  "n": 100,
+  "symbol": "CASTROLIND",
+  "tf": "1h",
+  "price": 191.9,
+  "lines": [
+   199.35,
+   197.8,
+   194.8,
+   193,
+   189.7,
+   188.1,
+   186.6,
+   184
+  ],
+  "last": 1796138100,
+  "above": 4,
+  "below": 4,
+  "file": "100-levels-CASTROLIND-1h-reset-view.jpg"
+ },
+ {
+  "n": 101,
+  "symbol": "CCL",
+  "tf": "1h",
+  "price": 943,
+  "lines": [
+   1106.5,
+   995.95,
+   985,
+   960,
+   950.4,
+   934.8,
+   923.25,
+   885.7
+  ],
+  "last": 1796138100,
+  "above": 5,
+  "below": 3,
+  "file": "101-levels-CCL-1h-reset-view.jpg"
+ },
+ {
+  "n": 102,
+  "symbol": "CDSL",
+  "tf": "1h",
+  "price": 1462.6,
+  "lines": [
+   1511,
+   1494.5,
+   1479.9,
+   1450,
+   1395,
+   1310.8,
+   1240.8,
+   1159.1
+  ],
+  "last": 1796138100,
+  "above": 3,
+  "below": 5,
+  "file": "102-levels-CDSL-1h-reset-view.jpg"
+ },
+ {
+  "n": 103,
+  "symbol": "CEATLTD",
+  "tf": "1h",
+  "price": 3593.5,
+  "lines": [
+   3707,
+   3655,
+   3524.9,
+   3471,
+   3441.2,
+   3415,
+   3186.7,
+   3020.2
+  ],
+  "last": 1796138100,
+  "above": 2,
+  "below": 6,
+  "file": "103-levels-CEATLTD-1h-reset-view.jpg"
+ },
+ {
+  "n": 104,
+  "symbol": "CENTRALBK",
+  "tf": "1h",
+  "price": 33.89,
+  "lines": [
+   34.95,
+   34.05,
+   33.6,
+   32.95,
+   31.9,
+   30.2,
+   28.25
+  ],
+  "last": 1796138100,
+  "above": 2,
+  "below": 5,
+  "file": "104-levels-CENTRALBK-1h-reset-view.jpg"
+ },
+ {
+  "n": 105,
+  "symbol": "CENTURYPLY",
+  "tf": "1h",
+  "price": 639.85,
+  "lines": [
+   691.3,
+   674.75,
+   663.8,
+   656.45,
+   650.8,
+   643.6,
+   626.9,
+   617.5
+  ],
+  "last": 1796138100,
+  "above": 6,
+  "below": 2,
+  "file": "105-levels-CENTURYPLY-1h-reset-view.jpg"
+ },
+ {
+  "n": 106,
+  "symbol": "CERA",
+  "tf": "1h",
+  "price": 5127.5,
+  "lines": [
+   5280,
+   5231.8,
+   5080,
+   4990,
+   4931,
+   4890,
+   4688.3,
+   4584.4,
+   4398
+  ],
+  "last": 1796138100,
+  "above": 2,
+  "below": 7,
+  "file": "106-levels-CERA-1h-reset-view.jpg"
+ },
+ {
+  "n": 107,
+  "symbol": "CESC",
+  "tf": "1h",
+  "price": 127.25,
+  "lines": [
+   138.55,
+   135.2,
+   133,
+   131.55,
+   128.9,
+   126.1,
+   124.6,
+   123.7,
+   122.15
+  ],
+  "last": 1796138100,
+  "above": 5,
+  "below": 4,
+  "file": "107-levels-CESC-1h-reset-view.jpg"
+ },
+ {
+  "n": 108,
+  "symbol": "CGCL",
+  "tf": "1h",
+  "price": 224,
+  "lines": [
+   258.15,
+   252.4,
+   246.5,
+   242.4,
+   240.05,
+   229.2,
+   222
+  ],
+  "last": 1796138100,
+  "above": 6,
+  "below": 1,
+  "file": "108-levels-CGCL-1h-reset-view.jpg"
+ },
+ {
+  "n": 109,
+  "symbol": "CGPOWER",
+  "tf": "1h",
+  "price": 817.8,
+  "lines": [
+   878,
+   864,
+   841.9,
+   833.05,
+   821.5,
+   804.8,
+   797,
+   784.1,
+   771.5,
+   733.75
+  ],
+  "last": 1796138100,
+  "above": 5,
+  "below": 5,
+  "file": "109-levels-CGPOWER-1h-reset-view.jpg"
+ },
+ {
+  "n": 110,
+  "symbol": "CHALET",
+  "tf": "1h",
+  "price": 878.2,
+  "lines": [
+   895.9,
+   884.45,
+   863,
+   846.1,
+   824.65,
+   810.6,
+   799.1,
+   764.1
+  ],
+  "last": 1796138100,
+  "above": 2,
+  "below": 6,
+  "file": "110-levels-CHALET-1h-reset-view.jpg"
+ },
+ {
+  "n": 111,
+  "symbol": "CHAMBLFERT",
+  "tf": "1h",
+  "price": 363,
+  "lines": [
+   403.55,
+   397,
+   388.2,
+   382.55,
+   378.55,
+   374.85,
+   367.95,
+   355.05,
+   350
+  ],
+  "last": 1796138100,
+  "above": 7,
+  "below": 2,
+  "file": "111-levels-CHAMBLFERT-1h-reset-view.jpg"
+ },
+ {
+  "n": 112,
+  "symbol": "CHENNPETRO",
+  "tf": "1h",
+  "price": 1287,
+  "lines": [
+   1577,
+   1552,
+   1527.9,
+   1495.7,
+   1464.9,
+   1438.4,
+   1394.8,
+   1329.3
+  ],
+  "last": 1796138100,
+  "above": 8,
+  "below": 0,
+  "file": "112-levels-CHENNPETRO-1h-reset-view.jpg"
+ },
+ {
+  "n": 113,
+  "symbol": "CHOICEIN",
+  "tf": "1h",
+  "price": 773,
+  "lines": [
+   783.8,
+   768,
+   761.4,
+   742,
+   721,
+   709.5,
+   703.5,
+   691.95,
+   671.7
+  ],
+  "last": 1796138100,
+  "above": 1,
+  "below": 8,
+  "file": "113-levels-CHOICEIN-1h-reset-view.jpg"
+ },
+ {
+  "n": 114,
+  "symbol": "CHOLAFIN",
+  "tf": "1h",
+  "price": 1801.8,
+  "lines": [
+   1902.5,
+   1879,
+   1818.8,
+   1792,
+   1544.3,
+   1486.6,
+   1415
+  ],
+  "last": 1796138100,
+  "above": 3,
+  "below": 4,
+  "file": "114-levels-CHOLAFIN-1h-reset-view.jpg"
+ },
+ {
+  "n": 115,
+  "symbol": "CHOLAHLDNG",
+  "tf": "1h",
+  "price": 1381.4,
+  "lines": [
+   1512.9,
+   1488.6,
+   1442.7,
+   1419.3,
+   1390.6,
+   1377,
+   1361,
+   1279.8,
+   1239.9
+  ],
+  "last": 1796138100,
+  "above": 5,
+  "below": 4,
+  "file": "115-levels-CHOLAHLDNG-1h-reset-view.jpg"
+ },
+ {
+  "n": 116,
+  "symbol": "CIPLA",
+  "tf": "1h",
+  "price": 1455.6,
+  "lines": [
+   1471.9,
+   1462.5,
+   1444,
+   1434.9,
+   1381.3,
+   1335.5,
+   1327.1,
+   1296.4
+  ],
+  "last": 1796138100,
+  "above": 2,
+  "below": 6,
+  "file": "116-levels-CIPLA-1h-reset-view.jpg"
+ },
+ {
+  "n": 117,
+  "symbol": "CLEAN",
+  "tf": "1h",
+  "price": 671,
+  "lines": [
+   826.35,
+   749.4,
+   741.95,
+   729.45,
+   717.15,
+   691.85,
+   665,
+   655.4,
+   645.05
+  ],
+  "last": 1796138100,
+  "above": 6,
+  "below": 3,
+  "file": "117-levels-CLEAN-1h-reset-view.jpg"
+ },
+ {
+  "n": 118,
+  "symbol": "COALINDIA",
+  "tf": "1h",
+  "price": 393.8,
+  "lines": [
+   419.8,
+   413.5,
+   411,
+   403.6,
+   396.2,
+   392,
+   389.25,
+   380.6
+  ],
+  "last": 1796138100,
+  "above": 5,
+  "below": 3,
+  "file": "118-levels-COALINDIA-1h-reset-view.jpg"
+ },
+ {
+  "n": 119,
+  "symbol": "COCHINSHIP",
+  "tf": "1h",
+  "price": 1147,
+  "lines": [
+   1293.1,
+   1260,
+   1220,
+   1199,
+   1185,
+   1156,
+   1135,
+   1116,
+   1103,
+   1071.1
+  ],
+  "last": 1796138100,
+  "above": 6,
+  "below": 4,
+  "file": "119-levels-COCHINSHIP-1h-reset-view.jpg"
+ },
+ {
+  "n": 120,
+  "symbol": "COFORGE",
+  "tf": "1h",
+  "price": 2082,
+  "lines": [
+   2185.6,
+   2124,
+   2097.3,
+   2053.3,
+   1977.1,
+   1903.8,
+   1812.2
+  ],
+  "last": 1796138100,
+  "above": 3,
+  "below": 4,
+  "file": "120-levels-COFORGE-1h-reset-view.jpg"
+ },
+ {
+  "n": 121,
+  "symbol": "COHANCE",
+  "tf": "1h",
+  "price": 500,
+  "lines": [
+   512.9,
+   505.25,
+   488.9,
+   474,
+   457.85,
+   445.25,
+   436.15,
+   429,
+   415
+  ],
+  "last": 1796138100,
+  "above": 2,
+  "below": 7,
+  "file": "121-levels-COHANCE-1h-reset-view.jpg"
+ },
+ {
+  "n": 122,
+  "symbol": "COLPAL",
+  "tf": "1h",
+  "price": 1802,
+  "lines": [
+   1867.9,
+   1833.9,
+   1782.4,
+   1765,
+   1736.2,
+   1693.7,
+   1597.7,
+   1576.8
+  ],
+  "last": 1796138100,
+  "above": 2,
+  "below": 6,
+  "file": "122-levels-COLPAL-1h-reset-view.jpg"
+ },
+ {
+  "n": 123,
+  "symbol": "CONCOR",
+  "tf": "1h",
+  "price": 426,
+  "lines": [
+   462.2,
+   454.5,
+   444,
+   434.9,
+   428.9,
+   423,
+   419,
+   412.7,
+   404.25
+  ],
+  "last": 1796138100,
+  "above": 5,
+  "below": 4,
+  "file": "123-levels-CONCOR-1h-reset-view.jpg"
+ },
+ {
+  "n": 124,
+  "symbol": "CONCORDBIO",
+  "tf": "1h",
+  "price": 555.5,
+  "lines": [
+   697,
+   684,
+   663,
+   654.4,
+   639.9,
+   625.2,
+   614.1,
+   559.5,
+   541.5,
+   527.8
+  ],
+  "last": 1796138100,
+  "above": 8,
+  "below": 2,
+  "file": "124-levels-CONCORDBIO-1h-reset-view.jpg"
+ },
+ {
+  "n": 125,
+  "symbol": "COROMANDEL",
+  "tf": "1h",
+  "price": 1956.8,
+  "lines": [
+   2054,
+   2020.8,
+   2005,
+   1946.9,
+   1927.4,
+   1854,
+   1800.3,
+   1725.1,
+   1655.1
+  ],
+  "last": 1796138100,
+  "above": 3,
+  "below": 6,
+  "file": "125-levels-COROMANDEL-1h-reset-view.jpg"
+ },
+ {
+  "n": 126,
+  "symbol": "CRAFTSMAN",
+  "tf": "1h",
+  "price": 12125,
+  "lines": [
+   12336,
+   12210,
+   11992,
+   11304,
+   10300,
+   10075
+  ],
+  "last": 1796138100,
+  "above": 2,
+  "below": 4,
+  "file": "126-levels-CRAFTSMAN-1h-reset-view.jpg"
+ },
+ {
+  "n": 127,
+  "symbol": "CREDITACC",
+  "tf": "1h",
+  "price": 986.1,
+  "lines": [
+   1324.7,
+   1173,
+   1128.5,
+   1058.3,
+   1018.6,
+   971.9
+  ],
+  "last": 1796138100,
+  "above": 5,
+  "below": 1,
+  "file": "127-levels-CREDITACC-1h-reset-view.jpg"
+ },
+ {
+  "n": 128,
+  "symbol": "CRISIL",
+  "tf": "1h",
+  "price": 3929.8,
+  "lines": [
+   4838.9,
+   4789,
+   4655.8,
+   4508.1,
+   4368.5,
+   4015
+  ],
+  "last": 1796138100,
+  "above": 6,
+  "below": 0,
+  "file": "128-levels-CRISIL-1h-reset-view.jpg"
+ },
+ {
+  "n": 129,
+  "symbol": "CROMPTON",
+  "tf": "1h",
+  "price": 214.21,
+  "lines": [
+   226.3,
+   221.9,
+   216.75,
+   209.05,
+   205.5,
+   195.7,
+   191.55
+  ],
+  "last": 1796138100,
+  "above": 3,
+  "below": 4,
+  "file": "129-levels-CROMPTON-1h-reset-view.jpg"
+ },
+ {
+  "n": 130,
+  "symbol": "CRUDEOIL",
+  "tf": "1h",
+  "price": 7966,
+  "lines": [
+   9972,
+   9796,
+   9523,
+   9189,
+   9059,
+   8951,
+   8331,
+   8060,
+   7850,
+   7405
+  ],
+  "last": 1796155200,
+  "above": 8,
+  "below": 2,
+  "file": "130-levels-CRUDEOIL-1h-reset-view.jpg"
+ },
+ {
+  "n": 131,
+  "symbol": "CUB",
+  "tf": "1h",
+  "price": 230,
+  "lines": [
+   254,
+   249.6,
+   235.2,
+   230.8,
+   228.85,
+   225.45,
+   223,
+   219.75,
+   216.1,
+   206.55
+  ],
+  "last": 1796138100,
+  "above": 4,
+  "below": 6,
+  "file": "131-levels-CUB-1h-reset-view.jpg"
+ },
+ {
+  "n": 132,
+  "symbol": "CUMMINSIND",
+  "tf": "1h",
+  "price": 4284,
+  "lines": [
+   4907,
+   4755,
+   4663.8,
+   4488.4,
+   4395.2,
+   4240,
+   4196.7,
+   4150.7,
+   4035.4,
+   3902.1
+  ],
+  "last": 1796138100,
+  "above": 5,
+  "below": 5,
+  "file": "132-levels-CUMMINSIND-1h-reset-view.jpg"
+ },
+ {
+  "n": 133,
+  "symbol": "CYIENT",
+  "tf": "1h",
+  "price": 1240,
+  "lines": [
+   1277,
+   1201.4,
+   1127,
+   1109.7,
+   1085,
+   1065.8
+  ],
+  "last": 1796138100,
+  "above": 1,
+  "below": 5,
+  "file": "133-levels-CYIENT-1h-reset-view.jpg"
+ },
+ {
+  "n": 134,
+  "symbol": "DABUR",
+  "tf": "1h",
+  "price": 417.5,
+  "lines": [
+   432.8,
+   419.05,
+   410.65,
+   401.45,
+   382.55,
+   378,
+   374,
+   354.3
+  ],
+  "last": 1796138100,
+  "above": 2,
+  "below": 6,
+  "file": "134-levels-DABUR-1h-reset-view.jpg"
+ },
+ {
+  "n": 135,
+  "symbol": "DALBHARAT",
+  "tf": "1h",
+  "price": 1480,
+  "lines": [
+   1709,
+   1662,
+   1600,
+   1575,
+   1508,
+   1491.8,
+   1465,
+   1442.2,
+   1403,
+   1319
+  ],
+  "last": 1796138100,
+  "above": 6,
+  "below": 4,
+  "file": "135-levels-DALBHARAT-1h-reset-view.jpg"
+ },
+ {
+  "n": 136,
+  "symbol": "DATAPATTNS",
+  "tf": "1h",
+  "price": 4420,
+  "lines": [
+   4490,
+   4365.6,
+   4151.5,
+   4040,
+   3790.9,
+   3700.2,
+   3639.2,
+   3602
+  ],
+  "last": 1796138100,
+  "above": 1,
+  "below": 7,
+  "file": "136-levels-DATAPATTNS-1h-reset-view.jpg"
+ },
+ {
+  "n": 137,
+  "symbol": "DCMSHRIRAM",
+  "tf": "1h",
+  "price": 883.5,
+  "lines": [
+   1153.9,
+   1079.8,
+   979.35,
+   959.05,
+   920,
+   898.95,
+   865
+  ],
+  "last": 1796138100,
+  "above": 6,
+  "below": 1,
+  "file": "137-levels-DCMSHRIRAM-1h-reset-view.jpg"
+ },
+ {
+  "n": 138,
+  "symbol": "DEEPAKFERT",
+  "tf": "1h",
+  "price": 1519,
+  "lines": [
+   1477.8,
+   1416,
+   1368.1,
+   1177.6,
+   1127.1,
+   1092.6
+  ],
+  "last": 1796138100,
+  "above": 0,
+  "below": 6,
+  "file": "138-levels-DEEPAKFERT-1h-reset-view.jpg"
+ },
+ {
+  "n": 139,
+  "symbol": "DEEPAKNTR",
+  "tf": "1h",
+  "price": 1534,
+  "lines": [
+   1667.8,
+   1629.9,
+   1608.5,
+   1570,
+   1525.5,
+   1490,
+   1421.2
+  ],
+  "last": 1796138100,
+  "above": 4,
+  "below": 3,
+  "file": "139-levels-DEEPAKNTR-1h-reset-view.jpg"
+ },
+ {
+  "n": 140,
+  "symbol": "DELHIVERY",
+  "tf": "1h",
+  "price": 460.6,
+  "lines": [
+   468.9,
+   458.25,
+   452,
+   439.2,
+   417.25,
+   405.1,
+   386,
+   364.65
+  ],
+  "last": 1796138100,
+  "above": 1,
+  "below": 7,
+  "file": "140-levels-DELHIVERY-1h-reset-view.jpg"
+ },
+ {
+  "n": 141,
+  "symbol": "DEVYANI",
+  "tf": "1h",
+  "price": 127.61,
+  "lines": [
+   133.45,
+   131.5,
+   127,
+   125.75,
+   121.5,
+   119.75,
+   116.8,
+   115.2,
+   113.55
+  ],
+  "last": 1796138100,
+  "above": 2,
+  "below": 7,
+  "file": "141-levels-DEVYANI-1h-reset-view.jpg"
+ },
+ {
+  "n": 142,
+  "symbol": "DIVISLAB",
+  "tf": "1h",
+  "price": 12134,
+  "lines": [
+   11775.5,
+   11190,
+   11071,
+   10965,
+   10669,
+   9067,
+   8797
+  ],
+  "last": 1796138100,
+  "above": 0,
+  "below": 7,
+  "file": "142-levels-DIVISLAB-1h-reset-view.jpg"
+ },
+ {
+  "n": 143,
+  "symbol": "DIXON",
+  "tf": "1h",
+  "price": 13300,
+  "lines": [
+   13655,
+   13494,
+   13049,
+   12791,
+   12605,
+   12410,
+   10932
+  ],
+  "last": 1796138100,
+  "above": 2,
+  "below": 5,
+  "file": "143-levels-DIXON-1h-reset-view.jpg"
+ },
+ {
+  "n": 144,
+  "symbol": "DLF",
+  "tf": "1h",
+  "price": 804.95,
+  "lines": [
+   816,
+   801.8,
+   796,
+   748.95,
+   734.15,
+   673.25,
+   634.45
+  ],
+  "last": 1796138100,
+  "above": 1,
+  "below": 6,
+  "file": "144-levels-DLF-1h-reset-view.jpg"
+ },
+ {
+  "n": 145,
+  "symbol": "DMART",
+  "tf": "1h",
+  "price": 3583,
+  "lines": [
+   3614,
+   3561.2,
+   3540,
+   3446.9,
+   3400,
+   3322.1,
+   3235.2,
+   3168.9,
+   3113
+  ],
+  "last": 1796138100,
+  "above": 1,
+  "below": 8,
+  "file": "145-levels-DMART-1h-reset-view.jpg"
+ },
+ {
+  "n": 146,
+  "symbol": "DOMS",
+  "tf": "1h",
+  "price": 2281,
+  "lines": [
+   2345.9,
+   2321,
+   2260,
+   2201.5,
+   2110.1,
+   2081.6,
+   2041,
+   1775
+  ],
+  "last": 1796138100,
+  "above": 2,
+  "below": 6,
+  "file": "146-levels-DOMS-1h-reset-view.jpg"
+ },
+ {
+  "n": 147,
+  "symbol": "DRREDDY",
+  "tf": "1h",
+  "price": 1378.3,
+  "lines": [
+   1406.1,
+   1394.6,
+   1371.9,
+   1215.6,
+   1172
+  ],
+  "last": 1796138100,
+  "above": 2,
+  "below": 3,
+  "file": "147-levels-DRREDDY-1h-reset-view.jpg"
+ },
+ {
+  "n": 148,
+  "symbol": "EICHERMOT",
+  "tf": "1h",
+  "price": 8070,
+  "lines": [
+   8360,
+   8247.5,
+   7987,
+   7670,
+   7534,
+   7451.5,
+   7008.5,
+   6911,
+   6801
+  ],
+  "last": 1796138100,
+  "above": 2,
+  "below": 7,
+  "file": "148-levels-EICHERMOT-1h-reset-view.jpg"
+ },
+ {
+  "n": 149,
+  "symbol": "EIDPARRY",
+  "tf": "1h",
+  "price": 664,
+  "lines": [
+   717.45,
+   675,
+   656.1,
+   646.25,
+   635.5,
+   629,
+   615.2,
+   594.35
+  ],
+  "last": 1796138100,
+  "above": 2,
+  "below": 6,
+  "file": "149-levels-EIDPARRY-1h-reset-view.jpg"
+ },
+ {
+  "n": 150,
+  "symbol": "EIHOTEL",
+  "tf": "1h",
+  "price": 359.2,
+  "lines": [
+   364.7,
+   348.8,
+   337.75,
+   316.7,
+   306.5,
+   292.25,
+   281.2
+  ],
+  "last": 1796138100,
+  "above": 1,
+  "below": 6,
+  "file": "150-levels-EIHOTEL-1h-reset-view.jpg"
+ },
+ {
+  "n": 151,
+  "symbol": "ELECON",
+  "tf": "1h",
+  "price": 455.4,
+  "lines": [
+   509.6,
+   501.8,
+   465.8,
+   458.2,
+   441.4,
+   433.65,
+   425.1,
+   414.8,
+   401.2
+  ],
+  "last": 1796138100,
+  "above": 4,
+  "below": 5,
+  "file": "151-levels-ELECON-1h-reset-view.jpg"
+ },
+ {
+  "n": 152,
+  "symbol": "ELGIEQUIP",
+  "tf": "1h",
+  "price": 558,
+  "lines": [
+   590,
+   569.25,
+   547.15,
+   542,
+   536.5,
+   525.7,
+   502.9
+  ],
+  "last": 1796138100,
+  "above": 2,
+  "below": 5,
+  "file": "152-levels-ELGIEQUIP-1h-reset-view.jpg"
+ },
+ {
+  "n": 153,
+  "symbol": "EMAMILTD",
+  "tf": "1h",
+  "price": 423,
+  "lines": [
+   434.4,
+   416.6,
+   413.05,
+   400.05,
+   385,
+   380.1,
+   375.3,
+   367.95,
+   361.6,
+   357
+  ],
+  "last": 1796138100,
+  "above": 1,
+  "below": 9,
+  "file": "153-levels-EMAMILTD-1h-reset-view.jpg"
+ },
+ {
+  "n": 154,
+  "symbol": "EMCURE",
+  "tf": "1h",
+  "price": 2351,
+  "lines": [
+   2429.9,
+   2395,
+   2320,
+   2278.1,
+   2196.6,
+   1905,
+   1816.1,
+   1716
+  ],
+  "last": 1796138100,
+  "above": 2,
+  "below": 6,
+  "file": "154-levels-EMCURE-1h-reset-view.jpg"
+ },
+ {
+  "n": 155,
+  "symbol": "ENDURANCE",
+  "tf": "1h",
+  "price": 2610,
+  "lines": [
+   2720,
+   2664.3,
+   2561,
+   2535.6,
+   2514,
+   2461.2,
+   2332.5,
+   2202
+  ],
+  "last": 1796138100,
+  "above": 2,
+  "below": 6,
+  "file": "155-levels-ENDURANCE-1h-reset-view.jpg"
+ },
+ {
+  "n": 156,
+  "symbol": "ENERGY",
+  "tf": "1h",
+  "price": 37.85,
+  "lines": [
+   39.25,
+   38.35,
+   38,
+   37.05,
+   36.85,
+   36.2,
+   34.25
+  ],
+  "last": 1796138100,
+  "above": 3,
+  "below": 4,
+  "file": "156-levels-ENERGY-1h-reset-view.jpg"
+ },
+ {
+  "n": 157,
+  "symbol": "ENGINERSIN",
+  "tf": "1h",
+  "price": 308,
+  "lines": [
+   323.65,
+   315,
+   298.45,
+   287,
+   250,
+   236.75
+  ],
+  "last": 1796138100,
+  "above": 2,
+  "below": 4,
+  "file": "157-levels-ENGINERSIN-1h-reset-view.jpg"
+ },
+ {
+  "n": 158,
+  "symbol": "ERIS",
+  "tf": "1h",
+  "price": 1310,
+  "lines": [
+   1381.1,
+   1350.7,
+   1332.5,
+   1300.2,
+   1277.5,
+   1148,
+   1069
+  ],
+  "last": 1796138100,
+  "above": 3,
+  "below": 4,
+  "file": "158-levels-ERIS-1h-reset-view.jpg"
+ },
+ {
+  "n": 159,
+  "symbol": "ESCORTS",
+  "tf": "1h",
+  "price": 2777.4,
+  "lines": [
+   2793.6,
+   2723,
+   2654.8,
+   2624.5,
+   2565,
+   2510,
+   2407.2,
+   2376.4,
+   2361
+  ],
+  "last": 1796138100,
+  "above": 1,
+  "below": 8,
+  "file": "159-levels-ESCORTS-1h-reset-view.jpg"
+ },
+ {
+  "n": 160,
+  "symbol": "ETERNAL",
+  "tf": "1h",
+  "price": 373.6,
+  "lines": [
+   382,
+   378,
+   371.95,
+   360.8,
+   313.65,
+   301.75
+  ],
+  "last": 1796138100,
+  "above": 2,
+  "below": 4,
+  "file": "160-levels-ETERNAL-1h-reset-view.jpg"
+ },
+ {
+  "n": 161,
+  "symbol": "EXIDEIND",
+  "tf": "1h",
+  "price": 389,
+  "lines": [
+   416.8,
+   402.75,
+   384.5,
+   375,
+   359.55,
+   349.6,
+   344,
+   334,
+   329.5
+  ],
+  "last": 1796138100,
+  "above": 2,
+  "below": 7,
+  "file": "161-levels-EXIDEIND-1h-reset-view.jpg"
+ },
+ {
+  "n": 162,
+  "symbol": "FACT",
+  "tf": "1h",
+  "price": 792.5,
+  "lines": [
+   844.6,
+   835,
+   817.9,
+   800,
+   773,
+   739.1,
+   665.15
+  ],
+  "last": 1796138100,
+  "above": 4,
+  "below": 3,
+  "file": "162-levels-FACT-1h-reset-view.jpg"
+ },
+ {
+  "n": 163,
+  "symbol": "FEDERALBNK",
+  "tf": "1h",
+  "price": 363,
+  "lines": [
+   378.05,
+   368.85,
+   357.75,
+   354.1,
+   344,
+   339.95,
+   337.2,
+   329.5,
+   321.35
+  ],
+  "last": 1796138100,
+  "above": 2,
+  "below": 7,
+  "file": "163-levels-FEDERALBNK-1h-reset-view.jpg"
+ },
+ {
+  "n": 164,
+  "symbol": "FINCABLES",
+  "tf": "1h",
+  "price": 1216.9,
+  "lines": [
+   1480,
+   1360.8,
+   1324,
+   1203.3,
+   1146.6,
+   1122.1,
+   1076,
+   1052.6
+  ],
+  "last": 1796138100,
+  "above": 3,
+  "below": 5,
+  "file": "164-levels-FINCABLES-1h-reset-view.jpg"
+ },
+ {
+  "n": 165,
+  "symbol": "FINNIFTY",
+  "tf": "1h",
+  "price": 28823.7,
+  "lines": [
+   29031.6,
+   28317.55,
+   28140.2,
+   27868.3,
+   25232.75,
+   24613.5,
+   24121.65
+  ],
+  "last": 1796138100,
+  "above": 1,
+  "below": 6,
+  "file": "165-levels-FINNIFTY-1h-reset-view.jpg"
+ },
+ {
+  "n": 166,
+  "symbol": "FINPIPE",
+  "tf": "1h",
+  "price": 143.78,
+  "lines": [
+   159.85,
+   148.8,
+   146.9,
+   145,
+   142.4,
+   140.4,
+   137.15
+  ],
+  "last": 1796138100,
+  "above": 4,
+  "below": 3,
+  "file": "166-levels-FINPIPE-1h-reset-view.jpg"
+ },
+ {
+  "n": 167,
+  "symbol": "FIRSTCRY",
+  "tf": "1h",
+  "price": 168.29,
+  "lines": [
+   182.4,
+   173.5,
+   171.7,
+   168.85,
+   167.6,
+   165.3,
+   158.6,
+   156.6
+  ],
+  "last": 1796138100,
+  "above": 4,
+  "below": 4,
+  "file": "167-levels-FIRSTCRY-1h-reset-view.jpg"
+ },
+ {
+  "n": 168,
+  "symbol": "FIVESTAR",
+  "tf": "1h",
+  "price": 387.4,
+  "lines": [
+   516.05,
+   458.3,
+   436.7,
+   429.75,
+   418,
+   407.5
+  ],
+  "last": 1796138100,
+  "above": 6,
+  "below": 0,
+  "file": "168-levels-FIVESTAR-1h-reset-view.jpg"
+ },
+ {
+  "n": 169,
+  "symbol": "FLUOROCHEM",
+  "tf": "1h",
+  "price": 4790,
+  "lines": [
+   4965.5,
+   4899,
+   4736.4,
+   4587.4,
+   4534.2,
+   4402,
+   4345.7,
+   4086.7
+  ],
+  "last": 1796138100,
+  "above": 2,
+  "below": 6,
+  "file": "169-levels-FLUOROCHEM-1h-reset-view.jpg"
+ },
+ {
+  "n": 170,
+  "symbol": "FORCEMOT",
+  "tf": "1h",
+  "price": 21600,
+  "lines": [
+   21780,
+   21280,
+   19860,
+   19535,
+   19234,
+   18880,
+   17946,
+   17386,
+   16730,
+   16184
+  ],
+  "last": 1796138100,
+  "above": 1,
+  "below": 9,
+  "file": "170-levels-FORCEMOT-1h-reset-view.jpg"
+ },
+ {
+  "n": 171,
+  "symbol": "FORTIS",
+  "tf": "1h",
+  "price": 825.2,
+  "lines": [
+   839,
+   830.75,
+   819.8,
+   802.4,
+   784,
+   764,
+   755,
+   747.8,
+   726.85,
+   704.95
+  ],
+  "last": 1796138100,
+  "above": 2,
+  "below": 8,
+  "file": "171-levels-FORTIS-1h-reset-view.jpg"
+ },
+ {
+  "n": 172,
+  "symbol": "FSL",
+  "tf": "1h",
+  "price": 278.05,
+  "lines": [
+   319,
+   307.5,
+   299.2,
+   292.25,
+   288.8,
+   273,
+   260.1
+  ],
+  "last": 1796138100,
+  "above": 5,
+  "below": 2,
+  "file": "172-levels-FSL-1h-reset-view.jpg"
+ },
+ {
+  "n": 173,
+  "symbol": "GAIL",
+  "tf": "1h",
+  "price": 190.92,
+  "lines": [
+   192.3,
+   188.5,
+   185.5,
+   184.3,
+   166.3,
+   160.7
+  ],
+  "last": 1796138100,
+  "above": 1,
+  "below": 5,
+  "file": "173-levels-GAIL-1h-reset-view.jpg"
+ },
+ {
+  "n": 174,
+  "symbol": "GESHIP",
+  "tf": "1h",
+  "price": 1625,
+  "lines": [
+   1647,
+   1630,
+   1562.4,
+   1525,
+   1476.7,
+   1460,
+   1413
+  ],
+  "last": 1796138100,
+  "above": 2,
+  "below": 5,
+  "file": "174-levels-GESHIP-1h-reset-view.jpg"
+ },
+ {
+  "n": 175,
+  "symbol": "GICRE",
+  "tf": "1h",
+  "price": 343.4,
+  "lines": [
+   346.5,
+   338.95,
+   335.8,
+   331.85,
+   329.4,
+   319.65,
+   316.05,
+   309
+  ],
+  "last": 1796138100,
+  "above": 1,
+  "below": 7,
+  "file": "175-levels-GICRE-1h-reset-view.jpg"
+ },
+ {
+  "n": 176,
+  "symbol": "GILLETTE",
+  "tf": "1h",
+  "price": 7201,
+  "lines": [
+   7600,
+   7455,
+   7280.5,
+   7176.5,
+   7055,
+   6988
+  ],
+  "last": 1796138100,
+  "above": 3,
+  "below": 3,
+  "file": "176-levels-GILLETTE-1h-reset-view.jpg"
+ },
+ {
+  "n": 177,
+  "symbol": "GLAND",
+  "tf": "1h",
+  "price": 3500.3,
+  "lines": [
+   3449.4,
+   3275.9,
+   3208.7,
+   3035,
+   3000.1,
+   2769.8
+  ],
+  "last": 1796138100,
+  "above": 0,
+  "below": 6,
+  "file": "177-levels-GLAND-1h-reset-view.jpg"
+ },
+ {
+  "n": 178,
+  "symbol": "GLAXO",
+  "tf": "1h",
+  "price": 2866,
+  "lines": [
+   2886.1,
+   2821,
+   2741,
+   2636.5,
+   2489.3,
+   2344.1
+  ],
+  "last": 1796138100,
+  "above": 1,
+  "below": 5,
+  "file": "178-levels-GLAXO-1h-reset-view.jpg"
+ },
+ {
+  "n": 179,
+  "symbol": "GLENMARK",
+  "tf": "1h",
+  "price": 2915,
+  "lines": [
+   2779,
+   2601.9,
+   2530.3,
+   2365.5,
+   2133,
+   2101.6
+  ],
+  "last": 1796138100,
+  "above": 0,
+  "below": 6,
+  "file": "179-levels-GLENMARK-1h-reset-view.jpg"
+ },
+ {
+  "n": 180,
+  "symbol": "GMDCLTD",
+  "tf": "1h",
+  "price": 458.75,
+  "lines": [
+   505.5,
+   478.9,
+   465.65,
+   457,
+   450.45,
+   418.15,
+   394.55
+  ],
+  "last": 1796138100,
+  "above": 3,
+  "below": 4,
+  "file": "180-levels-GMDCLTD-1h-reset-view.jpg"
+ },
+ {
+  "n": 181,
+  "symbol": "GMRAIRPORT",
+  "tf": "1h",
+  "price": 100.02,
+  "lines": [
+   106.95,
+   104.2,
+   102.75,
+   101,
+   98.6,
+   97.7,
+   90.5,
+   88.65,
+   85.35,
+   84.2
+  ],
+  "last": 1796138100,
+  "above": 4,
+  "below": 6,
+  "file": "181-levels-GMRAIRPORT-1h-reset-view.jpg"
+ },
+ {
+  "n": 182,
+  "symbol": "GODFRYPHLP",
+  "tf": "1h",
+  "price": 1873,
+  "lines": [
+   1964.7,
+   1930,
+   1890.4,
+   1830.5,
+   1806.1,
+   1783.1,
+   1766.5,
+   1723,
+   1670,
+   1641.2
+  ],
+  "last": 1796138100,
+  "above": 3,
+  "below": 7,
+  "file": "182-levels-GODFRYPHLP-1h-reset-view.jpg"
+ },
+ {
+  "n": 183,
+  "symbol": "GODIGIT",
+  "tf": "1h",
+  "price": 246,
+  "lines": [
+   293.6,
+   282.5,
+   272.9,
+   265.55,
+   260.6,
+   253.9,
+   244.85,
+   241.85,
+   234.65
+  ],
+  "last": 1796138100,
+  "above": 6,
+  "below": 3,
+  "file": "183-levels-GODIGIT-1h-reset-view.jpg"
+ },
+ {
+  "n": 184,
+  "symbol": "GODREJAGRO",
+  "tf": "1h",
+  "price": 600,
+  "lines": [
+   645,
+   623.2,
+   606.15,
+   591.1,
+   572.75,
+   561.25,
+   550.35
+  ],
+  "last": 1796138100,
+  "above": 3,
+  "below": 4,
+  "file": "184-levels-GODREJAGRO-1h-reset-view.jpg"
+ },
+ {
+  "n": 185,
+  "symbol": "GODREJCP",
+  "tf": "1h",
+  "price": 934.4,
+  "lines": [
+   963,
+   938.15,
+   927,
+   911.85,
+   879.05,
+   863.5,
+   854.9,
+   842.75,
+   837,
+   777.2
+  ],
+  "last": 1796138100,
+  "above": 2,
+  "below": 8,
+  "file": "185-levels-GODREJCP-1h-reset-view.jpg"
+ },
+ {
+  "n": 186,
+  "symbol": "GODREJIND",
+  "tf": "1h",
+  "price": 1086.4,
+  "lines": [
+   1177.8,
+   1100,
+   1076.5,
+   1010.35,
+   952,
+   890
+  ],
+  "last": 1796138100,
+  "above": 2,
+  "below": 4,
+  "file": "186-levels-GODREJIND-1h-reset-view.jpg"
+ },
+ {
+  "n": 187,
+  "symbol": "GODREJPROP",
+  "tf": "1h",
+  "price": 1930.1,
+  "lines": [
+   2045,
+   2003.6,
+   1959.2,
+   1848.6,
+   1825.2,
+   1575.2,
+   1524.2,
+   1468.4
+  ],
+  "last": 1796138100,
+  "above": 3,
+  "below": 5,
+  "file": "187-levels-GODREJPROP-1h-reset-view.jpg"
+ },
+ {
+  "n": 188,
+  "symbol": "GOLD",
+  "tf": "1h",
+  "price": 123873,
+  "lines": [
+   151700,
+   146109,
+   144400,
+   142450,
+   140415,
+   137587,
+   125178,
+   122910,
+   121478,
+   117906
+  ],
+  "last": 1796155200,
+  "above": 7,
+  "below": 3,
+  "file": "188-levels-GOLD-1h-reset-view.jpg"
+ },
+ {
+  "n": 189,
+  "symbol": "GOLDBEES",
+  "tf": "1h",
+  "price": 102.58,
+  "lines": [
+   123,
+   120.5,
+   119.05,
+   117.8,
+   115.25,
+   104.15,
+   103.6,
+   101.3,
+   99.9
+  ],
+  "last": 1796138100,
+  "above": 7,
+  "below": 2,
+  "file": "189-levels-GOLDBEES-1h-reset-view.jpg"
+ },
+ {
+  "n": 190,
+  "symbol": "GPIL",
+  "tf": "1h",
+  "price": 208.2,
+  "lines": [
+   235.05,
+   224,
+   214.5,
+   199.8,
+   190.25
+  ],
+  "last": 1796138100,
+  "above": 3,
+  "below": 2,
+  "file": "190-levels-GPIL-1h-reset-view.jpg"
+ },
+ {
+  "n": 191,
+  "symbol": "GRANULES",
+  "tf": "1h",
+  "price": 823,
+  "lines": [
+   862.7,
+   849,
+   830,
+   820,
+   805,
+   791,
+   768.2
+  ],
+  "last": 1796138100,
+  "above": 3,
+  "below": 4,
+  "file": "191-levels-GRANULES-1h-reset-view.jpg"
+ },
+ {
+  "n": 192,
+  "symbol": "GRAPHITE",
+  "tf": "1h",
+  "price": 813,
+  "lines": [
+   828.5,
+   778.15,
+   760,
+   715.5,
+   677.1
+  ],
+  "last": 1796138100,
+  "above": 1,
+  "below": 4,
+  "file": "192-levels-GRAPHITE-1h-reset-view.jpg"
+ },
+ {
+  "n": 193,
+  "symbol": "GRASIM",
+  "tf": "1h",
+  "price": 3153.6,
+  "lines": [
+   3224.4,
+   3110,
+   3060.2,
+   3037.8,
+   3012.1,
+   2854,
+   2828.2
+  ],
+  "last": 1796138100,
+  "above": 1,
+  "below": 6,
+  "file": "193-levels-GRASIM-1h-reset-view.jpg"
+ },
+ {
+  "n": 194,
+  "symbol": "GRAVITA",
+  "tf": "1h",
+  "price": 1514.1,
+  "lines": [
+   1546.8,
+   1480.9,
+   1447.2,
+   1437,
+   1371.9,
+   1361.7,
+   1316.2,
+   1300
+  ],
+  "last": 1796138100,
+  "above": 1,
+  "below": 7,
+  "file": "194-levels-GRAVITA-1h-reset-view.jpg"
+ },
+ {
+  "n": 195,
+  "symbol": "GRSE",
+  "tf": "1h",
+  "price": 2229,
+  "lines": [
+   2274.2,
+   2249,
+   2179,
+   2144.4,
+   2062.2,
+   2003.1,
+   1842
+  ],
+  "last": 1796138100,
+  "above": 2,
+  "below": 5,
+  "file": "195-levels-GRSE-1h-reset-view.jpg"
+ },
+ {
+  "n": 196,
+  "symbol": "GUJENERGY",
+  "tf": "1h",
+  "price": 254.02,
+  "lines": [
+   245.95,
+   229.5,
+   226.7,
+   224,
+   218.95,
+   215.5,
+   213.1,
+   206.35
+  ],
+  "last": 1796138100,
+  "above": 0,
+  "below": 8,
+  "file": "196-levels-GUJENERGY-1h-reset-view.jpg"
+ },
+ {
+  "n": 197,
+  "symbol": "GVT&D",
+  "tf": "1h",
+  "price": 4455,
+  "lines": [
+   4518,
+   4367.2,
+   4290,
+   4221,
+   4144,
+   4091.3,
+   4025,
+   3885,
+   3533.4
+  ],
+  "last": 1796138100,
+  "above": 1,
+  "below": 8,
+  "file": "197-levels-GVTandD-1h-reset-view.jpg"
+ },
+ {
+  "n": 198,
+  "symbol": "HAL",
+  "tf": "1h",
+  "price": 5410,
+  "lines": [
+   5321,
+   4905,
+   4841.2,
+   4736.6,
+   4644.1,
+   4590
+  ],
+  "last": 1796138100,
+  "above": 0,
+  "below": 6,
+  "file": "198-levels-HAL-1h-reset-view.jpg"
+ },
+ {
+  "n": 199,
+  "symbol": "HAPPSTMNDS",
+  "tf": "1h",
+  "price": 287.1,
+  "lines": [
+   349.6,
+   338.35,
+   322.9,
+   317.95,
+   314.5,
+   309.05,
+   294.55,
+   290.5,
+   279,
+   271.55
+  ],
+  "last": 1796138100,
+  "above": 8,
+  "below": 2,
+  "file": "199-levels-HAPPSTMNDS-1h-reset-view.jpg"
+ },
+ {
+  "n": 200,
+  "symbol": "HAVELLS",
+  "tf": "1h",
+  "price": 1118.7,
+  "lines": [
+   1219.5,
+   1185,
+   1153,
+   1141.5,
+   1129.8,
+   1115,
+   1048.2,
+   1018,
+   999.2
+  ],
+  "last": 1796138100,
+  "above": 5,
+  "below": 4,
+  "file": "200-levels-HAVELLS-1h-reset-view.jpg"
+ },
+ {
+  "n": 201,
+  "symbol": "HBLENGINE",
+  "tf": "1h",
+  "price": 752.05,
+  "lines": [
+   863.8,
+   834.85,
+   825.95,
+   813,
+   771.8,
+   737.9,
+   726.35,
+   714.75,
+   701
+  ],
+  "last": 1796138100,
+  "above": 5,
+  "below": 4,
+  "file": "201-levels-HBLENGINE-1h-reset-view.jpg"
+ },
+ {
+  "n": 202,
+  "symbol": "HCLTECH",
+  "tf": "1h",
+  "price": 1433.6,
+  "lines": [
+   1468.6,
+   1450.7,
+   1410.2,
+   1395.3,
+   1363.6,
+   1309.4,
+   1175
+  ],
+  "last": 1796138100,
+  "above": 2,
+  "below": 5,
+  "file": "202-levels-HCLTECH-1h-reset-view.jpg"
+ },
+ {
+  "n": 203,
+  "symbol": "HDFCAMC",
+  "tf": "1h",
+  "price": 2641,
+  "lines": [
+   2758.7,
+   2728.8,
+   2670,
+   2611,
+   2589.5,
+   2215.6
+  ],
+  "last": 1796138100,
+  "above": 3,
+  "below": 3,
+  "file": "203-levels-HDFCAMC-1h-reset-view.jpg"
+ },
+ {
+  "n": 204,
+  "symbol": "HDFCBANK",
+  "tf": "1h",
+  "price": 868.05,
+  "lines": [
+   871.6,
+   861.1,
+   814.05,
+   798,
+   692.2,
+   669.2
+  ],
+  "last": 1796138100,
+  "above": 1,
+  "below": 5,
+  "file": "204-levels-HDFCBANK-1h-reset-view.jpg"
+ },
+ {
+  "n": 205,
+  "symbol": "HDFCLIFE",
+  "tf": "1h",
+  "price": 592.25,
+  "lines": [
+   608.9,
+   603,
+   594.25,
+   585.4,
+   574.3,
+   567.65,
+   552.95,
+   511.5
+  ],
+  "last": 1796138100,
+  "above": 3,
+  "below": 5,
+  "file": "205-levels-HDFCLIFE-1h-reset-view.jpg"
+ },
+ {
+  "n": 206,
+  "symbol": "HEG",
+  "tf": "1h",
+  "price": 328,
+  "lines": [
+   311,
+   281.5,
+   275,
+   260,
+   244.9,
+   191.7
+  ],
+  "last": 1796138100,
+  "above": 0,
+  "below": 6,
+  "file": "206-levels-HEG-1h-reset-view.jpg"
+ },
+ {
+  "n": 207,
+  "symbol": "HEROMOTOCO",
+  "tf": "1h",
+  "price": 5450,
+  "lines": [
+   5848,
+   5732,
+   5595.5,
+   5535.5,
+   5485,
+   5385,
+   5288,
+   5202.5,
+   5051.5,
+   4825
+  ],
+  "last": 1796138100,
+  "above": 5,
+  "below": 5,
+  "file": "207-levels-HEROMOTOCO-1h-reset-view.jpg"
+ },
+ {
+  "n": 208,
+  "symbol": "HEXT",
+  "tf": "1h",
+  "price": 484.95,
+  "lines": [
+   609.65,
+   587.3,
+   573.25,
+   554,
+   527.7,
+   506.9,
+   472
+  ],
+  "last": 1796138100,
+  "above": 6,
+  "below": 1,
+  "file": "208-levels-HEXT-1h-reset-view.jpg"
+ },
+ {
+  "n": 209,
+  "symbol": "HFCL",
+  "tf": "1h",
+  "price": 178,
+  "lines": [
+   282.25,
+   268.6,
+   258.3,
+   255.25,
+   252,
+   245.5,
+   228.15,
+   217,
+   175.1,
+   158.55
+  ],
+  "last": 1796138100,
+  "above": 8,
+  "below": 2,
+  "file": "209-levels-HFCL-1h-reset-view.jpg"
+ },
+ {
+  "n": 210,
+  "symbol": "HINDALCO",
+  "tf": "1h",
+  "price": 910.3,
+  "lines": [
+   971,
+   950,
+   934.3,
+   927.3,
+   913.1,
+   901.65,
+   894.35,
+   886.8,
+   879.5,
+   851.1
+  ],
+  "last": 1796138100,
+  "above": 5,
+  "below": 5,
+  "file": "210-levels-HINDALCO-1h-reset-view.jpg"
+ },
+ {
+  "n": 211,
+  "symbol": "HINDCOPPER",
+  "tf": "1h",
+  "price": 415.55,
+  "lines": [
+   478.85,
+   462,
+   435.45,
+   426.55,
+   421,
+   411.05,
+   407.05,
+   398,
+   393.4
+  ],
+  "last": 1796138100,
+  "above": 5,
+  "below": 4,
+  "file": "211-levels-HINDCOPPER-1h-reset-view.jpg"
+ },
+ {
+  "n": 212,
+  "symbol": "HINDPETRO",
+  "tf": "1h",
+  "price": 383.9,
+  "lines": [
+   404.6,
+   400,
+   391,
+   387.9,
+   382.35,
+   369.5,
+   352.3,
+   338.8,
+   329.6,
+   323.25
+  ],
+  "last": 1796138100,
+  "above": 4,
+  "below": 6,
+  "file": "212-levels-HINDPETRO-1h-reset-view.jpg"
+ },
+ {
+  "n": 213,
+  "symbol": "HINDUNILVR",
+  "tf": "1h",
+  "price": 2176,
+  "lines": [
+   2190.1,
+   2153.8,
+   2136.4,
+   2015.6,
+   1953.5,
+   1840.4,
+   1814.4,
+   1758.4
+  ],
+  "last": 1796138100,
+  "above": 1,
+  "below": 7,
+  "file": "213-levels-HINDUNILVR-1h-reset-view.jpg"
+ },
+ {
+  "n": 214,
+  "symbol": "HINDZINC",
+  "tf": "1h",
+  "price": 544.1,
+  "lines": [
+   582.6,
+   574,
+   557.95,
+   552.8,
+   546.2,
+   537.75,
+   531.1,
+   526.75,
+   513.25,
+   492.5
+  ],
+  "last": 1796138100,
+  "above": 5,
+  "below": 5,
+  "file": "214-levels-HINDZINC-1h-reset-view.jpg"
+ },
+ {
+  "n": 215,
+  "symbol": "HOMEFIRST",
+  "tf": "1h",
+  "price": 979,
+  "lines": [
+   1125,
+   1097.7,
+   1085.4,
+   1060,
+   1047.6,
+   998.8
+  ],
+  "last": 1796138100,
+  "above": 6,
+  "below": 0,
+  "file": "215-levels-HOMEFIRST-1h-reset-view.jpg"
+ },
+ {
+  "n": 216,
+  "symbol": "HONASA",
+  "tf": "1h",
+  "price": 526.7,
+  "lines": [
+   554.95,
+   533.9,
+   516.95,
+   507.75,
+   492,
+   473.05,
+   415.3
+  ],
+  "last": 1796138100,
+  "above": 2,
+  "below": 5,
+  "file": "216-levels-HONASA-1h-reset-view.jpg"
+ },
+ {
+  "n": 217,
+  "symbol": "HONAUT",
+  "tf": "1h",
+  "price": 29575,
+  "lines": [
+   33020,
+   30820,
+   29990,
+   28940
+  ],
+  "last": 1796138100,
+  "above": 3,
+  "below": 1,
+  "file": "217-levels-HONAUT-1h-reset-view.jpg"
+ },
+ {
+  "n": 218,
+  "symbol": "HSCL",
+  "tf": "1h",
+  "price": 546,
+  "lines": [
+   669.9,
+   664.45,
+   608.7,
+   586.45,
+   557,
+   542.4,
+   535,
+   520.15,
+   484.15
+  ],
+  "last": 1796138100,
+  "above": 5,
+  "below": 4,
+  "file": "218-levels-HSCL-1h-reset-view.jpg"
+ },
+ {
+  "n": 219,
+  "symbol": "HUDCO",
+  "tf": "1h",
+  "price": 156.25,
+  "lines": [
+   174.75,
+   165.9,
+   162.95,
+   153.65,
+   144.7,
+   142.25
+  ],
+  "last": 1796138100,
+  "above": 3,
+  "below": 3,
+  "file": "219-levels-HUDCO-1h-reset-view.jpg"
+ },
+ {
+  "n": 220,
+  "symbol": "HYUNDAI",
+  "tf": "1h",
+  "price": 1980,
+  "lines": [
+   2247.7,
+   2156.4,
+   2103.9,
+   2025,
+   2007,
+   1965.6,
+   1923.4,
+   1898,
+   1857.4,
+   1827
+  ],
+  "last": 1796138100,
+  "above": 5,
+  "below": 5,
+  "file": "220-levels-HYUNDAI-1h-reset-view.jpg"
+ },
+ {
+  "n": 221,
+  "symbol": "ICICIBANK",
+  "tf": "1h",
+  "price": 1646,
+  "lines": [
+   1685.1,
+   1661.1,
+   1652,
+   1639.8,
+   1584.9,
+   1566.1,
+   1412.1,
+   1375.2,
+   1361.4,
+   1329.4
+  ],
+  "last": 1796138100,
+  "above": 3,
+  "below": 7,
+  "file": "221-levels-ICICIBANK-1h-reset-view.jpg"
+ },
+ {
+  "n": 222,
+  "symbol": "ICICIGI",
+  "tf": "1h",
+  "price": 1730.4,
+  "lines": [
+   1786,
+   1762.3,
+   1697,
+   1677.3,
+   1646.5,
+   1620,
+   1579.3,
+   1533
+  ],
+  "last": 1796138100,
+  "above": 2,
+  "below": 6,
+  "file": "222-levels-ICICIGI-1h-reset-view.jpg"
+ },
+ {
+  "n": 223,
+  "symbol": "ICICIPRULI",
+  "tf": "1h",
+  "price": 492.2,
+  "lines": [
+   499,
+   485.6,
+   469.3,
+   465.2,
+   452.55,
+   440.65,
+   435.2,
+   413.45,
+   402.8
+  ],
+  "last": 1796138100,
+  "above": 1,
+  "below": 8,
+  "file": "223-levels-ICICIPRULI-1h-reset-view.jpg"
+ },
+ {
+  "n": 224,
+  "symbol": "IDBI",
+  "tf": "1h",
+  "price": 76.44,
+  "lines": [
+   93.6,
+   91.95,
+   89.85,
+   84.45,
+   83.55,
+   81.3,
+   79.2,
+   78.6,
+   75.7
+  ],
+  "last": 1796138100,
+  "above": 8,
+  "below": 1,
+  "file": "224-levels-IDBI-1h-reset-view.jpg"
+ },
+ {
+  "n": 225,
+  "symbol": "IDFCFIRSTB",
+  "tf": "1h",
+  "price": 87.91,
+  "lines": [
+   88.95,
+   86.5,
+   82.15,
+   79.55,
+   78.1,
+   71.15,
+   69.5
+  ],
+  "last": 1796138100,
+  "above": 1,
+  "below": 6,
+  "file": "225-levels-IDFCFIRSTB-1h-reset-view.jpg"
+ },
+ {
+  "n": 226,
+  "symbol": "IEX",
+  "tf": "1h",
+  "price": 110.8,
+  "lines": [
+   117.75,
+   114.8,
+   113.3,
+   112,
+   110.35,
+   108.5,
+   99.5
+  ],
+  "last": 1796138100,
+  "above": 4,
+  "below": 3,
+  "file": "226-levels-IEX-1h-reset-view.jpg"
+ },
+ {
+  "n": 227,
+  "symbol": "IFCI",
+  "tf": "1h",
+  "price": 57.18,
+  "lines": [
+   72.2,
+   64.7,
+   62.9,
+   62,
+   61.1,
+   59.15,
+   58.4,
+   56.85,
+   54.2
+  ],
+  "last": 1796138100,
+  "above": 7,
+  "below": 2,
+  "file": "227-levels-IFCI-1h-reset-view.jpg"
+ },
+ {
+  "n": 228,
+  "symbol": "IGIL",
+  "tf": "1h",
+  "price": 470.8,
+  "lines": [
+   489.4,
+   481,
+   426.45,
+   418,
+   386.4,
+   372.6,
+   304.1
+  ],
+  "last": 1796138100,
+  "above": 2,
+  "below": 5,
+  "file": "228-levels-IGIL-1h-reset-view.jpg"
+ },
+ {
+  "n": 229,
+  "symbol": "IGL",
+  "tf": "1h",
+  "price": 152.47,
+  "lines": [
+   155.95,
+   147.35,
+   146.35,
+   140.35,
+   138,
+   125.65
+  ],
+  "last": 1796138100,
+  "above": 1,
+  "below": 5,
+  "file": "229-levels-IGL-1h-reset-view.jpg"
+ },
+ {
+  "n": 230,
+  "symbol": "IIFL",
+  "tf": "1h",
+  "price": 570.05,
+  "lines": [
+   694.4,
+   682,
+   628.5,
+   616.7,
+   538.55,
+   512.7
+  ],
+  "last": 1796138100,
+  "above": 4,
+  "below": 2,
+  "file": "230-levels-IIFL-1h-reset-view.jpg"
+ },
+ {
+  "n": 231,
+  "symbol": "IKS",
+  "tf": "1h",
+  "price": 1602,
+  "lines": [
+   1799.1,
+   1770,
+   1724.9,
+   1695.9,
+   1676.9,
+   1660,
+   1632,
+   1585.6,
+   1558.5
+  ],
+  "last": 1796138100,
+  "above": 7,
+  "below": 2,
+  "file": "231-levels-IKS-1h-reset-view.jpg"
+ },
+ {
+  "n": 232,
+  "symbol": "INDGN",
+  "tf": "1h",
+  "price": 665.5,
+  "lines": [
+   675,
+   663.25,
+   646.75,
+   600,
+   572.2,
+   561.55
+  ],
+  "last": 1796138100,
+  "above": 1,
+  "below": 5,
+  "file": "232-levels-INDGN-1h-reset-view.jpg"
+ },
+ {
+  "n": 233,
+  "symbol": "INDHOTEL",
+  "tf": "1h",
+  "price": 918,
+  "lines": [
+   925.75,
+   897.85,
+   882.9,
+   877.3,
+   865.4,
+   775.2,
+   764.45,
+   708.1
+  ],
+  "last": 1796138100,
+  "above": 1,
+  "below": 7,
+  "file": "233-levels-INDHOTEL-1h-reset-view.jpg"
+ },
+ {
+  "n": 234,
+  "symbol": "INDIACEM",
+  "tf": "1h",
+  "price": 314.2,
+  "lines": [
+   353.2,
+   349.85,
+   337,
+   332.05,
+   321.65,
+   317.55,
+   310.4,
+   303.15,
+   291.1
+  ],
+  "last": 1796138100,
+  "above": 6,
+  "below": 3,
+  "file": "234-levels-INDIACEM-1h-reset-view.jpg"
+ },
+ {
+  "n": 235,
+  "symbol": "INDIAMART",
+  "tf": "1h",
+  "price": 1562.3,
+  "lines": [
+   1648.9,
+   1633.2,
+   1619,
+   1600,
+   1580.2,
+   1553.8,
+   1537.6,
+   1512.7,
+   1469
+  ],
+  "last": 1796138100,
+  "above": 5,
+  "below": 4,
+  "file": "235-levels-INDIAMART-1h-reset-view.jpg"
+ },
+ {
+  "n": 236,
+  "symbol": "INDIANB",
+  "tf": "1h",
+  "price": 927.25,
+  "lines": [
+   961.15,
+   951.95,
+   920.15,
+   834.5,
+   816.8,
+   807.8
+  ],
+  "last": 1796138100,
+  "above": 2,
+  "below": 4,
+  "file": "236-levels-INDIANB-1h-reset-view.jpg"
+ },
+ {
+  "n": 237,
+  "symbol": "INDIAVIX",
+  "tf": "1h",
+  "price": 15.8,
+  "lines": [
+   18.5,
+   18,
+   16.85,
+   16.2,
+   15.9,
+   15.55,
+   15.25,
+   15.05,
+   14.45,
+   11.6
+  ],
+  "last": 1796138100,
+  "above": 5,
+  "below": 5,
+  "file": "237-levels-INDIAVIX-1h-reset-view.jpg"
+ },
+ {
+  "n": 238,
+  "symbol": "INDIGO",
+  "tf": "1h",
+  "price": 5644,
+  "lines": [
+   5730,
+   5507,
+   5409,
+   4976,
+   4870,
+   4679.6,
+   4635.4,
+   4464.4
+  ],
+  "last": 1796138100,
+  "above": 1,
+  "below": 7,
+  "file": "238-levels-INDIGO-1h-reset-view.jpg"
+ },
+ {
+  "n": 239,
+  "symbol": "INDUSINDBK",
+  "tf": "1h",
+  "price": 961.05,
+  "lines": [
+   1004.6,
+   973.95,
+   948.45,
+   935.65,
+   906,
+   886.7,
+   832.6
+  ],
+  "last": 1796138100,
+  "above": 2,
+  "below": 5,
+  "file": "239-levels-INDUSINDBK-1h-reset-view.jpg"
+ },
+ {
+  "n": 240,
+  "symbol": "INDUSTOWER",
+  "tf": "1h",
+  "price": 386.45,
+  "lines": [
+   402.5,
+   398.2,
+   389.8,
+   384.55,
+   380,
+   376.2,
+   373
+  ],
+  "last": 1796138100,
+  "above": 3,
+  "below": 4,
+  "file": "240-levels-INDUSTOWER-1h-reset-view.jpg"
+ },
+ {
+  "n": 241,
+  "symbol": "INFY",
+  "tf": "1h",
+  "price": 1176.7,
+  "lines": [
+   1194.7,
+   1151.3,
+   1129.3,
+   1122.4,
+   1103.4,
+   1038.05,
+   997
+  ],
+  "last": 1796138100,
+  "above": 1,
+  "below": 6,
+  "file": "241-levels-INFY-1h-reset-view.jpg"
+ },
+ {
+  "n": 242,
+  "symbol": "INOXINDIA",
+  "tf": "1h",
+  "price": 2280,
+  "lines": [
+   2322.8,
+   2265.3,
+   2074.8,
+   1978,
+   1925.4,
+   1892.5,
+   1815.5
+  ],
+  "last": 1796138100,
+  "above": 1,
+  "below": 6,
+  "file": "242-levels-INOXINDIA-1h-reset-view.jpg"
+ },
+ {
+  "n": 243,
+  "symbol": "INOXWIND",
+  "tf": "1h",
+  "price": 53.98,
+  "lines": [
+   70.9,
+   68.4,
+   66.35,
+   65.45,
+   62.6,
+   54.2,
+   52.5
+  ],
+  "last": 1796138100,
+  "above": 6,
+  "below": 1,
+  "file": "243-levels-INOXWIND-1h-reset-view.jpg"
+ },
+ {
+  "n": 244,
+  "symbol": "INTELLECT",
+  "tf": "1h",
+  "price": 572.4,
+  "lines": [
+   654,
+   609.55,
+   593.5,
+   559.05,
+   478
+  ],
+  "last": 1796138100,
+  "above": 3,
+  "below": 2,
+  "file": "244-levels-INTELLECT-1h-reset-view.jpg"
+ },
+ {
+  "n": 245,
+  "symbol": "IOB",
+  "tf": "1h",
+  "price": 31.16,
+  "lines": [
+   32.8,
+   32.3,
+   31.95,
+   31.5,
+   31,
+   30.5,
+   30.2,
+   28.6,
+   28.3
+  ],
+  "last": 1796138100,
+  "above": 4,
+  "below": 5,
+  "file": "245-levels-IOB-1h-reset-view.jpg"
+ },
+ {
+  "n": 246,
+  "symbol": "IOC",
+  "tf": "1h",
+  "price": 143.59,
+  "lines": [
+   151.85,
+   150.4,
+   147.8,
+   146.2,
+   142.9,
+   128.1,
+   124.9
+  ],
+  "last": 1796138100,
+  "above": 4,
+  "below": 3,
+  "file": "246-levels-IOC-1h-reset-view.jpg"
+ },
+ {
+  "n": 247,
+  "symbol": "IPCALAB",
+  "tf": "1h",
+  "price": 1732.2,
+  "lines": [
+   1991.7,
+   1952,
+   1930,
+   1890.5,
+   1817.1,
+   1779,
+   1458.4
+  ],
+  "last": 1796138100,
+  "above": 6,
+  "below": 1,
+  "file": "247-levels-IPCALAB-1h-reset-view.jpg"
+ },
+ {
+  "n": 248,
+  "symbol": "IRB",
+  "tf": "1h",
+  "price": 17.22,
+  "lines": [
+   19.15,
+   18.85,
+   18.2,
+   17.85,
+   17.5,
+   17.1,
+   16.55,
+   16.1,
+   15.7
+  ],
+  "last": 1796138100,
+  "above": 5,
+  "below": 4,
+  "file": "248-levels-IRB-1h-reset-view.jpg"
+ },
+ {
+  "n": 249,
+  "symbol": "IRCON",
+  "tf": "1h",
+  "price": 110.9,
+  "lines": [
+   119,
+   111.7,
+   110.5,
+   108.5,
+   107.15,
+   104.35,
+   102.65,
+   96.1
+  ],
+  "last": 1796138100,
+  "above": 2,
+  "below": 6,
+  "file": "249-levels-IRCON-1h-reset-view.jpg"
+ },
+ {
+  "n": 250,
+  "symbol": "IRCTC",
+  "tf": "1h",
+  "price": 457.6,
+  "lines": [
+   486.4,
+   470.35,
+   466.75,
+   452.8,
+   447.7,
+   441.05,
+   436.9
+  ],
+  "last": 1796138100,
+  "above": 3,
+  "below": 4,
+  "file": "250-levels-IRCTC-1h-reset-view.jpg"
+ },
+ {
+  "n": 251,
+  "symbol": "IREDA",
+  "tf": "1h",
+  "price": 126.53,
+  "lines": [
+   133.6,
+   129.05,
+   127.8,
+   123.3,
+   119.7,
+   116,
+   110.4,
+   108,
+   103.6,
+   98.9
+  ],
+  "last": 1796138100,
+  "above": 3,
+  "below": 7,
+  "file": "251-levels-IREDA-1h-reset-view.jpg"
+ },
+ {
+  "n": 252,
+  "symbol": "IRFC",
+  "tf": "1h",
+  "price": 82.2,
+  "lines": [
+   89.95,
+   85.1,
+   83.95,
+   83.35,
+   81.9,
+   81.2,
+   80.55,
+   77.3,
+   75.2,
+   73.05
+  ],
+  "last": 1796138100,
+  "above": 4,
+  "below": 6,
+  "file": "252-levels-IRFC-1h-reset-view.jpg"
+ },
+ {
+  "n": 253,
+  "symbol": "ITC",
+  "tf": "1h",
+  "price": 308.25,
+  "lines": [
+   313.05,
+   310.9,
+   303.65,
+   272.1,
+   268.05,
+   254.3
+  ],
+  "last": 1796138100,
+  "above": 2,
+  "below": 4,
+  "file": "253-levels-ITC-1h-reset-view.jpg"
+ },
+ {
+  "n": 254,
+  "symbol": "ITCHOTELS",
+  "tf": "1h",
+  "price": 201.94,
+  "lines": [
+   205.9,
+   203,
+   199.6,
+   179.85,
+   173.95,
+   172.5,
+   163.05,
+   154.35
+  ],
+  "last": 1796138100,
+  "above": 2,
+  "below": 6,
+  "file": "254-levels-ITCHOTELS-1h-reset-view.jpg"
+ },
+ {
+  "n": 255,
+  "symbol": "ITI",
+  "tf": "1h",
+  "price": 260.5,
+  "lines": [
+   284.95,
+   280,
+   276.8,
+   270.25,
+   258.2,
+   252.3,
+   245.15,
+   214.4,
+   210.75
+  ],
+  "last": 1796138100,
+  "above": 4,
+  "below": 5,
+  "file": "255-levels-ITI-1h-reset-view.jpg"
+ },
+ {
+  "n": 256,
+  "symbol": "JBMA",
+  "tf": "1h",
+  "price": 472.25,
+  "lines": [
+   545.85,
+   533.95,
+   516.9,
+   511.95,
+   503.1,
+   497.6,
+   477.45,
+   465.45
+  ],
+  "last": 1796138100,
+  "above": 7,
+  "below": 1,
+  "file": "256-levels-JBMA-1h-reset-view.jpg"
+ },
+ {
+  "n": 257,
+  "symbol": "JIOFIN",
+  "tf": "1h",
+  "price": 223.36,
+  "lines": [
+   233.5,
+   230.7,
+   228.5,
+   226.8,
+   222.1,
+   217.6,
+   212.5,
+   204.15
+  ],
+  "last": 1796138100,
+  "above": 4,
+  "below": 4,
+  "file": "257-levels-JIOFIN-1h-reset-view.jpg"
+ },
+ {
+  "n": 258,
+  "symbol": "JKCEMENT",
+  "tf": "1h",
+  "price": 5450,
+  "lines": [
+   5587.5,
+   5416.7,
+   5341.4,
+   5134.7,
+   5029.9,
+   4857,
+   4693
+  ],
+  "last": 1796138100,
+  "above": 1,
+  "below": 6,
+  "file": "258-levels-JKCEMENT-1h-reset-view.jpg"
+ },
+ {
+  "n": 259,
+  "symbol": "JSWDULUX",
+  "tf": "1h",
+  "price": 280,
+  "lines": [
+   315,
+   305,
+   300,
+   283.9,
+   281,
+   270.2,
+   265.3,
+   257.15
+  ],
+  "last": 1796138100,
+  "above": 5,
+  "below": 3,
+  "file": "259-levels-JSWDULUX-1h-reset-view.jpg"
+ },
+ {
+  "n": 260,
+  "symbol": "JSWSTEEL",
+  "tf": "1h",
+  "price": 1333.4,
+  "lines": [
+   1366.7,
+   1350.4,
+   1312,
+   1284.2,
+   1231,
+   1158
+  ],
+  "last": 1796138100,
+  "above": 2,
+  "below": 4,
+  "file": "260-levels-JSWSTEEL-1h-reset-view.jpg"
+ },
+ {
+  "n": 261,
+  "symbol": "KOTAKBANK",
+  "tf": "1h",
+  "price": 519.7,
+  "lines": [
+   525.2,
+   521.5,
+   513,
+   499.8,
+   456.35,
+   433.75,
+   427.7
+  ],
+  "last": 1796138100,
+  "above": 2,
+  "below": 5,
+  "file": "261-levels-KOTAKBANK-1h-reset-view.jpg"
+ },
+ {
+  "n": 262,
+  "symbol": "LALPATHLAB",
+  "tf": "1h",
+  "price": 2000,
+  "lines": [
+   2065,
+   2045,
+   1987.7,
+   1940,
+   1887.1,
+   1797.8
+  ],
+  "last": 1796138100,
+  "above": 2,
+  "below": 4,
+  "file": "262-levels-LALPATHLAB-1h-reset-view.jpg"
+ },
+ {
+  "n": 263,
+  "symbol": "LT",
+  "tf": "1h",
+  "price": 4132.4,
+  "lines": [
+   4259,
+   4200,
+   4177.5,
+   4115,
+   3996.1,
+   3765.6,
+   3596.8
+  ],
+  "last": 1796138100,
+  "above": 3,
+  "below": 4,
+  "file": "263-levels-LT-1h-reset-view.jpg"
+ },
+ {
+  "n": 264,
+  "symbol": "MAFANG",
+  "tf": "1h",
+  "price": 244,
+  "lines": [
+   302.95,
+   287.8,
+   279.25,
+   266.05,
+   258.3,
+   245.7,
+   236.55,
+   225.4,
+   217.55,
+   207.25
+  ],
+  "last": 1796138100,
+  "above": 6,
+  "below": 4,
+  "file": "264-levels-MAFANG-1h-reset-view.jpg"
+ },
+ {
+  "n": 265,
+  "symbol": "MAHABANK",
+  "tf": "1h",
+  "price": 99.72,
+  "lines": [
+   101.4,
+   99,
+   96.95,
+   95.7,
+   93.8,
+   78.75,
+   72.75
+  ],
+  "last": 1796138100,
+  "above": 1,
+  "below": 6,
+  "file": "265-levels-MAHABANK-1h-reset-view.jpg"
+ },
+ {
+  "n": 266,
+  "symbol": "MAPMYINDIA",
+  "tf": "1h",
+  "price": 795,
+  "lines": [
+   970.85,
+   937.95,
+   917,
+   902,
+   876.9,
+   832,
+   790.05
+  ],
+  "last": 1796138100,
+  "above": 6,
+  "below": 1,
+  "file": "266-levels-MAPMYINDIA-1h-reset-view.jpg"
+ },
+ {
+  "n": 267,
+  "symbol": "MARUTI",
+  "tf": "1h",
+  "price": 13600,
+  "lines": [
+   14318,
+   14025,
+   13761,
+   13557,
+   12602,
+   11250,
+   10985
+  ],
+  "last": 1796138100,
+  "above": 3,
+  "below": 4,
+  "file": "267-levels-MARUTI-1h-reset-view.jpg"
+ },
+ {
+  "n": 268,
+  "symbol": "MAXHEALTH",
+  "tf": "1h",
+  "price": 1034.8,
+  "lines": [
+   1099.65,
+   1061.7,
+   1019.5,
+   1010.55,
+   872.8,
+   855.3,
+   797
+  ],
+  "last": 1796138100,
+  "above": 2,
+  "below": 5,
+  "file": "268-levels-MAXHEALTH-1h-reset-view.jpg"
+ },
+ {
+  "n": 269,
+  "symbol": "MEDANTA",
+  "tf": "1h",
+  "price": 1438,
+  "lines": [
+   1543.4,
+   1478.1,
+   1464.3,
+   1424,
+   1382.8,
+   1293.8,
+   1260,
+   1165
+  ],
+  "last": 1796138100,
+  "above": 3,
+  "below": 5,
+  "file": "269-levels-MEDANTA-1h-reset-view.jpg"
+ },
+ {
+  "n": 270,
+  "symbol": "MIDCPNIFTY",
+  "tf": "1h",
+  "price": 14604.7,
+  "lines": [
+   14664.6,
+   14522.45,
+   14324.5,
+   14157.65,
+   13970.05,
+   13760,
+   13538,
+   13397.9,
+   13171.45,
+   12857.05
+  ],
+  "last": 1796138100,
+  "above": 1,
+  "below": 9,
+  "file": "270-levels-MIDCPNIFTY-1h-reset-view.jpg"
+ },
+ {
+  "n": 271,
+  "symbol": "M&M",
+  "tf": "1h",
+  "price": 3422,
+  "lines": [
+   3570,
+   3516.6,
+   3486.3,
+   3435.4,
+   3351.3,
+   3313,
+   3057.8,
+   2839,
+   2802.4,
+   2747.9
+  ],
+  "last": 1796138100,
+  "above": 4,
+  "below": 6,
+  "file": "271-levels-MandM-1h-reset-view.jpg"
+ },
+ {
+  "n": 272,
+  "symbol": "MONQ50",
+  "tf": "1h",
+  "price": 227.4,
+  "lines": [
+   262.95,
+   257.75,
+   252.3,
+   235,
+   230.4,
+   222,
+   218.05,
+   215.35,
+   208.75,
+   189.55
+  ],
+  "last": 1796138100,
+  "above": 5,
+  "below": 5,
+  "file": "272-levels-MONQ50-1h-reset-view.jpg"
+ },
+ {
+  "n": 273,
+  "symbol": "MPHASIS",
+  "tf": "1h",
+  "price": 2468,
+  "lines": [
+   2711,
+   2589.7,
+   2532.6,
+   2499,
+   2446.7,
+   2418.1,
+   2387.4,
+   2312.4
+  ],
+  "last": 1796138100,
+  "above": 4,
+  "below": 4,
+  "file": "273-levels-MPHASIS-1h-reset-view.jpg"
+ },
+ {
+  "n": 274,
+  "symbol": "NATIONALUM",
+  "tf": "1h",
+  "price": 306.85,
+  "lines": [
+   333.2,
+   326,
+   323,
+   316.8,
+   313.25,
+   309.1,
+   302,
+   297.55,
+   293,
+   286.05
+  ],
+  "last": 1796138100,
+  "above": 6,
+  "below": 4,
+  "file": "274-levels-NATIONALUM-1h-reset-view.jpg"
+ },
+ {
+  "n": 275,
+  "symbol": "NAUKRI",
+  "tf": "1h",
+  "price": 1220,
+  "lines": [
+   1264.9,
+   1231.6,
+   1203.8,
+   1171.1,
+   1158.8,
+   1140
+  ],
+  "last": 1796138100,
+  "above": 2,
+  "below": 4,
+  "file": "275-levels-NAUKRI-1h-reset-view.jpg"
+ },
+ {
+  "n": 276,
+  "symbol": "NESTLEIND",
+  "tf": "1h",
+  "price": 1302.6,
+  "lines": [
+   1385.9,
+   1365,
+   1329.8,
+   1308,
+   1295,
+   1274,
+   1257.1,
+   1228.4,
+   1147.4
+  ],
+  "last": 1796138100,
+  "above": 4,
+  "below": 5,
+  "file": "276-levels-NESTLEIND-1h-reset-view.jpg"
+ },
+ {
+  "n": 277,
+  "symbol": "NIFTY",
+  "tf": "1h",
+  "price": 25893.25,
+  "lines": [
+   25992.6,
+   25565.9,
+   25343.85,
+   25104.8,
+   22845,
+   22637.4,
+   22497.7,
+   22288.45
+  ],
+  "last": 1796138100,
+  "above": 1,
+  "below": 7,
+  "file": "277-levels-NIFTY-1h-reset-view.jpg"
+ },
+ {
+  "n": 278,
+  "symbol": "NIFTY500",
+  "tf": "1h",
+  "price": 24247.65,
+  "lines": [
+   24390.2,
+   23915.45,
+   23636.15,
+   21947.6,
+   21721.5,
+   21554.2,
+   21191.2
+  ],
+  "last": 1796138100,
+  "above": 1,
+  "below": 6,
+  "file": "278-levels-NIFTY500-1h-reset-view.jpg"
+ },
+ {
+  "n": 279,
+  "symbol": "NIFTYAUTO",
+  "tf": "1h",
+  "price": 28178.1,
+  "lines": [
+   28986.3,
+   28777.35,
+   28396.05,
+   27979.55,
+   27296.7,
+   24713.05,
+   24486.4
+  ],
+  "last": 1796138100,
+  "above": 3,
+  "below": 4,
+  "file": "279-levels-NIFTYAUTO-1h-reset-view.jpg"
+ },
+ {
+  "n": 280,
+  "symbol": "NIFTYENERGY",
+  "tf": "1h",
+  "price": 37461.65,
+  "lines": [
+   37729.2,
+   37222,
+   36763.3,
+   36406.8,
+   36126.45,
+   35821.4,
+   35474.25,
+   34751.35,
+   33968.75
+  ],
+  "last": 1796138100,
+  "above": 1,
+  "below": 8,
+  "file": "280-levels-NIFTYENERGY-1h-reset-view.jpg"
+ },
+ {
+  "n": 281,
+  "symbol": "NIFTYFMCG",
+  "tf": "1h",
+  "price": 49628.55,
+  "lines": [
+   50182.95,
+   49964,
+   49388.55,
+   47079.1,
+   46543.7,
+   44005.4,
+   42006
+  ],
+  "last": 1796138100,
+  "above": 2,
+  "below": 5,
+  "file": "281-levels-NIFTYFMCG-1h-reset-view.jpg"
+ },
+ {
+  "n": 282,
+  "symbol": "NIFTYIT",
+  "tf": "1h",
+  "price": 33293.75,
+  "lines": [
+   33433.15,
+   32765,
+   32548.55,
+   32307.55,
+   31991.9,
+   31767.35,
+   31164.6,
+   30928.1,
+   30500.75,
+   27901.85
+  ],
+  "last": 1796138100,
+  "above": 1,
+  "below": 9,
+  "file": "282-levels-NIFTYIT-1h-reset-view.jpg"
+ },
+ {
+  "n": 283,
+  "symbol": "NIFTYMEDIA",
+  "tf": "1h",
+  "price": 1676.75,
+  "lines": [
+   1793.05,
+   1740.75,
+   1690.4,
+   1653.9,
+   1627.1,
+   1614.85,
+   1600.8,
+   1531.85
+  ],
+  "last": 1796138100,
+  "above": 3,
+  "below": 5,
+  "file": "283-levels-NIFTYMEDIA-1h-reset-view.jpg"
+ },
+ {
+  "n": 284,
+  "symbol": "NIFTYMETAL",
+  "tf": "1h",
+  "price": 11910.35,
+  "lines": [
+   12892,
+   12679.45,
+   12575.85,
+   12277.15,
+   12197.85,
+   12094.25,
+   12009.7,
+   11852.25,
+   11509,
+   11348.9
+  ],
+  "last": 1796138100,
+  "above": 7,
+  "below": 3,
+  "file": "284-levels-NIFTYMETAL-1h-reset-view.jpg"
+ },
+ {
+  "n": 285,
+  "symbol": "NIFTYMIDCAP100",
+  "tf": "1h",
+  "price": 62721.25,
+  "lines": [
+   62981.45,
+   62370.05,
+   61397.05,
+   60686.4,
+   59670.85,
+   57815.7,
+   55101.1
+  ],
+  "last": 1796138100,
+  "above": 1,
+  "below": 6,
+  "file": "285-levels-NIFTYMIDCAP100-1h-reset-view.jpg"
+ },
+ {
+  "n": 286,
+  "symbol": "NIFTYNXT50",
+  "tf": "1h",
+  "price": 73796.25,
+  "lines": [
+   74041.4,
+   73439.95,
+   72230.35,
+   69311,
+   68274.8,
+   67463.4,
+   64999.15
+  ],
+  "last": 1796138100,
+  "above": 1,
+  "below": 6,
+  "file": "286-levels-NIFTYNXT50-1h-reset-view.jpg"
+ },
+ {
+  "n": 287,
+  "symbol": "NIFTYPHARMA",
+  "tf": "1h",
+  "price": 29598.35,
+  "lines": [
+   29712.6,
+   29249.3,
+   28351.6,
+   28041.75,
+   27414.85,
+   27135.9,
+   25599,
+   25024.15
+  ],
+  "last": 1796138100,
+  "above": 1,
+  "below": 7,
+  "file": "287-levels-NIFTYPHARMA-1h-reset-view.jpg"
+ },
+ {
+  "n": 288,
+  "symbol": "NIFTYPSUBANK",
+  "tf": "1h",
+  "price": 9624.35,
+  "lines": [
+   9980.5,
+   9753.95,
+   9693.6,
+   9534.25,
+   8612.4,
+   8426.85,
+   8197.5,
+   8146.9,
+   7994.3,
+   7939.55
+  ],
+  "last": 1796138100,
+  "above": 3,
+  "below": 7,
+  "file": "288-levels-NIFTYPSUBANK-1h-reset-view.jpg"
+ },
+ {
+  "n": 289,
+  "symbol": "NIFTYREALTY",
+  "tf": "1h",
+  "price": 968.5,
+  "lines": [
+   1003.55,
+   963.35,
+   953.15,
+   933.95,
+   901.95,
+   885.4,
+   833.9,
+   804.35,
+   795.55,
+   770.95
+  ],
+  "last": 1796138100,
+  "above": 1,
+  "below": 9,
+  "file": "289-levels-NIFTYREALTY-1h-reset-view.jpg"
+ },
+ {
+  "n": 290,
+  "symbol": "NIFTYSMLCAP100",
+  "tf": "1h",
+  "price": 19809.5,
+  "lines": [
+   19526.9,
+   19365.5,
+   19178.35,
+   18875.4,
+   18757.75,
+   18381.65,
+   17433
+  ],
+  "last": 1796138100,
+  "above": 0,
+  "below": 7,
+  "file": "290-levels-NIFTYSMLCAP100-1h-reset-view.jpg"
+ },
+ {
+  "n": 291,
+  "symbol": "NTPC",
+  "tf": "1h",
+  "price": 327.35,
+  "lines": [
+   333.4,
+   326.25,
+   317.35,
+   313.5,
+   308.75,
+   292.05
+  ],
+  "last": 1796138100,
+  "above": 1,
+  "below": 5,
+  "file": "291-levels-NTPC-1h-reset-view.jpg"
+ },
+ {
+  "n": 292,
+  "symbol": "NYKAA",
+  "tf": "1h",
+  "price": 359,
+  "lines": [
+   368.3,
+   362.4,
+   357.3,
+   351.75,
+   346.1,
+   343,
+   331.5,
+   311.4
+  ],
+  "last": 1796138100,
+  "above": 2,
+  "below": 6,
+  "file": "292-levels-NYKAA-1h-reset-view.jpg"
+ },
+ {
+  "n": 293,
+  "symbol": "ONGC",
+  "tf": "1h",
+  "price": 223.18,
+  "lines": [
+   236.8,
+   235,
+   228.9,
+   227,
+   221.95,
+   219.6
+  ],
+  "last": 1796138100,
+  "above": 4,
+  "below": 2,
+  "file": "293-levels-ONGC-1h-reset-view.jpg"
+ },
+ {
+  "n": 294,
+  "symbol": "POWERGRID",
+  "tf": "1h",
+  "price": 271.55,
+  "lines": [
+   283,
+   272.95,
+   269.75,
+   262.45,
+   255.8,
+   253.3,
+   245.25,
+   242.3
+  ],
+  "last": 1796138100,
+  "above": 2,
+  "below": 6,
+  "file": "294-levels-POWERGRID-1h-reset-view.jpg"
+ },
+ {
+  "n": 295,
+  "symbol": "POWERINDIA",
+  "tf": "1h",
+  "price": 33150,
+  "lines": [
+   31850,
+   29890,
+   29580,
+   28210,
+   26715,
+   25420
+  ],
+  "last": 1796138100,
+  "above": 0,
+  "below": 6,
+  "file": "295-levels-POWERINDIA-1h-reset-view.jpg"
+ },
+ {
+  "n": 296,
+  "symbol": "RELIANCE",
+  "tf": "1h",
+  "price": 1369.1,
+  "lines": [
+   1394.2,
+   1361.8,
+   1346.9,
+   1324,
+   1306.3,
+   1282,
+   1201,
+   1174.5,
+   1163.1,
+   1152.5
+  ],
+  "last": 1796138100,
+  "above": 1,
+  "below": 9,
+  "file": "296-levels-RELIANCE-1h-reset-view.jpg"
+ },
+ {
+  "n": 297,
+  "symbol": "RHFL",
+  "tf": "1h",
+  "price": 1.42,
+  "lines": [
+   1.6,
+   1.45,
+   1.45,
+   1.4,
+   1.35,
+   1.3,
+   1.1
+  ],
+  "last": 1796138100,
+  "above": 3,
+  "below": 4,
+  "file": "297-levels-RHFL-1h-reset-view.jpg"
+ },
+ {
+  "n": 298,
+  "symbol": "SAIL",
+  "tf": "1h",
+  "price": 160.55,
+  "lines": [
+   181.2,
+   177.25,
+   173.65,
+   171.3,
+   165.65,
+   159
+  ],
+  "last": 1796138100,
+  "above": 5,
+  "below": 1,
+  "file": "298-levels-SAIL-1h-reset-view.jpg"
+ },
+ {
+  "n": 299,
+  "symbol": "SBILIFE",
+  "tf": "1h",
+  "price": 1885,
+  "lines": [
+   1915.5,
+   1830.2,
+   1795,
+   1781,
+   1748.2,
+   1705.5,
+   1670,
+   1637.3,
+   1612.9
+  ],
+  "last": 1796138100,
+  "above": 1,
+  "below": 8,
+  "file": "299-levels-SBILIFE-1h-reset-view.jpg"
+ },
+ {
+  "n": 300,
+  "symbol": "SBIN",
+  "tf": "1h",
+  "price": 1135.7,
+  "lines": [
+   1181.6,
+   1148,
+   1111,
+   990.5,
+   968.35,
+   961.2,
+   944,
+   937.9
+  ],
+  "last": 1796138100,
+  "above": 2,
+  "below": 6,
+  "file": "300-levels-SBIN-1h-reset-view.jpg"
+ },
+ {
+  "n": 301,
+  "symbol": "SBINIFTY50",
+  "tf": "1h",
+  "price": 280.18,
+  "lines": [
+   284.8,
+   282.55,
+   281.05,
+   272.95,
+   270.55,
+   267.5,
+   265.6,
+   244.5,
+   240.75,
+   234.85
+  ],
+  "last": 1796138100,
+  "above": 3,
+  "below": 7,
+  "file": "301-levels-SBINIFTY50-1h-reset-view.jpg"
+ },
+ {
+  "n": 302,
+  "symbol": "SENSEX",
+  "tf": "1h",
+  "price": 84483.08,
+  "lines": [
+   85021,
+   83208.35,
+   82395.9,
+   81417.4,
+   73708.55,
+   72603.55,
+   71676.1
+  ],
+  "last": 1796138100,
+  "above": 1,
+  "below": 6,
+  "file": "302-levels-SENSEX-1h-reset-view.jpg"
+ },
+ {
+  "n": 303,
+  "symbol": "SHRIRAMFIN",
+  "tf": "1h",
+  "price": 920.6,
+  "lines": [
+   1024.8,
+   995.7,
+   967,
+   953,
+   939.4,
+   833.6,
+   810.1
+  ],
+  "last": 1796138100,
+  "above": 5,
+  "below": 2,
+  "file": "303-levels-SHRIRAMFIN-1h-reset-view.jpg"
+ },
+ {
+  "n": 304,
+  "symbol": "SILVER",
+  "tf": "1h",
+  "price": 150694,
+  "lines": [
+   226580,
+   213437,
+   196924,
+   189399,
+   184675,
+   182000,
+   153443,
+   148520,
+   147047,
+   136712
+  ],
+  "last": 1796155200,
+  "above": 7,
+  "below": 3,
+  "file": "304-levels-SILVER-1h-reset-view.jpg"
+ },
+ {
+  "n": 305,
+  "symbol": "SILVERBEES",
+  "tf": "1h",
+  "price": 145.45,
+  "lines": [
+   210.6,
+   185.45,
+   181,
+   178.8,
+   148.5,
+   146.6,
+   143.8,
+   142.25,
+   140,
+   137.6
+  ],
+  "last": 1796138100,
+  "above": 6,
+  "below": 4,
+  "file": "305-levels-SILVERBEES-1h-reset-view.jpg"
+ },
+ {
+  "n": 306,
+  "symbol": "SUNPHARMA",
+  "tf": "1h",
+  "price": 1913.4,
+  "lines": [
+   1970,
+   1948,
+   1931,
+   1890.5,
+   1856.8,
+   1762.4,
+   1722
+  ],
+  "last": 1796138100,
+  "above": 3,
+  "below": 4,
+  "file": "306-levels-SUNPHARMA-1h-reset-view.jpg"
+ },
+ {
+  "n": 307,
+  "symbol": "TATACAP",
+  "tf": "1h",
+  "price": 342.15,
+  "lines": [
+   362,
+   354.85,
+   344.45,
+   340,
+   336.8,
+   316.05,
+   312,
+   297.35
+  ],
+  "last": 1796138100,
+  "above": 3,
+  "below": 5,
+  "file": "307-levels-TATACAP-1h-reset-view.jpg"
+ },
+ {
+  "n": 308,
+  "symbol": "TATACONSUM",
+  "tf": "1h",
+  "price": 1133.4,
+  "lines": [
+   1185.8,
+   1158.8,
+   1143.1,
+   1111,
+   1101,
+   1030,
+   1002.35,
+   962.1,
+   947.3,
+   916
+  ],
+  "last": 1796138100,
+  "above": 3,
+  "below": 7,
+  "file": "308-levels-TATACONSUM-1h-reset-view.jpg"
+ },
+ {
+  "n": 309,
+  "symbol": "TATAPOWER",
+  "tf": "1h",
+  "price": 330.1,
+  "lines": [
+   367.4,
+   353.95,
+   351.35,
+   348.45,
+   343.35,
+   332.05,
+   326.3,
+   319.3
+  ],
+  "last": 1796138100,
+  "above": 6,
+  "below": 2,
+  "file": "309-levels-TATAPOWER-1h-reset-view.jpg"
+ },
+ {
+  "n": 310,
+  "symbol": "TATASTEEL",
+  "tf": "1h",
+  "price": 163.02,
+  "lines": [
+   194,
+   181.5,
+   178.7,
+   177.25,
+   174.2,
+   172.45,
+   168.6,
+   166.5,
+   160.2,
+   156.7
+  ],
+  "last": 1796138100,
+  "above": 8,
+  "below": 2,
+  "file": "310-levels-TATASTEEL-1h-reset-view.jpg"
+ },
+ {
+  "n": 311,
+  "symbol": "TCS",
+  "tf": "1h",
+  "price": 2625.1,
+  "lines": [
+   2640.3,
+   2556.8,
+   2539.4,
+   2491.6,
+   2447,
+   2401,
+   2384,
+   2317,
+   2086
+  ],
+  "last": 1796138100,
+  "above": 1,
+  "below": 8,
+  "file": "311-levels-TCS-1h-reset-view.jpg"
+ },
+ {
+  "n": 312,
+  "symbol": "TECHM",
+  "tf": "1h",
+  "price": 924.45,
+  "lines": [
+   1845,
+   1811.4,
+   1769,
+   1536.6,
+   952.45,
+   913,
+   897.9
+  ],
+  "last": 1796138100,
+  "above": 5,
+  "below": 2,
+  "file": "312-levels-TECHM-1h-reset-view.jpg"
+ },
+ {
+  "n": 313,
+  "symbol": "TITAN",
+  "tf": "1h",
+  "price": 4710,
+  "lines": [
+   5056.6,
+   4939,
+   4857.1,
+   4757,
+   4694.4,
+   4652.1,
+   4524,
+   4471.5,
+   4359.5,
+   4240.8
+  ],
+  "last": 1796138100,
+  "above": 4,
+  "below": 6,
+  "file": "313-levels-TITAN-1h-reset-view.jpg"
+ },
+ {
+  "n": 314,
+  "symbol": "TMCV",
+  "tf": "1h",
+  "price": 429.7,
+  "lines": [
+   464,
+   445,
+   439.75,
+   425.25,
+   401.05,
+   379.25
+  ],
+  "last": 1796138100,
+  "above": 3,
+  "below": 3,
+  "file": "314-levels-TMCV-1h-reset-view.jpg"
+ },
+ {
+  "n": 315,
+  "symbol": "TMPV",
+  "tf": "1h",
+  "price": 269.85,
+  "lines": [
+   301.85,
+   285.75,
+   278.2,
+   273.65,
+   267.3,
+   260.35,
+   256.5,
+   251.5
+  ],
+  "last": 1796138100,
+  "above": 4,
+  "below": 4,
+  "file": "315-levels-TMPV-1h-reset-view.jpg"
+ },
+ {
+  "n": 316,
+  "symbol": "TRENT",
+  "tf": "1h",
+  "price": 3325,
+  "lines": [
+   3358,
+   3306.6,
+   3261.2,
+   3146.5,
+   3005.6,
+   2676.2
+  ],
+  "last": 1796138100,
+  "above": 1,
+  "below": 5,
+  "file": "316-levels-TRENT-1h-reset-view.jpg"
+ },
+ {
+  "n": 317,
+  "symbol": "ULTRACEMCO",
+  "tf": "1h",
+  "price": 12606,
+  "lines": [
+   12988,
+   12845,
+   12472,
+   11600,
+   10925,
+   10651,
+   10426
+  ],
+  "last": 1796138100,
+  "above": 2,
+  "below": 5,
+  "file": "317-levels-ULTRACEMCO-1h-reset-view.jpg"
+ },
+ {
+  "n": 318,
+  "symbol": "VIKRAMSOLR",
+  "tf": "1h",
+  "price": 138.7,
+  "lines": [
+   149.5,
+   145.75,
+   141.8,
+   136.85,
+   134.75,
+   131,
+   124.5
+  ],
+  "last": 1796138100,
+  "above": 3,
+  "below": 4,
+  "file": "318-levels-VIKRAMSOLR-1h-reset-view.jpg"
+ },
+ {
+  "n": 319,
+  "symbol": "WAAREEENER",
+  "tf": "1h",
+  "price": 2390,
+  "lines": [
+   2629.9,
+   2578.9,
+   2474.9,
+   2412,
+   2375.1,
+   2355,
+   2330.1,
+   2299,
+   2230,
+   2161.5
+  ],
+  "last": 1796138100,
+  "above": 4,
+  "below": 6,
+  "file": "319-levels-WAAREEENER-1h-reset-view.jpg"
+ },
+ {
+  "n": 320,
+  "symbol": "YESBANK",
+  "tf": "1h",
+  "price": 17.73,
+  "lines": [
+   21.4,
+   19.7,
+   18.15,
+   17.5,
+   16.95,
+   16.25,
+   15.1
+  ],
+  "last": 1796138100,
+  "above": 3,
+  "below": 4,
+  "file": "320-levels-YESBANK-1h-reset-view.jpg"
+ }
+]
