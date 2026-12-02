@@ -1,0 +1,3202 @@
+[
+ {
+  "n": 1,
+  "symbol": "360ONE",
+  "tf": "1h",
+  "price": 1214,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HH \u2192 LL \u2192 HH \u2192 HL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "001-trend-360ONE-1h-reset-view.jpg"
+ },
+ {
+  "n": 2,
+  "symbol": "3MINDIA",
+  "tf": "1h",
+  "price": 27550,
+  "verdict": "\u25ba SIDEWAYS (DOWN)",
+  "swings": "HH \u2192 HL \u2192 LH \u2192 HL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "002-trend-3MINDIA-1h-reset-view.jpg"
+ },
+ {
+  "n": 3,
+  "symbol": "AADHARHFC",
+  "tf": "1h",
+  "price": 426,
+  "verdict": "\u25ba SIDEWAYS (DOWN)",
+  "swings": "HL \u2192 LH \u2192 LL \u2192 HH \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "003-trend-AADHARHFC-1h-reset-view.jpg"
+ },
+ {
+  "n": 4,
+  "symbol": "AARTIIND",
+  "tf": "1h",
+  "price": 446.7,
+  "verdict": "\u25ba SIDEWAYS (DOWN)",
+  "swings": "LH \u2192 HL \u2192 HH \u2192 HL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "004-trend-AARTIIND-1h-reset-view.jpg"
+ },
+ {
+  "n": 5,
+  "symbol": "AAVAS",
+  "tf": "1h",
+  "price": 1088,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "=H \u2192 HL \u2192 LH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "005-trend-AAVAS-1h-reset-view.jpg"
+ },
+ {
+  "n": 6,
+  "symbol": "ABB",
+  "tf": "1h",
+  "price": 7450,
+  "verdict": "\u25b2 UPTREND",
+  "swings": "HH \u2192 HL \u2192 HH \u2192 HL \u2192 UPTREND",
+  "leg": "",
+  "file": "006-trend-ABB-1h-reset-view.jpg"
+ },
+ {
+  "n": 7,
+  "symbol": "ABBOTINDIA",
+  "tf": "1h",
+  "price": 27360,
+  "verdict": "\u25b2 UPTREND",
+  "swings": "HH \u2192 HL \u2192 HH \u2192 HL \u2192 UPTREND",
+  "leg": "",
+  "file": "007-trend-ABBOTINDIA-1h-reset-view.jpg"
+ },
+ {
+  "n": 8,
+  "symbol": "ABCAPITAL",
+  "tf": "1h",
+  "price": 412.7,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "=H \u2192 LL \u2192 =H \u2192 HL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "008-trend-ABCAPITAL-1h-reset-view.jpg"
+ },
+ {
+  "n": 9,
+  "symbol": "ABFRL",
+  "tf": "1h",
+  "price": 38.98,
+  "verdict": "\u25ba SIDEWAYS",
+  "swings": "LL \u2192 HH \u2192 HL \u2192 LH \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "009-trend-ABFRL-1h-reset-view.jpg"
+ },
+ {
+  "n": 10,
+  "symbol": "ABLBL",
+  "tf": "1h",
+  "price": 78.85,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "=H \u2192 HL \u2192 HH \u2192 HL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "010-trend-ABLBL-1h-reset-view.jpg"
+ },
+ {
+  "n": 11,
+  "symbol": "ABREL",
+  "tf": "1h",
+  "price": 1305,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HH \u2192 LL \u2192 LH \u2192 HL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "011-trend-ABREL-1h-reset-view.jpg"
+ },
+ {
+  "n": 12,
+  "symbol": "ABSLAMC",
+  "tf": "1h",
+  "price": 918.6,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HH \u2192 HL \u2192 LH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "012-trend-ABSLAMC-1h-reset-view.jpg"
+ },
+ {
+  "n": 13,
+  "symbol": "ACC",
+  "tf": "1h",
+  "price": 1218.9,
+  "verdict": "\u25bc DOWNTREND",
+  "swings": "LH \u2192 LL \u2192 LH \u2192 LL \u2192 DOWNTREND",
+  "leg": "",
+  "file": "013-trend-ACC-1h-reset-view.jpg"
+ },
+ {
+  "n": 14,
+  "symbol": "ACE",
+  "tf": "1h",
+  "price": 1338,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "=H \u2192 LL \u2192 HH \u2192 HL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "014-trend-ACE-1h-reset-view.jpg"
+ },
+ {
+  "n": 15,
+  "symbol": "ACMESOLAR",
+  "tf": "1h",
+  "price": 410.9,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HH \u2192 HL \u2192 HH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "new low forming (LL): UP \u2192 SIDEWAYS",
+  "file": "015-trend-ACMESOLAR-1h-reset-view.jpg"
+ },
+ {
+  "n": 16,
+  "symbol": "ADANIENSOL",
+  "tf": "1h",
+  "price": 1359.3,
+  "verdict": "\u25ba SIDEWAYS (DOWN)",
+  "swings": "LL \u2192 LH \u2192 HL \u2192 LH \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "016-trend-ADANIENSOL-1h-reset-view.jpg"
+ },
+ {
+  "n": 17,
+  "symbol": "ADANIENT",
+  "tf": "1h",
+  "price": 2610,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "LH \u2192 LL \u2192 HH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "017-trend-ADANIENT-1h-reset-view.jpg"
+ },
+ {
+  "n": 18,
+  "symbol": "ADANIGREEN",
+  "tf": "1h",
+  "price": 1220,
+  "verdict": "\u25bc DOWNTREND",
+  "swings": "LL \u2192 LH \u2192 LL \u2192 LH \u2192 DOWNTREND",
+  "leg": "",
+  "file": "018-trend-ADANIGREEN-1h-reset-view.jpg"
+ },
+ {
+  "n": 19,
+  "symbol": "ADANIPORTS",
+  "tf": "1h",
+  "price": 1904,
+  "verdict": "\u25bc DOWNTREND",
+  "swings": "LL \u2192 LH \u2192 LL \u2192 LH \u2192 DOWNTREND",
+  "leg": "",
+  "file": "019-trend-ADANIPORTS-1h-reset-view.jpg"
+ },
+ {
+  "n": 20,
+  "symbol": "ADANIPOWER",
+  "tf": "1h",
+  "price": 198.47,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HH \u2192 HL \u2192 LH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "020-trend-ADANIPOWER-1h-reset-view.jpg"
+ },
+ {
+  "n": 21,
+  "symbol": "AEGISLOG",
+  "tf": "1h",
+  "price": 1349.9,
+  "verdict": "\u25b2 UPTREND",
+  "swings": "HL \u2192 HH \u2192 HL \u2192 HH \u2192 UPTREND",
+  "leg": "",
+  "file": "021-trend-AEGISLOG-1h-reset-view.jpg"
+ },
+ {
+  "n": 22,
+  "symbol": "AEGISVOPAK",
+  "tf": "1h",
+  "price": 302.1,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HL \u2192 LH \u2192 LL \u2192 HH \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "022-trend-AEGISVOPAK-1h-reset-view.jpg"
+ },
+ {
+  "n": 23,
+  "symbol": "AFCONS",
+  "tf": "1h",
+  "price": 233,
+  "verdict": "\u25ba SIDEWAYS (DOWN)",
+  "swings": "HH \u2192 LL \u2192 HH \u2192 HL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "023-trend-AFCONS-1h-reset-view.jpg"
+ },
+ {
+  "n": 24,
+  "symbol": "AFFLE",
+  "tf": "1h",
+  "price": 1636,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HH \u2192 HL \u2192 HH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "024-trend-AFFLE-1h-reset-view.jpg"
+ },
+ {
+  "n": 25,
+  "symbol": "AGARWALEYE",
+  "tf": "1h",
+  "price": 553.3,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HH \u2192 HL \u2192 HH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "new low forming (LL): UP \u2192 SIDEWAYS",
+  "file": "025-trend-AGARWALEYE-1h-reset-view.jpg"
+ },
+ {
+  "n": 26,
+  "symbol": "AIAENG",
+  "tf": "1h",
+  "price": 3300,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HH \u2192 HL \u2192 LH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "026-trend-AIAENG-1h-reset-view.jpg"
+ },
+ {
+  "n": 27,
+  "symbol": "AIIL",
+  "tf": "1h",
+  "price": 545,
+  "verdict": "\u25ba SIDEWAYS (DOWN)",
+  "swings": "LH \u2192 HL \u2192 HH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "027-trend-AIIL-1h-reset-view.jpg"
+ },
+ {
+  "n": 28,
+  "symbol": "AJANTPHARM",
+  "tf": "1h",
+  "price": 3328.8,
+  "verdict": "\u25ba SIDEWAYS (DOWN)",
+  "swings": "HH \u2192 HL \u2192 HH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "028-trend-AJANTPHARM-1h-reset-view.jpg"
+ },
+ {
+  "n": 29,
+  "symbol": "AKUMS",
+  "tf": "1h",
+  "price": 806.9,
+  "verdict": "\u25b2 UPTREND",
+  "swings": "HL \u2192 HH \u2192 HL \u2192 HH \u2192 UPTREND",
+  "leg": "",
+  "file": "029-trend-AKUMS-1h-reset-view.jpg"
+ },
+ {
+  "n": 30,
+  "symbol": "ALKEM",
+  "tf": "1h",
+  "price": 5131.5,
+  "verdict": "\u25ba SIDEWAYS (DOWN)",
+  "swings": "LH \u2192 HL \u2192 HH \u2192 HL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "030-trend-ALKEM-1h-reset-view.jpg"
+ },
+ {
+  "n": 31,
+  "symbol": "ALKYLAMINE",
+  "tf": "1h",
+  "price": 1526.2,
+  "verdict": "\u25ba SIDEWAYS (DOWN)",
+  "swings": "LH \u2192 HL \u2192 HH \u2192 HL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "031-trend-ALKYLAMINE-1h-reset-view.jpg"
+ },
+ {
+  "n": 32,
+  "symbol": "ALOKINDS",
+  "tf": "1h",
+  "price": 7.99,
+  "verdict": "\u25b2 UPTREND",
+  "swings": "HL \u2192 HH \u2192 HL \u2192 HH \u2192 UPTREND",
+  "leg": "",
+  "file": "032-trend-ALOKINDS-1h-reset-view.jpg"
+ },
+ {
+  "n": 33,
+  "symbol": "AMBER",
+  "tf": "1h",
+  "price": 6730,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HH \u2192 LL \u2192 LH \u2192 =L \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "033-trend-AMBER-1h-reset-view.jpg"
+ },
+ {
+  "n": 34,
+  "symbol": "AMBUJACEM",
+  "tf": "1h",
+  "price": 378.9,
+  "verdict": "\u25bc DOWNTREND",
+  "swings": "LH \u2192 LL \u2192 LH \u2192 LL \u2192 DOWNTREND",
+  "leg": "",
+  "file": "034-trend-AMBUJACEM-1h-reset-view.jpg"
+ },
+ {
+  "n": 35,
+  "symbol": "ANANDRATHI",
+  "tf": "1h",
+  "price": 2420,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "LH \u2192 HL \u2192 HH \u2192 HL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "035-trend-ANANDRATHI-1h-reset-view.jpg"
+ },
+ {
+  "n": 36,
+  "symbol": "ANANTRAJ",
+  "tf": "1h",
+  "price": 450.9,
+  "verdict": "\u25b2 UPTREND",
+  "swings": "HL \u2192 HH \u2192 HL \u2192 HH \u2192 UPTREND",
+  "leg": "",
+  "file": "036-trend-ANANTRAJ-1h-reset-view.jpg"
+ },
+ {
+  "n": 37,
+  "symbol": "ANGELONE",
+  "tf": "1h",
+  "price": 381.6,
+  "verdict": "\u25b2 UPTREND",
+  "swings": "HH \u2192 HL \u2192 HH \u2192 HL \u2192 UPTREND",
+  "leg": "",
+  "file": "037-trend-ANGELONE-1h-reset-view.jpg"
+ },
+ {
+  "n": 38,
+  "symbol": "APARINDS",
+  "tf": "1h",
+  "price": 15010,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HL \u2192 LH \u2192 LL \u2192 HH \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "038-trend-APARINDS-1h-reset-view.jpg"
+ },
+ {
+  "n": 39,
+  "symbol": "APLAPOLLO",
+  "tf": "1h",
+  "price": 1620,
+  "verdict": "\u25ba SIDEWAYS (DOWN)",
+  "swings": "HL \u2192 LH \u2192 HL \u2192 HH \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "039-trend-APLAPOLLO-1h-reset-view.jpg"
+ },
+ {
+  "n": 40,
+  "symbol": "APLLTD",
+  "tf": "1h",
+  "price": 1050,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "LL \u2192 HH \u2192 HL \u2192 HH \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "040-trend-APLLTD-1h-reset-view.jpg"
+ },
+ {
+  "n": 41,
+  "symbol": "APOLLOHOSP",
+  "tf": "1h",
+  "price": 9108,
+  "verdict": "\u25b2 UPTREND",
+  "swings": "HH \u2192 HL \u2192 HH \u2192 HL \u2192 UPTREND",
+  "leg": "",
+  "file": "041-trend-APOLLOHOSP-1h-reset-view.jpg"
+ },
+ {
+  "n": 42,
+  "symbol": "APOLLOTYRE",
+  "tf": "1h",
+  "price": 414,
+  "verdict": "\u25bc DOWNTREND",
+  "swings": "LH \u2192 LL \u2192 LH \u2192 LL \u2192 DOWNTREND",
+  "leg": "new low forming (LL): SIDEWAYS \u2192 DOWN",
+  "file": "042-trend-APOLLOTYRE-1h-reset-view.jpg"
+ },
+ {
+  "n": 43,
+  "symbol": "APTUS",
+  "tf": "1h",
+  "price": 181.7,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HH \u2192 LL \u2192 LH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "043-trend-APTUS-1h-reset-view.jpg"
+ },
+ {
+  "n": 44,
+  "symbol": "ARE&M",
+  "tf": "1h",
+  "price": 732.9,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "LL \u2192 LH \u2192 LL \u2192 HH \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "044-trend-AREandM-1h-reset-view.jpg"
+ },
+ {
+  "n": 45,
+  "symbol": "ASAHIINDIA",
+  "tf": "1h",
+  "price": 1190,
+  "verdict": "\u25b2 UPTREND",
+  "swings": "HH \u2192 HL \u2192 HH \u2192 HL \u2192 UPTREND",
+  "leg": "",
+  "file": "045-trend-ASAHIINDIA-1h-reset-view.jpg"
+ },
+ {
+  "n": 46,
+  "symbol": "ASHOKLEY",
+  "tf": "1h",
+  "price": 151.78,
+  "verdict": "\u25bc DOWNTREND",
+  "swings": "LL \u2192 LH \u2192 LL \u2192 LH \u2192 DOWNTREND",
+  "leg": "",
+  "file": "046-trend-ASHOKLEY-1h-reset-view.jpg"
+ },
+ {
+  "n": 47,
+  "symbol": "ASIANPAINT",
+  "tf": "1h",
+  "price": 2573.8,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HH \u2192 LL \u2192 LH \u2192 HL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "047-trend-ASIANPAINT-1h-reset-view.jpg"
+ },
+ {
+  "n": 48,
+  "symbol": "ASTERDM",
+  "tf": "1h",
+  "price": 738.5,
+  "verdict": "\u25bc DOWNTREND",
+  "swings": "LH \u2192 LL \u2192 LH \u2192 LL \u2192 DOWNTREND",
+  "leg": "",
+  "file": "048-trend-ASTERDM-1h-reset-view.jpg"
+ },
+ {
+  "n": 49,
+  "symbol": "ASTRAL",
+  "tf": "1h",
+  "price": 1255.1,
+  "verdict": "\u25ba SIDEWAYS",
+  "swings": "HH \u2192 HL \u2192 LH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "049-trend-ASTRAL-1h-reset-view.jpg"
+ },
+ {
+  "n": 50,
+  "symbol": "ASTRAZEN",
+  "tf": "1h",
+  "price": 6050,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "LH \u2192 HL \u2192 HH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "050-trend-ASTRAZEN-1h-reset-view.jpg"
+ },
+ {
+  "n": 51,
+  "symbol": "ATGL",
+  "tf": "1h",
+  "price": 545.4,
+  "verdict": "\u25bc DOWNTREND",
+  "swings": "LL \u2192 LH \u2192 LL \u2192 LH \u2192 DOWNTREND",
+  "leg": "",
+  "file": "051-trend-ATGL-1h-reset-view.jpg"
+ },
+ {
+  "n": 52,
+  "symbol": "ATHERENERG",
+  "tf": "1h",
+  "price": 1950,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HH \u2192 LL \u2192 HH \u2192 HL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "052-trend-ATHERENERG-1h-reset-view.jpg"
+ },
+ {
+  "n": 53,
+  "symbol": "ATUL",
+  "tf": "1h",
+  "price": 5065,
+  "verdict": "\u25ba SIDEWAYS (DOWN)",
+  "swings": "HH \u2192 HL \u2192 HH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "053-trend-ATUL-1h-reset-view.jpg"
+ },
+ {
+  "n": 54,
+  "symbol": "AUBANK",
+  "tf": "1h",
+  "price": 972.9,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HH \u2192 HL \u2192 HH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "054-trend-AUBANK-1h-reset-view.jpg"
+ },
+ {
+  "n": 55,
+  "symbol": "AUROPHARMA",
+  "tf": "1h",
+  "price": 1830,
+  "verdict": "\u25ba SIDEWAYS (DOWN)",
+  "swings": "LL \u2192 HH \u2192 HL \u2192 HH \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "055-trend-AUROPHARMA-1h-reset-view.jpg"
+ },
+ {
+  "n": 56,
+  "symbol": "AWL",
+  "tf": "1h",
+  "price": 166.14,
+  "verdict": "\u25ba SIDEWAYS (DOWN)",
+  "swings": "LH \u2192 LL \u2192 HH \u2192 =L \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "056-trend-AWL-1h-reset-view.jpg"
+ },
+ {
+  "n": 57,
+  "symbol": "AXISBANK",
+  "tf": "1h",
+  "price": 1408.8,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "=H \u2192 LL \u2192 LH \u2192 HL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "057-trend-AXISBANK-1h-reset-view.jpg"
+ },
+ {
+  "n": 58,
+  "symbol": "BAJAJ-AUTO",
+  "tf": "1h",
+  "price": 10293,
+  "verdict": "\u25bc DOWNTREND",
+  "swings": "LL \u2192 LH \u2192 LL \u2192 LH \u2192 DOWNTREND",
+  "leg": "",
+  "file": "058-trend-BAJAJ-AUTO-1h-reset-view.jpg"
+ },
+ {
+  "n": 59,
+  "symbol": "BAJAJFINSV",
+  "tf": "1h",
+  "price": 1813,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HH \u2192 LL \u2192 LH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "059-trend-BAJAJFINSV-1h-reset-view.jpg"
+ },
+ {
+  "n": 60,
+  "symbol": "BAJAJHFL",
+  "tf": "1h",
+  "price": 79.72,
+  "verdict": "\u25bc DOWNTREND",
+  "swings": "LH \u2192 LL \u2192 LH \u2192 LL \u2192 DOWNTREND",
+  "leg": "",
+  "file": "060-trend-BAJAJHFL-1h-reset-view.jpg"
+ },
+ {
+  "n": 61,
+  "symbol": "BAJAJHLDNG",
+  "tf": "1h",
+  "price": 12294,
+  "verdict": "\u25b2 UPTREND",
+  "swings": "HH \u2192 HL \u2192 HH \u2192 HL \u2192 UPTREND",
+  "leg": "",
+  "file": "061-trend-BAJAJHLDNG-1h-reset-view.jpg"
+ },
+ {
+  "n": 62,
+  "symbol": "BAJFINANCE",
+  "tf": "1h",
+  "price": 1084.8,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HH \u2192 LL \u2192 LH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "062-trend-BAJFINANCE-1h-reset-view.jpg"
+ },
+ {
+  "n": 63,
+  "symbol": "BALKRISIND",
+  "tf": "1h",
+  "price": 2341.9,
+  "verdict": "\u25ba SIDEWAYS",
+  "swings": "HH \u2192 LL \u2192 HH \u2192 HL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "063-trend-BALKRISIND-1h-reset-view.jpg"
+ },
+ {
+  "n": 64,
+  "symbol": "BALRAMCHIN",
+  "tf": "1h",
+  "price": 678.5,
+  "verdict": "\u25b2 UPTREND",
+  "swings": "HH \u2192 HL \u2192 HH \u2192 HL \u2192 UPTREND",
+  "leg": "",
+  "file": "064-trend-BALRAMCHIN-1h-reset-view.jpg"
+ },
+ {
+  "n": 65,
+  "symbol": "BANDHANBNK",
+  "tf": "1h",
+  "price": 165.45,
+  "verdict": "\u25bc DOWNTREND",
+  "swings": "LH \u2192 LL \u2192 LH \u2192 LL \u2192 DOWNTREND",
+  "leg": "",
+  "file": "065-trend-BANDHANBNK-1h-reset-view.jpg"
+ },
+ {
+  "n": 66,
+  "symbol": "BANKBARODA",
+  "tf": "1h",
+  "price": 277.95,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "LH \u2192 HL \u2192 HH \u2192 HL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "066-trend-BANKBARODA-1h-reset-view.jpg"
+ },
+ {
+  "n": 67,
+  "symbol": "BANKEX",
+  "tf": "1h",
+  "price": 71760.97,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "LH \u2192 HL \u2192 HH \u2192 HL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "067-trend-BANKEX-1h-reset-view.jpg"
+ },
+ {
+  "n": 68,
+  "symbol": "BANKINDIA",
+  "tf": "1h",
+  "price": 164.86,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HH \u2192 HL \u2192 LH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "068-trend-BANKINDIA-1h-reset-view.jpg"
+ },
+ {
+  "n": 69,
+  "symbol": "BANKNIFTY",
+  "tf": "1h",
+  "price": 63785.55,
+  "verdict": "\u25ba SIDEWAYS",
+  "swings": "LH \u2192 HL \u2192 HH \u2192 HL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "069-trend-BANKNIFTY-1h-reset-view.jpg"
+ },
+ {
+  "n": 70,
+  "symbol": "BASF",
+  "tf": "1h",
+  "price": 3018.7,
+  "verdict": "\u25b2 UPTREND",
+  "swings": "HH \u2192 HL \u2192 HH \u2192 HL \u2192 UPTREND",
+  "leg": "",
+  "file": "070-trend-BASF-1h-reset-view.jpg"
+ },
+ {
+  "n": 71,
+  "symbol": "BATAINDIA",
+  "tf": "1h",
+  "price": 618.85,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "LH \u2192 HL \u2192 LH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "071-trend-BATAINDIA-1h-reset-view.jpg"
+ },
+ {
+  "n": 72,
+  "symbol": "BAYERCROP",
+  "tf": "1h",
+  "price": 3385.1,
+  "verdict": "\u25ba SIDEWAYS (DOWN)",
+  "swings": "HL \u2192 LH \u2192 LL \u2192 LH \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "072-trend-BAYERCROP-1h-reset-view.jpg"
+ },
+ {
+  "n": 73,
+  "symbol": "BBTC",
+  "tf": "1h",
+  "price": 1292.1,
+  "verdict": "\u25ba SIDEWAYS",
+  "swings": "LH \u2192 LL \u2192 LH \u2192 HL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "073-trend-BBTC-1h-reset-view.jpg"
+ },
+ {
+  "n": 74,
+  "symbol": "BDL",
+  "tf": "1h",
+  "price": 1127,
+  "verdict": "\u25ba SIDEWAYS (DOWN)",
+  "swings": "LH \u2192 HL \u2192 HH \u2192 HL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "074-trend-BDL-1h-reset-view.jpg"
+ },
+ {
+  "n": 75,
+  "symbol": "BEL",
+  "tf": "1h",
+  "price": 417.5,
+  "verdict": "\u25ba SIDEWAYS",
+  "swings": "HH \u2192 HL \u2192 LH \u2192 HL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "075-trend-BEL-1h-reset-view.jpg"
+ },
+ {
+  "n": 76,
+  "symbol": "BEML",
+  "tf": "1h",
+  "price": 2376,
+  "verdict": "\u25ba SIDEWAYS (DOWN)",
+  "swings": "HH \u2192 LL \u2192 HH \u2192 HL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "076-trend-BEML-1h-reset-view.jpg"
+ },
+ {
+  "n": 77,
+  "symbol": "BERGEPAINT",
+  "tf": "1h",
+  "price": 478,
+  "verdict": "\u25ba SIDEWAYS (DOWN)",
+  "swings": "LL \u2192 HH \u2192 HL \u2192 LH \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "077-trend-BERGEPAINT-1h-reset-view.jpg"
+ },
+ {
+  "n": 78,
+  "symbol": "BHARATFORG",
+  "tf": "1h",
+  "price": 1792.5,
+  "verdict": "\u25b2 UPTREND",
+  "swings": "HH \u2192 HL \u2192 HH \u2192 HL \u2192 UPTREND",
+  "leg": "",
+  "file": "078-trend-BHARATFORG-1h-reset-view.jpg"
+ },
+ {
+  "n": 79,
+  "symbol": "BHARTIARTL",
+  "tf": "1h",
+  "price": 2050,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "=H \u2192 LL \u2192 LH \u2192 HL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "079-trend-BHARTIARTL-1h-reset-view.jpg"
+ },
+ {
+  "n": 80,
+  "symbol": "BHARTIHEXA",
+  "tf": "1h",
+  "price": 1514.9,
+  "verdict": "\u25ba SIDEWAYS (DOWN)",
+  "swings": "LH \u2192 HL \u2192 LH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "080-trend-BHARTIHEXA-1h-reset-view.jpg"
+ },
+ {
+  "n": 81,
+  "symbol": "BHEL",
+  "tf": "1h",
+  "price": 446.5,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "LH \u2192 HL \u2192 HH \u2192 HL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "081-trend-BHEL-1h-reset-view.jpg"
+ },
+ {
+  "n": 82,
+  "symbol": "BIKAJI",
+  "tf": "1h",
+  "price": 511,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HH \u2192 HL \u2192 HH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "082-trend-BIKAJI-1h-reset-view.jpg"
+ },
+ {
+  "n": 83,
+  "symbol": "BIOCON",
+  "tf": "1h",
+  "price": 365.25,
+  "verdict": "\u25ba SIDEWAYS",
+  "swings": "LL \u2192 HH \u2192 HL \u2192 HH \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "083-trend-BIOCON-1h-reset-view.jpg"
+ },
+ {
+  "n": 84,
+  "symbol": "BLS",
+  "tf": "1h",
+  "price": 223.75,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "=L \u2192 HH \u2192 LL \u2192 LH \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "084-trend-BLS-1h-reset-view.jpg"
+ },
+ {
+  "n": 85,
+  "symbol": "BLUEDART",
+  "tf": "1h",
+  "price": 4625,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "LH \u2192 LL \u2192 HH \u2192 HL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "085-trend-BLUEDART-1h-reset-view.jpg"
+ },
+ {
+  "n": 86,
+  "symbol": "BLUEJET",
+  "tf": "1h",
+  "price": 520,
+  "verdict": "\u25ba SIDEWAYS",
+  "swings": "LL \u2192 LH \u2192 HL \u2192 LH \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "086-trend-BLUEJET-1h-reset-view.jpg"
+ },
+ {
+  "n": 87,
+  "symbol": "BLUESTARCO",
+  "tf": "1h",
+  "price": 1737,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HH \u2192 LL \u2192 LH \u2192 HL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "087-trend-BLUESTARCO-1h-reset-view.jpg"
+ },
+ {
+  "n": 88,
+  "symbol": "BOSCHLTD",
+  "tf": "1h",
+  "price": 53810,
+  "verdict": "\u25b2 UPTREND",
+  "swings": "HH \u2192 HL \u2192 HH \u2192 HL \u2192 UPTREND",
+  "leg": "",
+  "file": "088-trend-BOSCHLTD-1h-reset-view.jpg"
+ },
+ {
+  "n": 89,
+  "symbol": "BPCL",
+  "tf": "1h",
+  "price": 290.95,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HH \u2192 HL \u2192 LH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "089-trend-BPCL-1h-reset-view.jpg"
+ },
+ {
+  "n": 90,
+  "symbol": "BRIGADE",
+  "tf": "1h",
+  "price": 617.35,
+  "verdict": "\u25bc DOWNTREND",
+  "swings": "LH \u2192 LL \u2192 LH \u2192 LL \u2192 DOWNTREND",
+  "leg": "new low forming (LL): SIDEWAYS \u2192 DOWN",
+  "file": "090-trend-BRIGADE-1h-reset-view.jpg"
+ },
+ {
+  "n": 91,
+  "symbol": "BRITANNIA",
+  "tf": "1h",
+  "price": 4870,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HH \u2192 HL \u2192 LH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "091-trend-BRITANNIA-1h-reset-view.jpg"
+ },
+ {
+  "n": 92,
+  "symbol": "BSE",
+  "tf": "1h",
+  "price": 3970,
+  "verdict": "\u25b2 UPTREND",
+  "swings": "HH \u2192 HL \u2192 HH \u2192 HL \u2192 UPTREND",
+  "leg": "",
+  "file": "092-trend-BSE-1h-reset-view.jpg"
+ },
+ {
+  "n": 93,
+  "symbol": "BSOFT",
+  "tf": "1h",
+  "price": 295.85,
+  "verdict": "\u25ba SIDEWAYS (DOWN)",
+  "swings": "LH \u2192 LL \u2192 LH \u2192 HL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "093-trend-BSOFT-1h-reset-view.jpg"
+ },
+ {
+  "n": 94,
+  "symbol": "CAMPUS",
+  "tf": "1h",
+  "price": 201.25,
+  "verdict": "\u25ba SIDEWAYS (DOWN)",
+  "swings": "LL \u2192 LH \u2192 LL \u2192 HH \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "094-trend-CAMPUS-1h-reset-view.jpg"
+ },
+ {
+  "n": 95,
+  "symbol": "CAMS",
+  "tf": "1h",
+  "price": 721.8,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HH \u2192 HL \u2192 LH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "095-trend-CAMS-1h-reset-view.jpg"
+ },
+ {
+  "n": 96,
+  "symbol": "CANBK",
+  "tf": "1h",
+  "price": 130.85,
+  "verdict": "\u25bc DOWNTREND",
+  "swings": "LH \u2192 LL \u2192 LH \u2192 LL \u2192 DOWNTREND",
+  "leg": "",
+  "file": "096-trend-CANBK-1h-reset-view.jpg"
+ },
+ {
+  "n": 97,
+  "symbol": "CANFINHOME",
+  "tf": "1h",
+  "price": 783.5,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "LH \u2192 HL \u2192 LH \u2192 HL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "097-trend-CANFINHOME-1h-reset-view.jpg"
+ },
+ {
+  "n": 98,
+  "symbol": "CAPLIPOINT",
+  "tf": "1h",
+  "price": 2039,
+  "verdict": "\u25ba SIDEWAYS (DOWN)",
+  "swings": "LH \u2192 HL \u2192 HH \u2192 HL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "098-trend-CAPLIPOINT-1h-reset-view.jpg"
+ },
+ {
+  "n": 99,
+  "symbol": "CARBORUNIV",
+  "tf": "1h",
+  "price": 1050,
+  "verdict": "\u25b2 UPTREND",
+  "swings": "HH \u2192 HL \u2192 HH \u2192 HL \u2192 UPTREND",
+  "leg": "",
+  "file": "099-trend-CARBORUNIV-1h-reset-view.jpg"
+ },
+ {
+  "n": 100,
+  "symbol": "CASTROLIND",
+  "tf": "1h",
+  "price": 189.15,
+  "verdict": "\u25bc DOWNTREND",
+  "swings": "LL \u2192 LH \u2192 LL \u2192 LH \u2192 DOWNTREND",
+  "leg": "",
+  "file": "100-trend-CASTROLIND-1h-reset-view.jpg"
+ },
+ {
+  "n": 101,
+  "symbol": "CCL",
+  "tf": "1h",
+  "price": 932.05,
+  "verdict": "\u25bc DOWNTREND",
+  "swings": "LL \u2192 LH \u2192 LL \u2192 LH \u2192 DOWNTREND",
+  "leg": "",
+  "file": "101-trend-CCL-1h-reset-view.jpg"
+ },
+ {
+  "n": 102,
+  "symbol": "CDSL",
+  "tf": "1h",
+  "price": 1425,
+  "verdict": "\u25ba SIDEWAYS (DOWN)",
+  "swings": "LH \u2192 LL \u2192 HH \u2192 HL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "102-trend-CDSL-1h-reset-view.jpg"
+ },
+ {
+  "n": 103,
+  "symbol": "CEATLTD",
+  "tf": "1h",
+  "price": 3535.2,
+  "verdict": "\u25bc DOWNTREND",
+  "swings": "LH \u2192 LL \u2192 LH \u2192 LL \u2192 DOWNTREND",
+  "leg": "new low forming (LL): SIDEWAYS \u2192 DOWN",
+  "file": "103-trend-CEATLTD-1h-reset-view.jpg"
+ },
+ {
+  "n": 104,
+  "symbol": "CENTRALBK",
+  "tf": "1h",
+  "price": 33.55,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HH \u2192 LL \u2192 LH \u2192 HL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "104-trend-CENTRALBK-1h-reset-view.jpg"
+ },
+ {
+  "n": 105,
+  "symbol": "CENTURYPLY",
+  "tf": "1h",
+  "price": 628.2,
+  "verdict": "\u25ba SIDEWAYS",
+  "swings": "LH \u2192 HL \u2192 HH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "105-trend-CENTURYPLY-1h-reset-view.jpg"
+ },
+ {
+  "n": 106,
+  "symbol": "CERA",
+  "tf": "1h",
+  "price": 5074,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HH \u2192 HL \u2192 LH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "106-trend-CERA-1h-reset-view.jpg"
+ },
+ {
+  "n": 107,
+  "symbol": "CESC",
+  "tf": "1h",
+  "price": 125.39,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "LH \u2192 HL \u2192 LH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "107-trend-CESC-1h-reset-view.jpg"
+ },
+ {
+  "n": 108,
+  "symbol": "CGCL",
+  "tf": "1h",
+  "price": 213.3,
+  "verdict": "\u25bc DOWNTREND",
+  "swings": "LH \u2192 LL \u2192 LH \u2192 LL \u2192 DOWNTREND",
+  "leg": "",
+  "file": "108-trend-CGCL-1h-reset-view.jpg"
+ },
+ {
+  "n": 109,
+  "symbol": "CGPOWER",
+  "tf": "1h",
+  "price": 818,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "LH \u2192 HL \u2192 HH \u2192 HL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "109-trend-CGPOWER-1h-reset-view.jpg"
+ },
+ {
+  "n": 110,
+  "symbol": "CHALET",
+  "tf": "1h",
+  "price": 882,
+  "verdict": "\u25ba SIDEWAYS (DOWN)",
+  "swings": "LL \u2192 LH \u2192 LL \u2192 HH \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "110-trend-CHALET-1h-reset-view.jpg"
+ },
+ {
+  "n": 111,
+  "symbol": "CHAMBLFERT",
+  "tf": "1h",
+  "price": 355.45,
+  "verdict": "\u25ba SIDEWAYS",
+  "swings": "=H \u2192 LL \u2192 HH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "111-trend-CHAMBLFERT-1h-reset-view.jpg"
+ },
+ {
+  "n": 112,
+  "symbol": "CHENNPETRO",
+  "tf": "1h",
+  "price": 1269.4,
+  "verdict": "\u25bc DOWNTREND",
+  "swings": "LH \u2192 LL \u2192 LH \u2192 LL \u2192 DOWNTREND",
+  "leg": "new low forming (LL): SIDEWAYS \u2192 DOWN",
+  "file": "112-trend-CHENNPETRO-1h-reset-view.jpg"
+ },
+ {
+  "n": 113,
+  "symbol": "CHOICEIN",
+  "tf": "1h",
+  "price": 765,
+  "verdict": "\u25ba SIDEWAYS (DOWN)",
+  "swings": "LL \u2192 LH \u2192 LL \u2192 HH \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "113-trend-CHOICEIN-1h-reset-view.jpg"
+ },
+ {
+  "n": 114,
+  "symbol": "CHOLAFIN",
+  "tf": "1h",
+  "price": 1778,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "=H \u2192 LL \u2192 LH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "114-trend-CHOLAFIN-1h-reset-view.jpg"
+ },
+ {
+  "n": 115,
+  "symbol": "CHOLAHLDNG",
+  "tf": "1h",
+  "price": 1400,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HH \u2192 HL \u2192 LH \u2192 HL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "115-trend-CHOLAHLDNG-1h-reset-view.jpg"
+ },
+ {
+  "n": 116,
+  "symbol": "CIPLA",
+  "tf": "1h",
+  "price": 1433.2,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HH \u2192 HL \u2192 LH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "116-trend-CIPLA-1h-reset-view.jpg"
+ },
+ {
+  "n": 117,
+  "symbol": "CLEAN",
+  "tf": "1h",
+  "price": 666.9,
+  "verdict": "\u25bc DOWNTREND",
+  "swings": "LL \u2192 LH \u2192 LL \u2192 LH \u2192 DOWNTREND",
+  "leg": "",
+  "file": "117-trend-CLEAN-1h-reset-view.jpg"
+ },
+ {
+  "n": 118,
+  "symbol": "COALINDIA",
+  "tf": "1h",
+  "price": 392.1,
+  "verdict": "\u25ba SIDEWAYS (DOWN)",
+  "swings": "LL \u2192 LH \u2192 LL \u2192 HH \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "118-trend-COALINDIA-1h-reset-view.jpg"
+ },
+ {
+  "n": 119,
+  "symbol": "COCHINSHIP",
+  "tf": "1h",
+  "price": 1133,
+  "verdict": "\u25ba SIDEWAYS (DOWN)",
+  "swings": "LH \u2192 HL \u2192 HH \u2192 HL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "119-trend-COCHINSHIP-1h-reset-view.jpg"
+ },
+ {
+  "n": 120,
+  "symbol": "COFORGE",
+  "tf": "1h",
+  "price": 2063,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HH \u2192 LL \u2192 LH \u2192 HL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "120-trend-COFORGE-1h-reset-view.jpg"
+ },
+ {
+  "n": 121,
+  "symbol": "COHANCE",
+  "tf": "1h",
+  "price": 489,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "LH \u2192 HL \u2192 LH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "121-trend-COHANCE-1h-reset-view.jpg"
+ },
+ {
+  "n": 122,
+  "symbol": "COLPAL",
+  "tf": "1h",
+  "price": 1760,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HH \u2192 HL \u2192 HH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "new low forming (LL): UP \u2192 SIDEWAYS",
+  "file": "122-trend-COLPAL-1h-reset-view.jpg"
+ },
+ {
+  "n": 123,
+  "symbol": "CONCOR",
+  "tf": "1h",
+  "price": 414,
+  "verdict": "\u25bc DOWNTREND",
+  "swings": "LH \u2192 LL \u2192 LH \u2192 LL \u2192 DOWNTREND",
+  "leg": "",
+  "file": "123-trend-CONCOR-1h-reset-view.jpg"
+ },
+ {
+  "n": 124,
+  "symbol": "CONCORDBIO",
+  "tf": "1h",
+  "price": 571,
+  "verdict": "\u25ba SIDEWAYS",
+  "swings": "LL \u2192 HH \u2192 HL \u2192 HH \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "124-trend-CONCORDBIO-1h-reset-view.jpg"
+ },
+ {
+  "n": 125,
+  "symbol": "COROMANDEL",
+  "tf": "1h",
+  "price": 1936,
+  "verdict": "\u25ba SIDEWAYS",
+  "swings": "HH \u2192 LL \u2192 LH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "125-trend-COROMANDEL-1h-reset-view.jpg"
+ },
+ {
+  "n": 126,
+  "symbol": "CRAFTSMAN",
+  "tf": "1h",
+  "price": 12019,
+  "verdict": "\u25ba SIDEWAYS (DOWN)",
+  "swings": "HL \u2192 LH \u2192 LL \u2192 HH \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "126-trend-CRAFTSMAN-1h-reset-view.jpg"
+ },
+ {
+  "n": 127,
+  "symbol": "CREDITACC",
+  "tf": "1h",
+  "price": 970,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "LH \u2192 HL \u2192 HH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "127-trend-CREDITACC-1h-reset-view.jpg"
+ },
+ {
+  "n": 128,
+  "symbol": "CRISIL",
+  "tf": "1h",
+  "price": 3908.9,
+  "verdict": "\u25bc DOWNTREND",
+  "swings": "LH \u2192 LL \u2192 LH \u2192 LL \u2192 DOWNTREND",
+  "leg": "",
+  "file": "128-trend-CRISIL-1h-reset-view.jpg"
+ },
+ {
+  "n": 129,
+  "symbol": "CROMPTON",
+  "tf": "1h",
+  "price": 211.8,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HH \u2192 HL \u2192 LH \u2192 =L \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "129-trend-CROMPTON-1h-reset-view.jpg"
+ },
+ {
+  "n": 130,
+  "symbol": "CRUDEOIL",
+  "tf": "1h",
+  "price": 8033,
+  "verdict": "\u25ba SIDEWAYS (DOWN)",
+  "swings": "HL \u2192 HH \u2192 LL \u2192 HH \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "130-trend-CRUDEOIL-1h-reset-view.jpg"
+ },
+ {
+  "n": 131,
+  "symbol": "CUB",
+  "tf": "1h",
+  "price": 236.7,
+  "verdict": "\u25ba SIDEWAYS (DOWN)",
+  "swings": "LL \u2192 LH \u2192 LL \u2192 HH \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "131-trend-CUB-1h-reset-view.jpg"
+ },
+ {
+  "n": 132,
+  "symbol": "CUMMINSIND",
+  "tf": "1h",
+  "price": 4282,
+  "verdict": "\u25b2 UPTREND",
+  "swings": "HH \u2192 HL \u2192 HH \u2192 HL \u2192 UPTREND",
+  "leg": "",
+  "file": "132-trend-CUMMINSIND-1h-reset-view.jpg"
+ },
+ {
+  "n": 133,
+  "symbol": "CYIENT",
+  "tf": "1h",
+  "price": 1225,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HL \u2192 LH \u2192 LL \u2192 HH \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "133-trend-CYIENT-1h-reset-view.jpg"
+ },
+ {
+  "n": 134,
+  "symbol": "DABUR",
+  "tf": "1h",
+  "price": 411,
+  "verdict": "\u25ba SIDEWAYS",
+  "swings": "LH \u2192 LL \u2192 HH \u2192 HL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "134-trend-DABUR-1h-reset-view.jpg"
+ },
+ {
+  "n": 135,
+  "symbol": "DALBHARAT",
+  "tf": "1h",
+  "price": 1476.9,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HH \u2192 HL \u2192 HH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "135-trend-DALBHARAT-1h-reset-view.jpg"
+ },
+ {
+  "n": 136,
+  "symbol": "DATAPATTNS",
+  "tf": "1h",
+  "price": 4370,
+  "verdict": "\u25b2 UPTREND",
+  "swings": "HH \u2192 HL \u2192 HH \u2192 HL \u2192 UPTREND",
+  "leg": "",
+  "file": "136-trend-DATAPATTNS-1h-reset-view.jpg"
+ },
+ {
+  "n": 137,
+  "symbol": "DCMSHRIRAM",
+  "tf": "1h",
+  "price": 905,
+  "verdict": "\u25ba SIDEWAYS (DOWN)",
+  "swings": "LL \u2192 LH \u2192 LL \u2192 HH \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "137-trend-DCMSHRIRAM-1h-reset-view.jpg"
+ },
+ {
+  "n": 138,
+  "symbol": "DEEPAKFERT",
+  "tf": "1h",
+  "price": 1528,
+  "verdict": "\u25b2 UPTREND",
+  "swings": "HL \u2192 HH \u2192 HL \u2192 HH \u2192 UPTREND",
+  "leg": "",
+  "file": "138-trend-DEEPAKFERT-1h-reset-view.jpg"
+ },
+ {
+  "n": 139,
+  "symbol": "DEEPAKNTR",
+  "tf": "1h",
+  "price": 1558,
+  "verdict": "\u25ba SIDEWAYS (DOWN)",
+  "swings": "LH \u2192 LL \u2192 LH \u2192 HL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "139-trend-DEEPAKNTR-1h-reset-view.jpg"
+ },
+ {
+  "n": 140,
+  "symbol": "DELHIVERY",
+  "tf": "1h",
+  "price": 458.8,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "=H \u2192 HL \u2192 HH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "140-trend-DELHIVERY-1h-reset-view.jpg"
+ },
+ {
+  "n": 141,
+  "symbol": "DEVYANI",
+  "tf": "1h",
+  "price": 126,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HH \u2192 HL \u2192 HH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "141-trend-DEVYANI-1h-reset-view.jpg"
+ },
+ {
+  "n": 142,
+  "symbol": "DIVISLAB",
+  "tf": "1h",
+  "price": 12450,
+  "verdict": "\u25b2 UPTREND",
+  "swings": "HL \u2192 HH \u2192 HL \u2192 HH \u2192 UPTREND",
+  "leg": "",
+  "file": "142-trend-DIVISLAB-1h-reset-view.jpg"
+ },
+ {
+  "n": 143,
+  "symbol": "DIXON",
+  "tf": "1h",
+  "price": 13187,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "LL \u2192 HH \u2192 HL \u2192 HH \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "143-trend-DIXON-1h-reset-view.jpg"
+ },
+ {
+  "n": 144,
+  "symbol": "DLF",
+  "tf": "1h",
+  "price": 794.9,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HH \u2192 HL \u2192 =H \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "144-trend-DLF-1h-reset-view.jpg"
+ },
+ {
+  "n": 145,
+  "symbol": "DMART",
+  "tf": "1h",
+  "price": 3555,
+  "verdict": "\u25b2 UPTREND",
+  "swings": "HH \u2192 HL \u2192 HH \u2192 HL \u2192 UPTREND",
+  "leg": "",
+  "file": "145-trend-DMART-1h-reset-view.jpg"
+ },
+ {
+  "n": 146,
+  "symbol": "DOMS",
+  "tf": "1h",
+  "price": 2217,
+  "verdict": "\u25b2 UPTREND",
+  "swings": "HH \u2192 HL \u2192 HH \u2192 HL \u2192 UPTREND",
+  "leg": "",
+  "file": "146-trend-DOMS-1h-reset-view.jpg"
+ },
+ {
+  "n": 147,
+  "symbol": "DRREDDY",
+  "tf": "1h",
+  "price": 1365.8,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HH \u2192 LL \u2192 LH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "147-trend-DRREDDY-1h-reset-view.jpg"
+ },
+ {
+  "n": 148,
+  "symbol": "EICHERMOT",
+  "tf": "1h",
+  "price": 8100,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HL \u2192 LH \u2192 LL \u2192 LH \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "148-trend-EICHERMOT-1h-reset-view.jpg"
+ },
+ {
+  "n": 149,
+  "symbol": "EIDPARRY",
+  "tf": "1h",
+  "price": 662.55,
+  "verdict": "\u25ba SIDEWAYS (DOWN)",
+  "swings": "HH \u2192 HL \u2192 HH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "149-trend-EIDPARRY-1h-reset-view.jpg"
+ },
+ {
+  "n": 150,
+  "symbol": "EIHOTEL",
+  "tf": "1h",
+  "price": 361,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "LL \u2192 HH \u2192 HL \u2192 HH \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "150-trend-EIHOTEL-1h-reset-view.jpg"
+ },
+ {
+  "n": 151,
+  "symbol": "ELECON",
+  "tf": "1h",
+  "price": 446.85,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HH \u2192 LL \u2192 HH \u2192 HL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "151-trend-ELECON-1h-reset-view.jpg"
+ },
+ {
+  "n": 152,
+  "symbol": "ELGIEQUIP",
+  "tf": "1h",
+  "price": 562.05,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "LL \u2192 LH \u2192 HL \u2192 LH \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "152-trend-ELGIEQUIP-1h-reset-view.jpg"
+ },
+ {
+  "n": 153,
+  "symbol": "EMAMILTD",
+  "tf": "1h",
+  "price": 424.65,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HL \u2192 HH \u2192 =L \u2192 LH \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "153-trend-EMAMILTD-1h-reset-view.jpg"
+ },
+ {
+  "n": 154,
+  "symbol": "EMCURE",
+  "tf": "1h",
+  "price": 2218,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HH \u2192 HL \u2192 HH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "154-trend-EMCURE-1h-reset-view.jpg"
+ },
+ {
+  "n": 155,
+  "symbol": "ENDURANCE",
+  "tf": "1h",
+  "price": 2570.4,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HL \u2192 LH \u2192 LL \u2192 LH \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "155-trend-ENDURANCE-1h-reset-view.jpg"
+ },
+ {
+  "n": 156,
+  "symbol": "ENERGY",
+  "tf": "1h",
+  "price": 37.54,
+  "verdict": "\u25ba SIDEWAYS (DOWN)",
+  "swings": "LH \u2192 HL \u2192 HH \u2192 HL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "156-trend-ENERGY-1h-reset-view.jpg"
+ },
+ {
+  "n": 157,
+  "symbol": "ENGINERSIN",
+  "tf": "1h",
+  "price": 305.8,
+  "verdict": "\u25ba SIDEWAYS (DOWN)",
+  "swings": "LL \u2192 HH \u2192 HL \u2192 HH \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "157-trend-ENGINERSIN-1h-reset-view.jpg"
+ },
+ {
+  "n": 158,
+  "symbol": "ERIS",
+  "tf": "1h",
+  "price": 1295,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "LH \u2192 HL \u2192 HH \u2192 HL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "158-trend-ERIS-1h-reset-view.jpg"
+ },
+ {
+  "n": 159,
+  "symbol": "ESCORTS",
+  "tf": "1h",
+  "price": 2714.9,
+  "verdict": "\u25b2 UPTREND",
+  "swings": "HH \u2192 HL \u2192 HH \u2192 HL \u2192 UPTREND",
+  "leg": "",
+  "file": "159-trend-ESCORTS-1h-reset-view.jpg"
+ },
+ {
+  "n": 160,
+  "symbol": "ETERNAL",
+  "tf": "1h",
+  "price": 373.6,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "LH \u2192 LL \u2192 HH \u2192 HL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "160-trend-ETERNAL-1h-reset-view.jpg"
+ },
+ {
+  "n": 161,
+  "symbol": "EXIDEIND",
+  "tf": "1h",
+  "price": 382.25,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HH \u2192 LL \u2192 LH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "161-trend-EXIDEIND-1h-reset-view.jpg"
+ },
+ {
+  "n": 162,
+  "symbol": "FACT",
+  "tf": "1h",
+  "price": 778.1,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "LL \u2192 HH \u2192 HL \u2192 LH \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "162-trend-FACT-1h-reset-view.jpg"
+ },
+ {
+  "n": 163,
+  "symbol": "FEDERALBNK",
+  "tf": "1h",
+  "price": 357,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HH \u2192 LL \u2192 HH \u2192 HL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "163-trend-FEDERALBNK-1h-reset-view.jpg"
+ },
+ {
+  "n": 164,
+  "symbol": "FINCABLES",
+  "tf": "1h",
+  "price": 1224,
+  "verdict": "\u25ba SIDEWAYS (DOWN)",
+  "swings": "LL \u2192 HH \u2192 HL \u2192 LH \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "164-trend-FINCABLES-1h-reset-view.jpg"
+ },
+ {
+  "n": 165,
+  "symbol": "FINNIFTY",
+  "tf": "1h",
+  "price": 28635.3,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "LH \u2192 HL \u2192 =H \u2192 HL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "165-trend-FINNIFTY-1h-reset-view.jpg"
+ },
+ {
+  "n": 166,
+  "symbol": "FINPIPE",
+  "tf": "1h",
+  "price": 143.5,
+  "verdict": "\u25ba SIDEWAYS (DOWN)",
+  "swings": "LH \u2192 HL \u2192 HH \u2192 =L \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "166-trend-FINPIPE-1h-reset-view.jpg"
+ },
+ {
+  "n": 167,
+  "symbol": "FIRSTCRY",
+  "tf": "1h",
+  "price": 165.6,
+  "verdict": "\u25ba SIDEWAYS (DOWN)",
+  "swings": "LH \u2192 LL \u2192 LH \u2192 HL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "167-trend-FIRSTCRY-1h-reset-view.jpg"
+ },
+ {
+  "n": 168,
+  "symbol": "FIVESTAR",
+  "tf": "1h",
+  "price": 376.45,
+  "verdict": "\u25bc DOWNTREND",
+  "swings": "LH \u2192 LL \u2192 LH \u2192 LL \u2192 DOWNTREND",
+  "leg": "",
+  "file": "168-trend-FIVESTAR-1h-reset-view.jpg"
+ },
+ {
+  "n": 169,
+  "symbol": "FLUOROCHEM",
+  "tf": "1h",
+  "price": 4865.9,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "LH \u2192 LL \u2192 LH \u2192 HL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "169-trend-FLUOROCHEM-1h-reset-view.jpg"
+ },
+ {
+  "n": 170,
+  "symbol": "FORCEMOT",
+  "tf": "1h",
+  "price": 22725,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HL \u2192 LH \u2192 LL \u2192 HH \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "170-trend-FORCEMOT-1h-reset-view.jpg"
+ },
+ {
+  "n": 171,
+  "symbol": "FORTIS",
+  "tf": "1h",
+  "price": 806,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HH \u2192 HL \u2192 HH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "171-trend-FORTIS-1h-reset-view.jpg"
+ },
+ {
+  "n": 172,
+  "symbol": "FSL",
+  "tf": "1h",
+  "price": 272.8,
+  "verdict": "\u25bc DOWNTREND",
+  "swings": "LH \u2192 LL \u2192 LH \u2192 LL \u2192 DOWNTREND",
+  "leg": "",
+  "file": "172-trend-FSL-1h-reset-view.jpg"
+ },
+ {
+  "n": 173,
+  "symbol": "GAIL",
+  "tf": "1h",
+  "price": 189.44,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "LL \u2192 LH \u2192 LL \u2192 HH \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "173-trend-GAIL-1h-reset-view.jpg"
+ },
+ {
+  "n": 174,
+  "symbol": "GESHIP",
+  "tf": "1h",
+  "price": 1659.8,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "LH \u2192 HL \u2192 HH \u2192 HL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "174-trend-GESHIP-1h-reset-view.jpg"
+ },
+ {
+  "n": 175,
+  "symbol": "GICRE",
+  "tf": "1h",
+  "price": 338.25,
+  "verdict": "\u25b2 UPTREND",
+  "swings": "HH \u2192 HL \u2192 HH \u2192 HL \u2192 UPTREND",
+  "leg": "",
+  "file": "175-trend-GICRE-1h-reset-view.jpg"
+ },
+ {
+  "n": 176,
+  "symbol": "GILLETTE",
+  "tf": "1h",
+  "price": 7305,
+  "verdict": "\u25ba SIDEWAYS (DOWN)",
+  "swings": "LL \u2192 HH \u2192 HL \u2192 HH \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "176-trend-GILLETTE-1h-reset-view.jpg"
+ },
+ {
+  "n": 177,
+  "symbol": "GLAND",
+  "tf": "1h",
+  "price": 3442.7,
+  "verdict": "\u25b2 UPTREND",
+  "swings": "HH \u2192 HL \u2192 HH \u2192 HL \u2192 UPTREND",
+  "leg": "",
+  "file": "177-trend-GLAND-1h-reset-view.jpg"
+ },
+ {
+  "n": 178,
+  "symbol": "GLAXO",
+  "tf": "1h",
+  "price": 2881,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HL \u2192 HH \u2192 HL \u2192 LH \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "178-trend-GLAXO-1h-reset-view.jpg"
+ },
+ {
+  "n": 179,
+  "symbol": "GLENMARK",
+  "tf": "1h",
+  "price": 2912.4,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "=L \u2192 HH \u2192 HL \u2192 HH \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "179-trend-GLENMARK-1h-reset-view.jpg"
+ },
+ {
+  "n": 180,
+  "symbol": "GMDCLTD",
+  "tf": "1h",
+  "price": 457,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HH \u2192 HL \u2192 LH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "180-trend-GMDCLTD-1h-reset-view.jpg"
+ },
+ {
+  "n": 181,
+  "symbol": "GMRAIRPORT",
+  "tf": "1h",
+  "price": 98.89,
+  "verdict": "\u25bc DOWNTREND",
+  "swings": "LH \u2192 LL \u2192 LH \u2192 LL \u2192 DOWNTREND",
+  "leg": "",
+  "file": "181-trend-GMRAIRPORT-1h-reset-view.jpg"
+ },
+ {
+  "n": 182,
+  "symbol": "GODFRYPHLP",
+  "tf": "1h",
+  "price": 1785,
+  "verdict": "\u25ba SIDEWAYS (DOWN)",
+  "swings": "LH \u2192 LL \u2192 HH \u2192 HL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "182-trend-GODFRYPHLP-1h-reset-view.jpg"
+ },
+ {
+  "n": 183,
+  "symbol": "GODIGIT",
+  "tf": "1h",
+  "price": 243,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HH \u2192 HL \u2192 LH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "183-trend-GODIGIT-1h-reset-view.jpg"
+ },
+ {
+  "n": 184,
+  "symbol": "GODREJAGRO",
+  "tf": "1h",
+  "price": 593,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HH \u2192 HL \u2192 LH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "184-trend-GODREJAGRO-1h-reset-view.jpg"
+ },
+ {
+  "n": 185,
+  "symbol": "GODREJCP",
+  "tf": "1h",
+  "price": 934,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HH \u2192 =L \u2192 LH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "185-trend-GODREJCP-1h-reset-view.jpg"
+ },
+ {
+  "n": 186,
+  "symbol": "GODREJIND",
+  "tf": "1h",
+  "price": 1074,
+  "verdict": "\u25ba SIDEWAYS (DOWN)",
+  "swings": "LH \u2192 LL \u2192 HH \u2192 HL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "186-trend-GODREJIND-1h-reset-view.jpg"
+ },
+ {
+  "n": 187,
+  "symbol": "GODREJPROP",
+  "tf": "1h",
+  "price": 1878.7,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HH \u2192 HL \u2192 LH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "187-trend-GODREJPROP-1h-reset-view.jpg"
+ },
+ {
+  "n": 188,
+  "symbol": "GOLD",
+  "tf": "1h",
+  "price": 126696,
+  "verdict": "\u25ba SIDEWAYS (DOWN)",
+  "swings": "HL \u2192 LH \u2192 LL \u2192 HH \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "188-trend-GOLD-1h-reset-view.jpg"
+ },
+ {
+  "n": 189,
+  "symbol": "GOLDBEES",
+  "tf": "1h",
+  "price": 102.13,
+  "verdict": "\u25ba SIDEWAYS (DOWN)",
+  "swings": "LH \u2192 LL \u2192 HH \u2192 HL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "189-trend-GOLDBEES-1h-reset-view.jpg"
+ },
+ {
+  "n": 190,
+  "symbol": "GPIL",
+  "tf": "1h",
+  "price": 206.1,
+  "verdict": "\u25ba SIDEWAYS (DOWN)",
+  "swings": "HH \u2192 HL \u2192 LH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "190-trend-GPIL-1h-reset-view.jpg"
+ },
+ {
+  "n": 191,
+  "symbol": "GRANULES",
+  "tf": "1h",
+  "price": 834.2,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "LL \u2192 HH \u2192 HL \u2192 LH \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "191-trend-GRANULES-1h-reset-view.jpg"
+ },
+ {
+  "n": 192,
+  "symbol": "GRAPHITE",
+  "tf": "1h",
+  "price": 817,
+  "verdict": "\u25b2 UPTREND",
+  "swings": "HL \u2192 HH \u2192 HL \u2192 HH \u2192 UPTREND",
+  "leg": "",
+  "file": "192-trend-GRAPHITE-1h-reset-view.jpg"
+ },
+ {
+  "n": 193,
+  "symbol": "GRASIM",
+  "tf": "1h",
+  "price": 3112,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HH \u2192 HL \u2192 HH \u2192 =L \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "193-trend-GRASIM-1h-reset-view.jpg"
+ },
+ {
+  "n": 194,
+  "symbol": "GRAVITA",
+  "tf": "1h",
+  "price": 1497,
+  "verdict": "\u25ba SIDEWAYS (DOWN)",
+  "swings": "=L \u2192 LH \u2192 LL \u2192 HH \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "194-trend-GRAVITA-1h-reset-view.jpg"
+ },
+ {
+  "n": 195,
+  "symbol": "GRSE",
+  "tf": "1h",
+  "price": 2183,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "LH \u2192 HL \u2192 HH \u2192 HL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "195-trend-GRSE-1h-reset-view.jpg"
+ },
+ {
+  "n": 196,
+  "symbol": "GUJENERGY",
+  "tf": "1h",
+  "price": 242.5,
+  "verdict": "\u25b2 UPTREND",
+  "swings": "HH \u2192 HL \u2192 HH \u2192 HL \u2192 UPTREND",
+  "leg": "",
+  "file": "196-trend-GUJENERGY-1h-reset-view.jpg"
+ },
+ {
+  "n": 197,
+  "symbol": "GVT&D",
+  "tf": "1h",
+  "price": 4340,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "LH \u2192 HL \u2192 HH \u2192 HL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "197-trend-GVTandD-1h-reset-view.jpg"
+ },
+ {
+  "n": 198,
+  "symbol": "HAL",
+  "tf": "1h",
+  "price": 5460,
+  "verdict": "\u25ba SIDEWAYS",
+  "swings": "HL \u2192 HH \u2192 LL \u2192 HH \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "198-trend-HAL-1h-reset-view.jpg"
+ },
+ {
+  "n": 199,
+  "symbol": "HAPPSTMNDS",
+  "tf": "1h",
+  "price": 280,
+  "verdict": "\u25ba SIDEWAYS (DOWN)",
+  "swings": "LH \u2192 HL \u2192 LH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "199-trend-HAPPSTMNDS-1h-reset-view.jpg"
+ },
+ {
+  "n": 200,
+  "symbol": "HAVELLS",
+  "tf": "1h",
+  "price": 1117,
+  "verdict": "\u25bc DOWNTREND",
+  "swings": "LL \u2192 LH \u2192 LL \u2192 LH \u2192 DOWNTREND",
+  "leg": "",
+  "file": "200-trend-HAVELLS-1h-reset-view.jpg"
+ },
+ {
+  "n": 201,
+  "symbol": "HBLENGINE",
+  "tf": "1h",
+  "price": 738,
+  "verdict": "\u25ba SIDEWAYS (DOWN)",
+  "swings": "HL \u2192 HH \u2192 LL \u2192 LH \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "201-trend-HBLENGINE-1h-reset-view.jpg"
+ },
+ {
+  "n": 202,
+  "symbol": "HCLTECH",
+  "tf": "1h",
+  "price": 1395,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "LH \u2192 HL \u2192 LH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "202-trend-HCLTECH-1h-reset-view.jpg"
+ },
+ {
+  "n": 203,
+  "symbol": "HDFCAMC",
+  "tf": "1h",
+  "price": 2606,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HH \u2192 HL \u2192 LH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "203-trend-HDFCAMC-1h-reset-view.jpg"
+ },
+ {
+  "n": 204,
+  "symbol": "HDFCBANK",
+  "tf": "1h",
+  "price": 858.15,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HH \u2192 HL \u2192 HH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "204-trend-HDFCBANK-1h-reset-view.jpg"
+ },
+ {
+  "n": 205,
+  "symbol": "HDFCLIFE",
+  "tf": "1h",
+  "price": 585.45,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "=H \u2192 LL \u2192 LH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "205-trend-HDFCLIFE-1h-reset-view.jpg"
+ },
+ {
+  "n": 206,
+  "symbol": "HEG",
+  "tf": "1h",
+  "price": 376,
+  "verdict": "\u25b2 UPTREND",
+  "swings": "HL \u2192 HH \u2192 HL \u2192 HH \u2192 UPTREND",
+  "leg": "",
+  "file": "206-trend-HEG-1h-reset-view.jpg"
+ },
+ {
+  "n": 207,
+  "symbol": "HEROMOTOCO",
+  "tf": "1h",
+  "price": 5352,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HH \u2192 HL \u2192 LH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "207-trend-HEROMOTOCO-1h-reset-view.jpg"
+ },
+ {
+  "n": 208,
+  "symbol": "HEXT",
+  "tf": "1h",
+  "price": 480.3,
+  "verdict": "\u25ba SIDEWAYS (DOWN)",
+  "swings": "HL \u2192 HH \u2192 LL \u2192 LH \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "208-trend-HEXT-1h-reset-view.jpg"
+ },
+ {
+  "n": 209,
+  "symbol": "HFCL",
+  "tf": "1h",
+  "price": 177.77,
+  "verdict": "\u25ba SIDEWAYS (DOWN)",
+  "swings": "LH \u2192 LL \u2192 LH \u2192 HL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "209-trend-HFCL-1h-reset-view.jpg"
+ },
+ {
+  "n": 210,
+  "symbol": "HINDALCO",
+  "tf": "1h",
+  "price": 921.4,
+  "verdict": "\u25ba SIDEWAYS (DOWN)",
+  "swings": "HH \u2192 HL \u2192 LH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "210-trend-HINDALCO-1h-reset-view.jpg"
+ },
+ {
+  "n": 211,
+  "symbol": "HINDCOPPER",
+  "tf": "1h",
+  "price": 406.35,
+  "verdict": "\u25ba SIDEWAYS (DOWN)",
+  "swings": "LH \u2192 LL \u2192 LH \u2192 HL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "211-trend-HINDCOPPER-1h-reset-view.jpg"
+ },
+ {
+  "n": 212,
+  "symbol": "HINDPETRO",
+  "tf": "1h",
+  "price": 371.5,
+  "verdict": "\u25bc DOWNTREND",
+  "swings": "LH \u2192 LL \u2192 LH \u2192 LL \u2192 DOWNTREND",
+  "leg": "",
+  "file": "212-trend-HINDPETRO-1h-reset-view.jpg"
+ },
+ {
+  "n": 213,
+  "symbol": "HINDUNILVR",
+  "tf": "1h",
+  "price": 2150.3,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HH \u2192 HL \u2192 =H \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "213-trend-HINDUNILVR-1h-reset-view.jpg"
+ },
+ {
+  "n": 214,
+  "symbol": "HINDZINC",
+  "tf": "1h",
+  "price": 544.6,
+  "verdict": "\u25b2 UPTREND",
+  "swings": "HH \u2192 HL \u2192 HH \u2192 HL \u2192 UPTREND",
+  "leg": "",
+  "file": "214-trend-HINDZINC-1h-reset-view.jpg"
+ },
+ {
+  "n": 215,
+  "symbol": "HOMEFIRST",
+  "tf": "1h",
+  "price": 958,
+  "verdict": "\u25ba SIDEWAYS (DOWN)",
+  "swings": "HH \u2192 LL \u2192 LH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "215-trend-HOMEFIRST-1h-reset-view.jpg"
+ },
+ {
+  "n": 216,
+  "symbol": "HONASA",
+  "tf": "1h",
+  "price": 538.3,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "LL \u2192 LH \u2192 HL \u2192 HH \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "216-trend-HONASA-1h-reset-view.jpg"
+ },
+ {
+  "n": 217,
+  "symbol": "HONAUT",
+  "tf": "1h",
+  "price": 29130,
+  "verdict": "\u25ba SIDEWAYS (DOWN)",
+  "swings": "HH \u2192 LL \u2192 LH \u2192 HL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "217-trend-HONAUT-1h-reset-view.jpg"
+ },
+ {
+  "n": 218,
+  "symbol": "HSCL",
+  "tf": "1h",
+  "price": 543.2,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HH \u2192 LL \u2192 LH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "218-trend-HSCL-1h-reset-view.jpg"
+ },
+ {
+  "n": 219,
+  "symbol": "HUDCO",
+  "tf": "1h",
+  "price": 151.39,
+  "verdict": "\u25bc DOWNTREND",
+  "swings": "LH \u2192 LL \u2192 LH \u2192 LL \u2192 DOWNTREND",
+  "leg": "new low forming (LL): SIDEWAYS \u2192 DOWN",
+  "file": "219-trend-HUDCO-1h-reset-view.jpg"
+ },
+ {
+  "n": 220,
+  "symbol": "HYUNDAI",
+  "tf": "1h",
+  "price": 1958,
+  "verdict": "\u25ba SIDEWAYS (DOWN)",
+  "swings": "LH \u2192 =L \u2192 LH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "220-trend-HYUNDAI-1h-reset-view.jpg"
+ },
+ {
+  "n": 221,
+  "symbol": "ICICIBANK",
+  "tf": "1h",
+  "price": 1650,
+  "verdict": "\u25ba SIDEWAYS (DOWN)",
+  "swings": "HH \u2192 =L \u2192 HH \u2192 HL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "221-trend-ICICIBANK-1h-reset-view.jpg"
+ },
+ {
+  "n": 222,
+  "symbol": "ICICIGI",
+  "tf": "1h",
+  "price": 1689.6,
+  "verdict": "\u25ba SIDEWAYS (DOWN)",
+  "swings": "HH \u2192 HL \u2192 LH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "222-trend-ICICIGI-1h-reset-view.jpg"
+ },
+ {
+  "n": 223,
+  "symbol": "ICICIPRULI",
+  "tf": "1h",
+  "price": 488.9,
+  "verdict": "\u25b2 UPTREND",
+  "swings": "HH \u2192 HL \u2192 HH \u2192 HL \u2192 UPTREND",
+  "leg": "",
+  "file": "223-trend-ICICIPRULI-1h-reset-view.jpg"
+ },
+ {
+  "n": 224,
+  "symbol": "IDBI",
+  "tf": "1h",
+  "price": 75.75,
+  "verdict": "\u25bc DOWNTREND",
+  "swings": "LH \u2192 LL \u2192 LH \u2192 LL \u2192 DOWNTREND",
+  "leg": "",
+  "file": "224-trend-IDBI-1h-reset-view.jpg"
+ },
+ {
+  "n": 225,
+  "symbol": "IDFCFIRSTB",
+  "tf": "1h",
+  "price": 87.59,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HH \u2192 HL \u2192 =H \u2192 =L \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "225-trend-IDFCFIRSTB-1h-reset-view.jpg"
+ },
+ {
+  "n": 226,
+  "symbol": "IEX",
+  "tf": "1h",
+  "price": 110.25,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "=L \u2192 HH \u2192 =L \u2192 LH \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "226-trend-IEX-1h-reset-view.jpg"
+ },
+ {
+  "n": 227,
+  "symbol": "IFCI",
+  "tf": "1h",
+  "price": 55.53,
+  "verdict": "\u25bc DOWNTREND",
+  "swings": "LH \u2192 LL \u2192 LH \u2192 LL \u2192 DOWNTREND",
+  "leg": "",
+  "file": "227-trend-IFCI-1h-reset-view.jpg"
+ },
+ {
+  "n": 228,
+  "symbol": "IGIL",
+  "tf": "1h",
+  "price": 495,
+  "verdict": "\u25b2 UPTREND",
+  "swings": "HL \u2192 HH \u2192 HL \u2192 HH \u2192 UPTREND",
+  "leg": "",
+  "file": "228-trend-IGIL-1h-reset-view.jpg"
+ },
+ {
+  "n": 229,
+  "symbol": "IGL",
+  "tf": "1h",
+  "price": 152.6,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HH \u2192 LL \u2192 HH \u2192 HL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "229-trend-IGL-1h-reset-view.jpg"
+ },
+ {
+  "n": 230,
+  "symbol": "IIFL",
+  "tf": "1h",
+  "price": 555,
+  "verdict": "\u25bc DOWNTREND",
+  "swings": "LH \u2192 LL \u2192 LH \u2192 LL \u2192 DOWNTREND",
+  "leg": "",
+  "file": "230-trend-IIFL-1h-reset-view.jpg"
+ },
+ {
+  "n": 231,
+  "symbol": "IKS",
+  "tf": "1h",
+  "price": 1620.1,
+  "verdict": "\u25ba SIDEWAYS (DOWN)",
+  "swings": "HL \u2192 LH \u2192 LL \u2192 HH \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "231-trend-IKS-1h-reset-view.jpg"
+ },
+ {
+  "n": 232,
+  "symbol": "INDGN",
+  "tf": "1h",
+  "price": 671.85,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HH \u2192 HL \u2192 LH \u2192 =L \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "232-trend-INDGN-1h-reset-view.jpg"
+ },
+ {
+  "n": 233,
+  "symbol": "INDHOTEL",
+  "tf": "1h",
+  "price": 921,
+  "verdict": "\u25ba SIDEWAYS",
+  "swings": "LL \u2192 HH \u2192 HL \u2192 LH \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "233-trend-INDHOTEL-1h-reset-view.jpg"
+ },
+ {
+  "n": 234,
+  "symbol": "INDIACEM",
+  "tf": "1h",
+  "price": 314.05,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "LH \u2192 LL \u2192 LH \u2192 HL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "234-trend-INDIACEM-1h-reset-view.jpg"
+ },
+ {
+  "n": 235,
+  "symbol": "INDIAMART",
+  "tf": "1h",
+  "price": 1551,
+  "verdict": "\u25ba SIDEWAYS (DOWN)",
+  "swings": "LH \u2192 HL \u2192 HH \u2192 HL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "235-trend-INDIAMART-1h-reset-view.jpg"
+ },
+ {
+  "n": 236,
+  "symbol": "INDIANB",
+  "tf": "1h",
+  "price": 921,
+  "verdict": "\u25ba SIDEWAYS",
+  "swings": "LH \u2192 HL \u2192 HH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "236-trend-INDIANB-1h-reset-view.jpg"
+ },
+ {
+  "n": 237,
+  "symbol": "INDIAVIX",
+  "tf": "1h",
+  "price": 16.1,
+  "verdict": "\u25bc DOWNTREND",
+  "swings": "LH \u2192 LL \u2192 LH \u2192 LL \u2192 DOWNTREND",
+  "leg": "",
+  "file": "237-trend-INDIAVIX-1h-reset-view.jpg"
+ },
+ {
+  "n": 238,
+  "symbol": "INDIGO",
+  "tf": "1h",
+  "price": 5470,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HH \u2192 HL \u2192 LH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "238-trend-INDIGO-1h-reset-view.jpg"
+ },
+ {
+  "n": 239,
+  "symbol": "INDUSINDBK",
+  "tf": "1h",
+  "price": 935,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HH \u2192 HL \u2192 LH \u2192 HL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "239-trend-INDUSINDBK-1h-reset-view.jpg"
+ },
+ {
+  "n": 240,
+  "symbol": "INDUSTOWER",
+  "tf": "1h",
+  "price": 378,
+  "verdict": "\u25bc DOWNTREND",
+  "swings": "LH \u2192 LL \u2192 LH \u2192 LL \u2192 DOWNTREND",
+  "leg": "",
+  "file": "240-trend-INDUSTOWER-1h-reset-view.jpg"
+ },
+ {
+  "n": 241,
+  "symbol": "INFY",
+  "tf": "1h",
+  "price": 1156,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HH \u2192 HL \u2192 LH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "241-trend-INFY-1h-reset-view.jpg"
+ },
+ {
+  "n": 242,
+  "symbol": "INOXINDIA",
+  "tf": "1h",
+  "price": 2228,
+  "verdict": "\u25b2 UPTREND",
+  "swings": "HH \u2192 HL \u2192 HH \u2192 HL \u2192 UPTREND",
+  "leg": "",
+  "file": "242-trend-INOXINDIA-1h-reset-view.jpg"
+ },
+ {
+  "n": 243,
+  "symbol": "INOXWIND",
+  "tf": "1h",
+  "price": 53.3,
+  "verdict": "\u25ba SIDEWAYS (DOWN)",
+  "swings": "LH \u2192 HL \u2192 HH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "243-trend-INOXWIND-1h-reset-view.jpg"
+ },
+ {
+  "n": 244,
+  "symbol": "INTELLECT",
+  "tf": "1h",
+  "price": 559.15,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HH \u2192 LL \u2192 LH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "244-trend-INTELLECT-1h-reset-view.jpg"
+ },
+ {
+  "n": 245,
+  "symbol": "IOB",
+  "tf": "1h",
+  "price": 30.79,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "LH \u2192 HL \u2192 HH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "245-trend-IOB-1h-reset-view.jpg"
+ },
+ {
+  "n": 246,
+  "symbol": "IOC",
+  "tf": "1h",
+  "price": 141.14,
+  "verdict": "\u25bc DOWNTREND",
+  "swings": "LH \u2192 LL \u2192 LH \u2192 LL \u2192 DOWNTREND",
+  "leg": "",
+  "file": "246-trend-IOC-1h-reset-view.jpg"
+ },
+ {
+  "n": 247,
+  "symbol": "IPCALAB",
+  "tf": "1h",
+  "price": 1822,
+  "verdict": "\u25ba SIDEWAYS (DOWN)",
+  "swings": "LL \u2192 LH \u2192 LL \u2192 HH \u2192 SIDEWAYS",
+  "leg": "new high forming (HH): DOWN \u2192 SIDEWAYS",
+  "file": "247-trend-IPCALAB-1h-reset-view.jpg"
+ },
+ {
+  "n": 248,
+  "symbol": "IRB",
+  "tf": "1h",
+  "price": 16.98,
+  "verdict": "\u25bc DOWNTREND",
+  "swings": "LH \u2192 LL \u2192 LH \u2192 LL \u2192 DOWNTREND",
+  "leg": "",
+  "file": "248-trend-IRB-1h-reset-view.jpg"
+ },
+ {
+  "n": 249,
+  "symbol": "IRCON",
+  "tf": "1h",
+  "price": 107.52,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HH \u2192 HL \u2192 LH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "249-trend-IRCON-1h-reset-view.jpg"
+ },
+ {
+  "n": 250,
+  "symbol": "IRCTC",
+  "tf": "1h",
+  "price": 447.5,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "LH \u2192 =L \u2192 HH \u2192 HL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "250-trend-IRCTC-1h-reset-view.jpg"
+ },
+ {
+  "n": 251,
+  "symbol": "IREDA",
+  "tf": "1h",
+  "price": 123.24,
+  "verdict": "\u25ba SIDEWAYS (DOWN)",
+  "swings": "LH \u2192 HL \u2192 HH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "251-trend-IREDA-1h-reset-view.jpg"
+ },
+ {
+  "n": 252,
+  "symbol": "IRFC",
+  "tf": "1h",
+  "price": 80.24,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HH \u2192 LL \u2192 LH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "252-trend-IRFC-1h-reset-view.jpg"
+ },
+ {
+  "n": 253,
+  "symbol": "ITC",
+  "tf": "1h",
+  "price": 303.5,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HH \u2192 HL \u2192 LH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "253-trend-ITC-1h-reset-view.jpg"
+ },
+ {
+  "n": 254,
+  "symbol": "ITCHOTELS",
+  "tf": "1h",
+  "price": 197.5,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "LL \u2192 HH \u2192 HL \u2192 HH \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "254-trend-ITCHOTELS-1h-reset-view.jpg"
+ },
+ {
+  "n": 255,
+  "symbol": "ITI",
+  "tf": "1h",
+  "price": 260.45,
+  "verdict": "\u25ba SIDEWAYS",
+  "swings": "LL \u2192 LH \u2192 LL \u2192 HH \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "255-trend-ITI-1h-reset-view.jpg"
+ },
+ {
+  "n": 256,
+  "symbol": "JBMA",
+  "tf": "1h",
+  "price": 466.5,
+  "verdict": "\u25ba SIDEWAYS (DOWN)",
+  "swings": "LH \u2192 HL \u2192 LH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "256-trend-JBMA-1h-reset-view.jpg"
+ },
+ {
+  "n": 257,
+  "symbol": "JIOFIN",
+  "tf": "1h",
+  "price": 219.3,
+  "verdict": "\u25ba SIDEWAYS (DOWN)",
+  "swings": "HH \u2192 HL \u2192 LH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "257-trend-JIOFIN-1h-reset-view.jpg"
+ },
+ {
+  "n": 258,
+  "symbol": "JKCEMENT",
+  "tf": "1h",
+  "price": 5428,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "LH \u2192 LL \u2192 HH \u2192 HL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "258-trend-JKCEMENT-1h-reset-view.jpg"
+ },
+ {
+  "n": 259,
+  "symbol": "JSWDULUX",
+  "tf": "1h",
+  "price": 271,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HL \u2192 HH \u2192 LL \u2192 HH \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "259-trend-JSWDULUX-1h-reset-view.jpg"
+ },
+ {
+  "n": 260,
+  "symbol": "JSWSTEEL",
+  "tf": "1h",
+  "price": 1322.5,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "LH \u2192 =L \u2192 HH \u2192 HL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "260-trend-JSWSTEEL-1h-reset-view.jpg"
+ },
+ {
+  "n": 261,
+  "symbol": "KOTAKBANK",
+  "tf": "1h",
+  "price": 519.35,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "LH \u2192 LL \u2192 HH \u2192 HL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "261-trend-KOTAKBANK-1h-reset-view.jpg"
+ },
+ {
+  "n": 262,
+  "symbol": "LALPATHLAB",
+  "tf": "1h",
+  "price": 1985,
+  "verdict": "\u25ba SIDEWAYS (DOWN)",
+  "swings": "LH \u2192 HL \u2192 HH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "262-trend-LALPATHLAB-1h-reset-view.jpg"
+ },
+ {
+  "n": 263,
+  "symbol": "LT",
+  "tf": "1h",
+  "price": 4110,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "LH \u2192 HL \u2192 HH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "263-trend-LT-1h-reset-view.jpg"
+ },
+ {
+  "n": 264,
+  "symbol": "MAFANG",
+  "tf": "1h",
+  "price": 246,
+  "verdict": "\u25ba SIDEWAYS (DOWN)",
+  "swings": "LH \u2192 HL \u2192 HH \u2192 HL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "264-trend-MAFANG-1h-reset-view.jpg"
+ },
+ {
+  "n": 265,
+  "symbol": "MAHABANK",
+  "tf": "1h",
+  "price": 99.6,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HH \u2192 LL \u2192 HH \u2192 HL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "265-trend-MAHABANK-1h-reset-view.jpg"
+ },
+ {
+  "n": 266,
+  "symbol": "MAPMYINDIA",
+  "tf": "1h",
+  "price": 811,
+  "verdict": "\u25bc DOWNTREND",
+  "swings": "LH \u2192 LL \u2192 LH \u2192 LL \u2192 DOWNTREND",
+  "leg": "",
+  "file": "266-trend-MAPMYINDIA-1h-reset-view.jpg"
+ },
+ {
+  "n": 267,
+  "symbol": "MARUTI",
+  "tf": "1h",
+  "price": 13640,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HH \u2192 HL \u2192 LH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "267-trend-MARUTI-1h-reset-view.jpg"
+ },
+ {
+  "n": 268,
+  "symbol": "MAXHEALTH",
+  "tf": "1h",
+  "price": 1048,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HH \u2192 HL \u2192 HH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "268-trend-MAXHEALTH-1h-reset-view.jpg"
+ },
+ {
+  "n": 269,
+  "symbol": "MEDANTA",
+  "tf": "1h",
+  "price": 1453,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HL \u2192 HH \u2192 LL \u2192 LH \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "269-trend-MEDANTA-1h-reset-view.jpg"
+ },
+ {
+  "n": 270,
+  "symbol": "MIDCPNIFTY",
+  "tf": "1h",
+  "price": 14422.3,
+  "verdict": "\u25ba SIDEWAYS",
+  "swings": "LH \u2192 HL \u2192 HH \u2192 HL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "270-trend-MIDCPNIFTY-1h-reset-view.jpg"
+ },
+ {
+  "n": 271,
+  "symbol": "M&M",
+  "tf": "1h",
+  "price": 3428.2,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HL \u2192 LH \u2192 LL \u2192 LH \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "271-trend-MandM-1h-reset-view.jpg"
+ },
+ {
+  "n": 272,
+  "symbol": "MONQ50",
+  "tf": "1h",
+  "price": 226.48,
+  "verdict": "\u25b2 UPTREND",
+  "swings": "HL \u2192 HH \u2192 HL \u2192 HH \u2192 UPTREND",
+  "leg": "",
+  "file": "272-trend-MONQ50-1h-reset-view.jpg"
+ },
+ {
+  "n": 273,
+  "symbol": "MPHASIS",
+  "tf": "1h",
+  "price": 2424.5,
+  "verdict": "\u25ba SIDEWAYS (DOWN)",
+  "swings": "HH \u2192 HL \u2192 LH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "273-trend-MPHASIS-1h-reset-view.jpg"
+ },
+ {
+  "n": 274,
+  "symbol": "NATIONALUM",
+  "tf": "1h",
+  "price": 304.55,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HH \u2192 LL \u2192 HH \u2192 HL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "274-trend-NATIONALUM-1h-reset-view.jpg"
+ },
+ {
+  "n": 275,
+  "symbol": "NAUKRI",
+  "tf": "1h",
+  "price": 1189.5,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HH \u2192 =L \u2192 LH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "275-trend-NAUKRI-1h-reset-view.jpg"
+ },
+ {
+  "n": 276,
+  "symbol": "NESTLEIND",
+  "tf": "1h",
+  "price": 1286.6,
+  "verdict": "\u25ba SIDEWAYS",
+  "swings": "HH \u2192 HL \u2192 LH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "276-trend-NESTLEIND-1h-reset-view.jpg"
+ },
+ {
+  "n": 277,
+  "symbol": "NIFTY",
+  "tf": "1h",
+  "price": 25670,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "=H \u2192 HL \u2192 HH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "277-trend-NIFTY-1h-reset-view.jpg"
+ },
+ {
+  "n": 278,
+  "symbol": "NIFTY500",
+  "tf": "1h",
+  "price": 24053.25,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "LH \u2192 HL \u2192 HH \u2192 =L \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "278-trend-NIFTY500-1h-reset-view.jpg"
+ },
+ {
+  "n": 279,
+  "symbol": "NIFTYAUTO",
+  "tf": "1h",
+  "price": 28199.4,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HH \u2192 HL \u2192 LH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "279-trend-NIFTYAUTO-1h-reset-view.jpg"
+ },
+ {
+  "n": 280,
+  "symbol": "NIFTYENERGY",
+  "tf": "1h",
+  "price": 37136.2,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HL \u2192 LH \u2192 LL \u2192 HH \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "280-trend-NIFTYENERGY-1h-reset-view.jpg"
+ },
+ {
+  "n": 281,
+  "symbol": "NIFTYFMCG",
+  "tf": "1h",
+  "price": 48907.2,
+  "verdict": "\u25b2 UPTREND",
+  "swings": "HH \u2192 HL \u2192 HH \u2192 HL \u2192 UPTREND",
+  "leg": "",
+  "file": "281-trend-NIFTYFMCG-1h-reset-view.jpg"
+ },
+ {
+  "n": 282,
+  "symbol": "NIFTYIT",
+  "tf": "1h",
+  "price": 32547.25,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HH \u2192 HL \u2192 HH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "282-trend-NIFTYIT-1h-reset-view.jpg"
+ },
+ {
+  "n": 283,
+  "symbol": "NIFTYMEDIA",
+  "tf": "1h",
+  "price": 1680.55,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HL \u2192 HH \u2192 LL \u2192 LH \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "283-trend-NIFTYMEDIA-1h-reset-view.jpg"
+ },
+ {
+  "n": 284,
+  "symbol": "NIFTYMETAL",
+  "tf": "1h",
+  "price": 11893.65,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HH \u2192 LL \u2192 LH \u2192 HL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "284-trend-NIFTYMETAL-1h-reset-view.jpg"
+ },
+ {
+  "n": 285,
+  "symbol": "NIFTYMIDCAP100",
+  "tf": "1h",
+  "price": 62070.1,
+  "verdict": "\u25b2 UPTREND",
+  "swings": "HL \u2192 HH \u2192 HL \u2192 HH \u2192 UPTREND",
+  "leg": "",
+  "file": "285-trend-NIFTYMIDCAP100-1h-reset-view.jpg"
+ },
+ {
+  "n": 286,
+  "symbol": "NIFTYNXT50",
+  "tf": "1h",
+  "price": 73420.6,
+  "verdict": "\u25ba SIDEWAYS",
+  "swings": "LH \u2192 HL \u2192 HH \u2192 HL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "286-trend-NIFTYNXT50-1h-reset-view.jpg"
+ },
+ {
+  "n": 287,
+  "symbol": "NIFTYPHARMA",
+  "tf": "1h",
+  "price": 29617.15,
+  "verdict": "\u25b2 UPTREND",
+  "swings": "HL \u2192 HH \u2192 HL \u2192 HH \u2192 UPTREND",
+  "leg": "",
+  "file": "287-trend-NIFTYPHARMA-1h-reset-view.jpg"
+ },
+ {
+  "n": 288,
+  "symbol": "NIFTYPSUBANK",
+  "tf": "1h",
+  "price": 9582.75,
+  "verdict": "\u25ba SIDEWAYS",
+  "swings": "HH \u2192 HL \u2192 LH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "288-trend-NIFTYPSUBANK-1h-reset-view.jpg"
+ },
+ {
+  "n": 289,
+  "symbol": "NIFTYREALTY",
+  "tf": "1h",
+  "price": 958.85,
+  "verdict": "\u25b2 UPTREND",
+  "swings": "HH \u2192 HL \u2192 HH \u2192 HL \u2192 UPTREND",
+  "leg": "",
+  "file": "289-trend-NIFTYREALTY-1h-reset-view.jpg"
+ },
+ {
+  "n": 290,
+  "symbol": "NIFTYSMLCAP100",
+  "tf": "1h",
+  "price": 19729.5,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "LH \u2192 LL \u2192 HH \u2192 HL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "290-trend-NIFTYSMLCAP100-1h-reset-view.jpg"
+ },
+ {
+  "n": 291,
+  "symbol": "NTPC",
+  "tf": "1h",
+  "price": 325,
+  "verdict": "\u25b2 UPTREND",
+  "swings": "HH \u2192 HL \u2192 HH \u2192 HL \u2192 UPTREND",
+  "leg": "",
+  "file": "291-trend-NTPC-1h-reset-view.jpg"
+ },
+ {
+  "n": 292,
+  "symbol": "NYKAA",
+  "tf": "1h",
+  "price": 360.4,
+  "verdict": "\u25ba SIDEWAYS",
+  "swings": "HL \u2192 LH \u2192 LL \u2192 HH \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "292-trend-NYKAA-1h-reset-view.jpg"
+ },
+ {
+  "n": 293,
+  "symbol": "ONGC",
+  "tf": "1h",
+  "price": 221,
+  "verdict": "\u25ba SIDEWAYS",
+  "swings": "LH \u2192 LL \u2192 HH \u2192 HL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "293-trend-ONGC-1h-reset-view.jpg"
+ },
+ {
+  "n": 294,
+  "symbol": "POWERGRID",
+  "tf": "1h",
+  "price": 266,
+  "verdict": "\u25b2 UPTREND",
+  "swings": "HH \u2192 HL \u2192 HH \u2192 HL \u2192 UPTREND",
+  "leg": "",
+  "file": "294-trend-POWERGRID-1h-reset-view.jpg"
+ },
+ {
+  "n": 295,
+  "symbol": "POWERINDIA",
+  "tf": "1h",
+  "price": 32270,
+  "verdict": "\u25b2 UPTREND",
+  "swings": "HH \u2192 HL \u2192 HH \u2192 HL \u2192 UPTREND",
+  "leg": "",
+  "file": "295-trend-POWERINDIA-1h-reset-view.jpg"
+ },
+ {
+  "n": 296,
+  "symbol": "RELIANCE",
+  "tf": "1h",
+  "price": 1349.1,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HH \u2192 HL \u2192 LH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "296-trend-RELIANCE-1h-reset-view.jpg"
+ },
+ {
+  "n": 297,
+  "symbol": "RHFL",
+  "tf": "1h",
+  "price": 1.51,
+  "verdict": "\u25ba SIDEWAYS (DOWN)",
+  "swings": "=L \u2192 HH \u2192 HL \u2192 HH \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "297-trend-RHFL-1h-reset-view.jpg"
+ },
+ {
+  "n": 298,
+  "symbol": "SAIL",
+  "tf": "1h",
+  "price": 161.65,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "LH \u2192 HL \u2192 HH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "298-trend-SAIL-1h-reset-view.jpg"
+ },
+ {
+  "n": 299,
+  "symbol": "SBILIFE",
+  "tf": "1h",
+  "price": 1842.4,
+  "verdict": "\u25b2 UPTREND",
+  "swings": "HL \u2192 HH \u2192 HL \u2192 HH \u2192 UPTREND",
+  "leg": "",
+  "file": "299-trend-SBILIFE-1h-reset-view.jpg"
+ },
+ {
+  "n": 300,
+  "symbol": "SBIN",
+  "tf": "1h",
+  "price": 1133.5,
+  "verdict": "\u25bc DOWNTREND",
+  "swings": "LH \u2192 LL \u2192 LH \u2192 LL \u2192 DOWNTREND",
+  "leg": "",
+  "file": "300-trend-SBIN-1h-reset-view.jpg"
+ },
+ {
+  "n": 301,
+  "symbol": "SBINIFTY50",
+  "tf": "1h",
+  "price": 276.6,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HH \u2192 =L \u2192 LH \u2192 HL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "301-trend-SBINIFTY50-1h-reset-view.jpg"
+ },
+ {
+  "n": 302,
+  "symbol": "SENSEX",
+  "tf": "1h",
+  "price": 83630.69,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "LH \u2192 HL \u2192 HH \u2192 =L \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "302-trend-SENSEX-1h-reset-view.jpg"
+ },
+ {
+  "n": 303,
+  "symbol": "SHRIRAMFIN",
+  "tf": "1h",
+  "price": 920.9,
+  "verdict": "\u25bc DOWNTREND",
+  "swings": "LL \u2192 LH \u2192 LL \u2192 LH \u2192 DOWNTREND",
+  "leg": "",
+  "file": "303-trend-SHRIRAMFIN-1h-reset-view.jpg"
+ },
+ {
+  "n": 304,
+  "symbol": "SILVER",
+  "tf": "1h",
+  "price": 157021,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "LL \u2192 LH \u2192 HL \u2192 HH \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "304-trend-SILVER-1h-reset-view.jpg"
+ },
+ {
+  "n": 305,
+  "symbol": "SILVERBEES",
+  "tf": "1h",
+  "price": 144.51,
+  "verdict": "\u25ba SIDEWAYS (DOWN)",
+  "swings": "=H \u2192 HL \u2192 LH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "305-trend-SILVERBEES-1h-reset-view.jpg"
+ },
+ {
+  "n": 306,
+  "symbol": "SUNPHARMA",
+  "tf": "1h",
+  "price": 1895.5,
+  "verdict": "\u25b2 UPTREND",
+  "swings": "HH \u2192 HL \u2192 HH \u2192 HL \u2192 UPTREND",
+  "leg": "",
+  "file": "306-trend-SUNPHARMA-1h-reset-view.jpg"
+ },
+ {
+  "n": 307,
+  "symbol": "TATACAP",
+  "tf": "1h",
+  "price": 340.75,
+  "verdict": "\u25bc DOWNTREND",
+  "swings": "LL \u2192 LH \u2192 LL \u2192 LH \u2192 DOWNTREND",
+  "leg": "",
+  "file": "307-trend-TATACAP-1h-reset-view.jpg"
+ },
+ {
+  "n": 308,
+  "symbol": "TATACONSUM",
+  "tf": "1h",
+  "price": 1112,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HH \u2192 LL \u2192 LH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "308-trend-TATACONSUM-1h-reset-view.jpg"
+ },
+ {
+  "n": 309,
+  "symbol": "TATAPOWER",
+  "tf": "1h",
+  "price": 326.6,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "LL \u2192 LH \u2192 =L \u2192 HH \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "309-trend-TATAPOWER-1h-reset-view.jpg"
+ },
+ {
+  "n": 310,
+  "symbol": "TATASTEEL",
+  "tf": "1h",
+  "price": 161.4,
+  "verdict": "\u25ba SIDEWAYS (DOWN)",
+  "swings": "LH \u2192 LL \u2192 LH \u2192 HL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "310-trend-TATASTEEL-1h-reset-view.jpg"
+ },
+ {
+  "n": 311,
+  "symbol": "TCS",
+  "tf": "1h",
+  "price": 2522.3,
+  "verdict": "\u25ba SIDEWAYS",
+  "swings": "LH \u2192 HL \u2192 =H \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "311-trend-TCS-1h-reset-view.jpg"
+ },
+ {
+  "n": 312,
+  "symbol": "TECHM",
+  "tf": "1h",
+  "price": 906.5,
+  "verdict": "\u25ba SIDEWAYS",
+  "swings": "HH \u2192 LL \u2192 LH \u2192 HL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "312-trend-TECHM-1h-reset-view.jpg"
+ },
+ {
+  "n": 313,
+  "symbol": "TITAN",
+  "tf": "1h",
+  "price": 4600.7,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "LH \u2192 HL \u2192 HH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "313-trend-TITAN-1h-reset-view.jpg"
+ },
+ {
+  "n": 314,
+  "symbol": "TMCV",
+  "tf": "1h",
+  "price": 419.5,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "LH \u2192 LL \u2192 HH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "314-trend-TMCV-1h-reset-view.jpg"
+ },
+ {
+  "n": 315,
+  "symbol": "TMPV",
+  "tf": "1h",
+  "price": 262.85,
+  "verdict": "\u25ba SIDEWAYS",
+  "swings": "HL \u2192 LH \u2192 HL \u2192 HH \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "315-trend-TMPV-1h-reset-view.jpg"
+ },
+ {
+  "n": 316,
+  "symbol": "TRENT",
+  "tf": "1h",
+  "price": 3450,
+  "verdict": "\u25b2 UPTREND",
+  "swings": "HL \u2192 HH \u2192 HL \u2192 HH \u2192 UPTREND",
+  "leg": "",
+  "file": "316-trend-TRENT-1h-reset-view.jpg"
+ },
+ {
+  "n": 317,
+  "symbol": "ULTRACEMCO",
+  "tf": "1h",
+  "price": 12400,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HH \u2192 HL \u2192 LH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "317-trend-ULTRACEMCO-1h-reset-view.jpg"
+ },
+ {
+  "n": 318,
+  "symbol": "VIKRAMSOLR",
+  "tf": "1h",
+  "price": 137.1,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "HL \u2192 LH \u2192 HL \u2192 HH \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "318-trend-VIKRAMSOLR-1h-reset-view.jpg"
+ },
+ {
+  "n": 319,
+  "symbol": "WAAREEENER",
+  "tf": "1h",
+  "price": 2350,
+  "verdict": "\u25ba SIDEWAYS (DOWN)",
+  "swings": "LH \u2192 LL \u2192 HH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "319-trend-WAAREEENER-1h-reset-view.jpg"
+ },
+ {
+  "n": 320,
+  "symbol": "YESBANK",
+  "tf": "1h",
+  "price": 17.62,
+  "verdict": "\u25ba SIDEWAYS (UP)",
+  "swings": "LH \u2192 LL \u2192 HH \u2192 LL \u2192 SIDEWAYS",
+  "leg": "",
+  "file": "320-trend-YESBANK-1h-reset-view.jpg"
+ }
+]
